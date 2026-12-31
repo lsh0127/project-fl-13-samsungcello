@@ -1,0 +1,966 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+    <head>
+        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta charset="utf-8" />
+        <!-- cello 공통소스 -->
+        <script type="text/javascript" src="../../../../@@web/js/extlibs/gettheme.js"></script>
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/common.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/header.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/left.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/layout.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/btn.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/component.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/aui/aui-widgets-v3.4.x.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/aui/aui.jqxfileupload.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/ext/jqx.base.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/ext/jqx.tab1.css" />
+        <!-- //cello 공통소스 -->
+
+        <!-- naib 전용소스 -->
+        <link rel="stylesheet" type="text/css" href="../../../../css/fis/naib/naib.css" />
+        <!-- //naib 전용소스 -->
+    </head>
+    <body>
+        <div class="naib">
+            <div class="depthbox1 fix">
+                <h1 id="title01">W/O Detail</h1>
+                <div class="dir_align">
+                    <div class="btnbox">
+                        <span title="Help" class="tophelp"></span>
+                        <span title="Hide/Show Search Box" class="tophide"></span>
+                    </div>
+                    <dl class="fix" id="locationinfo">
+                        <dt>Portal</dt>
+                        <dt>Shipper Portal</dt>
+                        <dt><strong>W/O Detail</strong></dt>
+                    </dl>
+                </div>
+            </div>
+            <div class="detail_header_wrap">
+                <div class="condition_wrap">
+                    <div class="condition_box">
+                        <div class="dl_wrap">
+                            <dl>
+                                <dt>W/O No.</dt>
+                                <dd><input type="text" id="ipt_1" class="ipt_box" readonly></dd>
+                            </dl>
+                        </div>
+                    </div>
+                    <div class="condition_footer button_group">
+                        <button type="button" class="btn line">Cancel</button>
+                     <button type="button" class="btn fill">Save</button>
+                    </div>
+                </div>
+            </div>
+            <div class="fieldset_wrap">
+                <h2 class="field_title">Order Info</h2>
+                <dl class="fieldset_dlist flexable">
+                    <div class="row">
+                        <div class="col">
+                            <dt>W/O No.</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>MBL No.</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Container No.</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>T/O No.</dt>
+                            <dd>-</dd>
+                        </div>
+                    </div>
+                </dl>
+
+                <h2 class="field_title">Customer-Specific Info</h2>
+                <dl class="fieldset_dlist flexable">
+                    <div class="row">
+                        <div class="col">
+                            <dt>Customer ID</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Customer Abbr. Name</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Customer Biz Unit Code</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Customer Biz Unit Name</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>PO No</dt>
+                            <dd>
+                                <a href="#none" class="txt_link">Sample No.</a>
+                                <a href="#" class="btn_icon btn_a detail_info">링크</a>
+                            </dd>
+                        </div>
+                        <div class="col">
+                            <dt>RDD</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Sold-to party</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Receiving Point</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Storage Location</dt>
+                            <dd>
+                                <a href="#none" class="txt_link">Sample</a>
+                                <a href="#" class="btn_icon btn_a detail_info">링크</a>
+                            </dd>
+                        </div>
+                    </div>
+                </dl>
+
+                <h2 class="field_title">Status</h2>
+                <dl class="fieldset_dlist flexable">
+                    <div class="row">
+                        <div class="col">
+                            <dt>W/O Status</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>W/O Process Status Group Code</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>W/O Process Status Group Name</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>W/O Process Status Detail Code</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>W/O Process Status Detail Name</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Next Process Name</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>W/O Progress Type</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>W/O Create DateTime</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>W/O Create User ID</dt>
+                            <dd>-</dd>
+                        </div>
+                    </div>
+                </dl>
+
+                <h2 class="field_title">Transport Info</h2>
+                <dl class="fieldset_dlist flexable">
+                    <div class="row">
+                        <div class="col">
+                            <dt>DST</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Ship-to Type</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Service Term</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Vessel Name</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Voyage No.</dt>
+                            <dd>-</dd>
+                        </div>
+                    </div>
+                </dl>
+
+                <h2 class="field_title">Operation Check Point</h2>
+                <dl class="fieldset_dlist flexable">
+                    <div class="row">
+                        <div class="col">
+                            <dt>Trans Loading Y/N</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>DirShip Y/N</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Door Term Y/N</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>ODCY Y/N</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Pre-Pull Y/N</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Diversion Y/N</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Reroute Y/N</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Dedicated Chassis Use Y/N</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>IOD Y/N</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>POD Y/N</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Bobtail Use Y/N</dt>
+                            <dd>-</dd>
+                        </div>
+                    </div>
+                </dl>
+
+                <h2 class="field_title">Cargo Info</h2>
+                <dl class="fieldset_dlist flexable">
+                    <div class="row">
+                        <div class="col">
+                            <dt>Container Type</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Seal No.</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>GBM</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Plant CD</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>PC CNT</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>PC Unit</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Net Weight</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Net Unit</dt>
+                            <dd>-</dd>
+                        </div>
+                    </div>
+                </dl>
+
+                <h2 class="field_title">DEM/DET Status</h2>
+                <dl class="fieldset_dlist flexable">
+                    <div class="row">
+                        <div class="col">
+                            <dt>DEM Alret</dt>
+                            <dd><sapn class="text_box"><i class="cond_ic is_high"></i></sapn></dd>
+                            <!-- ==============================
+                                상태 클래스
+                                    high    : .cond_ic + .is_high
+                                    mid     : .cond_ic + .is_mid
+                                    low     : .cond_ic + .is_low
+                            ============================== -->
+                            <!-- <dd><sapn class="text_box"><i class="cond_ic is_high"></i></sapn></dd> -->
+                            <!-- <dd><sapn class="text_box"><i class="cond_ic is_mid"></i></sapn></dd> -->
+                            <!-- <dd><sapn class="text_box"><i class="cond_ic is_low"></i></sapn></dd> -->
+                        </div>
+                        <div class="col">
+                            <dt>DEM Aging Day</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>DEM After LFD</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Demurrage Risk</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>DET Alret</dt>
+                            <dd><sapn class="text_box"><i class="cond_ic is_mid"></i></sapn></dd>
+                        </div>
+                        <div class="col">
+                            <dt>DET Aging Day</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>DET After LFD</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Detention Risk</dt>
+                            <dd>-</dd>
+                        </div>
+                    </div>
+                </dl>
+                <h2 class="field_title">LSP</h2>
+                <dl class="fieldset_dlist flexable">
+                    <div class="row">
+                        <div class="col">
+                            <dt>SSL LSP ID</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>SSL SCAC Code</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Rail Company LSP ID</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Rail Company SCAC Code</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Trucker LSP ID</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Trucker SCAC Code</dt>
+                            <dd>-</dd>
+                        </div>
+                    </div>
+                </dl>
+
+                <h2 class="field_title">Location Info - POL</h2>
+                <dl class="fieldset_dlist flexable">
+                    <div class="row">
+                        <div class="col">
+                            <dt>Loading UN/LO Code</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Loading Port Desc</dt>
+                            <dd>-</dd>
+                        </div>
+                    </div>
+                </dl>
+
+                <h2 class="field_title">Location Info - POD (Discharging Port)</h2>
+                <dl class="fieldset_dlist flexable">
+                    <div class="row">
+                        <div class="col">
+                            <dt>Discharging UN/LO Code</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Discharging Port Desc</dt>
+                            <dd>-</dd>
+                        </div>
+                    </div>
+                </dl>
+
+                <h2 class="field_title">Location Info - POD (Final Rail Ramp)</h2>
+                <dl class="fieldset_dlist flexable">
+                    <div class="row">
+                        <div class="col">
+                            <dt>S/A Destination Desc</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>S/A Destination State Cd.</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>S/A Destination State Nm.</dt>
+                            <dd>-</dd>
+                        </div>
+                    </div>
+                </dl>
+
+                <h2 class="field_title">Location Info - Pickup</h2>
+                <dl class="fieldset_dlist flexable">
+                    <div class="row">
+                        <div class="col">
+                            <dt>Pickup Firms Code</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Pickup Location Name</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Pickup Location Address</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Pickup No.</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Pickup No Receive DateTime</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Return Firms Code</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Return Firms Name</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Return Location Address</dt>
+                            <dd>-</dd>
+                        </div>
+                    </div>
+                </dl>
+
+                <h2 class="field_title">Location Info - Final Dest.</h2>
+                <dl class="fieldset_dlist flexable">
+                    <div class="row">
+                        <div class="col">
+                            <dt>Final Destination Name</dt>
+                            <dd>BEST BUY DDC 728 - POLK CITY F</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Final Destination Street</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Final Destination City</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Final Destination State Cd.</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Final Destination Postal</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Final Destination Nation</dt>
+                            <dd>US</dd>
+                        </div>
+                    </div>
+                </dl>
+
+                <h2 class="field_title">Location Info - Ship-to</h2>
+                <dl class="fieldset_dlist flexable">
+                    <div class="row">
+                        <div class="col">
+                            <dt>Ship-to Party</dt>
+                            <dd>2248105</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Ship-to Name</dt>
+                            <dd>BEST BUY DDC 728 - POLK CITY F</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Ship-to Street</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Ship-to City</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Ship-to State Cd.</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Ship-to Postal</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Ship-to Nation</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>WH ID</dt>
+                            <dd>-</dd>
+                        </div>
+                    </div>
+                </dl>
+
+                <h2 class="field_title">ODCY</h2>
+                <dl class="fieldset_dlist flexable">
+                    <div class="row">
+                        <div class="col">
+                            <dt>ODCY T/O No.</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>ODCY T/O Request Date</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>ODCY T/O Request User</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>ODCY T/O Trucker LSP ID</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>ODCY T/O Trucker SCAC</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>ODCY ID</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>ODCY Name</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>ODCY Address</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>ODCY Pile Code</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>ODCY Aging</dt>
+                            <dd>-</dd>
+                        </div>
+                    </div>
+                </dl>
+
+                <h2 class="field_title">Visibilities</h2>
+                <dl class="fieldset_dlist flexable">
+                    <div class="row">
+                        <div class="col">
+                            <dt>Shipping Date</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Discharging Port ETA</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Discharging Anchor ATA (Outer port ATA)</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Discharging Port ATA</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Discharging Port ACD</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Discharging Port ACD (From SSL)</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Discharging Port ACD (From Terminal)</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>DEM LFD (Confirmed)</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>DEM LFD (SSL)</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>DEM LFD (Terminal/Rail Ramp)</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>DEM LFD (Calculation)</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>DEM LFD (Extension)</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Rail ATD</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Rail ETA</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Rail ATA</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Rail ATU</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Rail Ramp Stack Status</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Rail Ramp Stacked Y/N</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Terminal Available Y/N</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Terminal Available Date</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Terminal Appointment Date</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Terminal Planned Pickup Date</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Planned Delivery Date</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Delivery Appointment DateTime</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>1st W/O Sent DateTime</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>2nd W/O Sent DateTime</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>3rd W/O Sent DateTime</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>1st W/O Accepted/Rejected DateTime</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>2nd W/O Accepted/Rejected DateTime</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>3rd W/O Accepted/Rejected DateTime</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Terminal Gate-out</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Terminal Gate-out (SSL)</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Terminal Gate-out (Rail)</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Terminal Gate-out (Terminal)</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Terminal Gate-out (Trucker)</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>DET LFD (Confirmed)</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>DET LFD (SSL)</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>DET LFD (Calculation)</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>ODCY Gate-in</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>ODCY Gate-in (ODCY)</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>ODCY Gate-in (Trucker)</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>ODCY Planned Pickup Date</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>ODCY Gate-out</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>ODCY Gate-out (ODCY)</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>ODCY Gate-out (Trucker)</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Pre-Pull Gate-in</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Pre-Pull Planned Pickup Date</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Pre-Pull Gate-out</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>W/H Gate-in DateTime</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Actual Delivery DateTime (IOD)</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Actual Delivery DateTime (Trucker)</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Actual Delivery DateTime (WH)</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Drop & Hook Y/N</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Empty Notice Sent DateTime</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Empty Notice User ID</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>W/H Unloading Request DateTime</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>W/H Unloading DateTime</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Bobtail Planned Pickup Date</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Empty Return</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Empty Return User ID</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Empty Return (SSL)</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Empty Return (Trucker)</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Empty Return (Terminal)</dt>
+                            <dd>-</dd>
+                        </div>
+                    </div>
+                </dl>                        
+
+                <h2 class="field_title">Work Group</h2>
+                <dl class="fieldset_dlist flexable">
+                    <div class="row">
+                        <div class="col">
+                            <dt>Group ID</dt>
+                            <dd>-</dd>
+                        </div>
+                    </div>
+                </dl>
+            </div>
+
+
+            <div class="grid_wrap border">
+                <div class="grid_header">
+                    <div class="left_area">
+                        <div class="title_wrap">
+                            <h2 class="title">Tender</h2>
+                        </div>
+                    </div>
+                    <div class="right_area">
+                        <div class="util_wrap">
+                            <div class="icon_dropdown iconDropdown">
+                                <button type="button" class="icon exceldown" title="When clicked, excel download.">excel download</button>
+                                <div class="list">
+                                    <ul>
+                                        <li><button type="button">Excel Download</button></li>
+                                        <li><button type="button">Excel Download All</button></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- grid -->
+                <div id="grd_1"></div>
+                <!-- //grid -->
+
+
+            </div>
+
+            <div class="grid_wrap border">
+                <div class="grid_header">
+                    <div class="left_area">
+                        <div class="title_wrap">
+                            <h2 class="title">Info Detail</h2>
+                        </div>
+                    </div>
+                    <div class="right_area">
+                        <div class="util_wrap">
+                            <div class="icon_dropdown iconDropdown">
+                                <button type="button" class="icon exceldown" title="When clicked, excel download.">excel download</button>
+                                <div class="list">
+                                    <ul>
+                                        <li><button type="button">Excel Download</button></li>
+                                        <li><button type="button">Excel Download All</button></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- grid -->
+                <div id="grd_2"></div>
+                <!-- //grid -->
+
+            </div>
+
+            <div class="grid_wrap border">
+                <div class="grid_header">
+                    <div class="left_area">
+                        <div class="title_wrap">
+                            <h2 class="title">Change Transport (Divert/Re-route/TL) Detail</h2>
+                        </div>
+                    </div>
+                    <div class="right_area">
+                        <div class="util_wrap">
+                            <div class="icon_dropdown iconDropdown">
+                                <button type="button" class="icon exceldown" title="When clicked, excel download.">excel download</button>
+                                <div class="list">
+                                    <ul>
+                                        <li><button type="button">Excel Download</button></li>
+                                        <li><button type="button">Excel Download All</button></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- grid -->
+                <div id="grd_3"></div>
+                <!-- //grid -->
+            </div>
+
+            <div class="fieldset_wrap">
+                <h2 class="field_title">Remark</h2>
+                <dl class="fieldset_dlist flexable">
+                    <div class="row top">
+                        <div class="col">
+                            <dt>Customer Request Remark</dt>
+                            <dd><textarea class="tarea_detail_remark"></textarea></dd>
+                        </div>
+                        <div class="col">
+                            <dt>Remarks from Trucker</dt>
+                            <dd><textarea class="tarea_detail_remark"></textarea></dd>
+                        </div>
+                        <div class="col">
+                            <dt>General Remarks</dt>
+                            <dd><textarea class="tarea_detail_remark"></textarea></dd>
+                        </div>
+                    </div>
+                </dl>
+            </div>
+
+            <div class="grid_footer">
+                <div class="right_area">
+                    <div class="button_group">
+                        <button type="button" class="btn">Cancel</button>
+                        <button type="button" class="btn fill">Save</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <script type="text/javascript">
+            ENV = {
+                ID_GRD_1: '#grd_1',
+                ID_GRD_2: '#grd_2',
+                ID_GRD_3: '#grd_3',
+
+                ID_IPT_1: '#ipt_1',
+            };
+        </script>
+        
+        <!-- cello 공통소스 -->
+        <script type="text/javascript" src="../../../../@@web/js/extlibs/jquery-1.11.3.min.js"></script>
+        <script type="text/javascript" src="../../../../@@web/js/aui/aui-all.min.js"></script>
+        <script type="text/javascript" src="../../../../@@fis/js/fis/FisCommon.js"></script>
+        <script type="text/javascript" src="../../../../@@web/js/common/commonComponent.js"></script>
+        <script type="text/javascript" src="../../../../@@web/js/common/commonUtil.js"></script>
+        <!-- //cello 공통소스 -->
+        
+        <script type="text/javascript" src="../../../../js/fis/naib/portal/7-9-3-WODetailEdit.js"></script>
+        
+        <!-- naib 전용소스 -->
+        <script type="text/javascript" src="../../../../js/fis/naib/ui_common.js"></script>
+        <!-- //naib 전용소스 -->
+    </body>
+</html>

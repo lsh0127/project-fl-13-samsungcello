@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+    <head>
+        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta charset="utf-8" />
+        <!-- cello 공통소스 -->
+        <script type="text/javascript" src="../../../../@@web/js/extlibs/gettheme.js"></script>
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/common.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/header.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/left.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/layout.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/btn.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/component.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/aui/aui-widgets-v3.4.x.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/aui/aui.jqxfileupload.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/ext/jqx.base.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/ext/jqx.tab1.css" />
+        <!-- //cello 공통소스 -->
+
+        <!-- naib 전용소스 -->
+        <link rel="stylesheet" type="text/css" href="../../../../css/fis/naib/naib.css" />
+        <!-- //naib 전용소스 -->
+    </head>
+    <body>
+        <div class="naib">
+            <div class="depthbox1 fix">
+                <h1 id="title01">Route/Rate Master</h1>
+                <div class="dir_align">
+                    <div class="btnbox">
+                        <span title="Help" class="tophelp"></span>
+                        <span title="Hide/Show Search Box" class="tophide"></span>
+                    </div>
+                    <dl class="fix" id="locationinfo">
+                        <dt>NA IBOS</dt>
+                        <dt>Master</dt>
+                        <dt><strong>Route/Rate Master</strong></dt>
+                    </dl>
+                </div>
+            </div>
+
+            <div class="search_wrap">
+                <div class="search_area">
+                    <div class="form_wrap">
+                        <div class="form_area">
+                            <div class="label">Shipper ID</div>
+                            <div class="form_item">
+                                <div class="multiinput_box">
+                                    <input type="text" id="ipt_search_pop_1">
+                                    <input type="button" class="btn_search_ico">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form_area">
+                            <div class="label">Route Name</div>
+                            <div class="form_item">
+                                <input type="text" id="ipt_search_input_1" class="ipt_box">
+                            </div>
+                        </div>
+                        <div class="form_area">
+                            <div class="label">Route Group Name</div>
+                            <div class="form_item">
+                                <div class="multiinput_box">
+                                    <input type="text" id="ipt_search_pop_2">
+                                    <input type="button" class="btn_search_ico">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form_area">
+                            <div class="label">Route Type</div>
+                            <div class="form_item">
+                                <div id="cmb_search_combo_1" class="dropdown_box"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="search_inner">
+                        <div class="form_wrap">
+                            <div class="form_area">
+                                <div class="label">Region Name</div>
+                                <div class="form_item">
+                                    <div class="multiinput_box">
+                                        <input type="text" id="ipt_search_multiinput_1">
+                                        <input type="button" id="btn_search_multiinput_1" class="btn_plus_ico">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">From Node Name</div>
+                                <div class="form_item">
+                                    <div class="multiinput_box">
+                                        <input type="text" id="ipt_search_multiinput_2">
+                                        <input type="button" id="btn_search_multiinput_2" class="btn_plus_ico">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">From Node type</div>
+                                <div class="form_item">
+                                    <div id="cmb_search_combo_2" class="dropdown_box"></div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">To Node Name</div>
+                                <div class="form_item">
+                                    <div class="multiinput_box">
+                                        <input type="text" id="ipt_search_multiinput_3">
+                                        <input type="button" id="btn_search_multiinput_3" class="btn_plus_ico">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form_wrap">
+                            <div class="form_area">
+                                <div class="label">To Node type</div>
+                                <div class="form_item">
+                                    <div id="cmb_search_combo_3" class="dropdown_box"></div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">Arrival ZIP</div><!-- 수정 20230105 : 텍스트 수정 -->>
+                                <div class="form_item">
+                                    <div class="multiinput_box">
+                                        <input type="text" id="ipt_search_multiinput_4">
+                                        <input type="button" id="btn_search_multiinput_4" class="btn_plus_ico">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="search_ctrl">
+                        <div class="search_set">
+                            <button type="button" class="btn_set">setting</button>
+                        </div>
+                        <div class="search_cnt">
+                            <button class="search_more">More Option</a>
+                        </div>
+                        <div class="search_btn button_group">
+                            <button type="button" class="btn">Reset</button>
+                            <button type="button" class="btn fill">Search</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid_wrap">
+                <div class="grid_header">
+                    <div class="left_area">
+                        <div class="count_wrap">
+                            <span class="text color1">1</span>
+                            <span class="text color2">20</span>
+                            <span class="text color3">400</span>
+                        </div>
+                        <div class="util_wrap">
+                            <button type="button" title="Add" class="btn_grid_util add"></button>
+                            <button type="button" title="Delete" class="btn_grid_util del"></button>
+                        </div>
+                    </div>
+                    <div class="right_area">
+                        <div class="util_wrap">
+                            <div class="icon_dropdown iconDropdown">
+                                <button type="button" class="icon exceldown" title="When clicked, excel download.">excel download</button>
+                                <div class="list">
+                                    <ul>
+                                        <li><button type="button">Excel Download</button></li>
+                                        <li><button type="button">Excel Download All</button></li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="icon_dropdown iconDropdown">
+                                <button type="button" class="icon excelup" title="When clicked, excel upload.">excel upload</button>
+                                <div class="list">
+                                    <ul>
+                                        <li><button type="button">Excel Upload</button></li>
+                                        <li><button type="button">Excel Upload All</button></li>
+                                        <li><button type="button">Excel Template Download</button></li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="icon_dropdown iconDropdown">
+                                <button type="button" class="icon more">more</button>
+                                <div class="list">
+                                    <ul>
+                                        <li><button type="button">Setting</button></li>
+                                        <li><button type="button">Expand</button></li>
+                                        <li><button type="button">Collapse</button></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- grid -->
+                <div id="grd_1"></div>
+                <!-- //grid -->
+
+                <div class="grid_footer">
+                    <div class="right_area">
+                        <div class="button_group">
+                            <button type="button" class="btn">MDMS Register</button>
+                        </div>
+                        <div class="button_group">
+                            <button type="button" class="btn">Reset</button>
+                            <button type="button" class="btn fill">Save</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid_wrap">
+                <div class="grid_header">
+                    <div class="left_area">
+                        <div class="count_wrap">
+                            <span class="text color1">1</span>
+                            <span class="text color2">20</span>
+                            <span class="text color3">400</span>
+                        </div>
+                        <div class="util_wrap">
+                            <button type="button" title="Add" class="btn_grid_util add"></button>
+                            <button type="button" title="Delete" class="btn_grid_util del"></button>
+                        </div>
+                        <div class="contract_wrap radio_group">
+                            <label><input type="radio" name="contractAvailable" checked><span class="text">Contract available <strong>ALL</strong></span></label>
+                            <label><input type="radio" name="contractAvailable"><span class="text">Contract available <strong>Y</strong></span></label>
+                            <label><input type="radio" name="contractAvailable"><span class="text">Contract available <strong>N</strong></span></label>
+                        </div>
+                    </div>
+                    <div class="right_area">
+                        <div class="util_wrap">
+                            <div class="icon_dropdown iconDropdown">
+                                <button type="button" class="icon exceldown" title="When clicked, excel download.">excel download</button><!-- 수정 20230117 : 태그 변경, title 속성 추가, 옵션값 변경-->
+                                <div class="list">
+                                    <ul>
+                                        <li><button type="button">Excel Download</button></li>
+                                        <li><button type="button">Excel Download All</button></li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="icon_dropdown iconDropdown">
+                                <button type="button" class="icon excelup" title="When clicked, excel upload.">excel upload</button><!-- 수정 20230117 : 태그 변경, title 속성 추가, 옵션값 변경-->
+                                <div class="list">
+                                    <ul>
+                                        <li><button type="button">Excel Upload</button></li>
+                                        <li><button type="button">Excel Upload All</button></li>
+                                        <li><button type="button">Excel Template Download</button></li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="icon_dropdown iconDropdown">
+                                <button type="button" class="icon more">more</button><!-- 수정 20230117 : 태그 변경-->
+                                <div class="list">
+                                    <ul>
+                                        <li><button type="button">Setting</button></li>
+                                        <li><button type="button">Expand</button></li>
+                                        <li><button type="button">Collapse</button></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- grid -->
+                <div id="grd_2"></div>
+                <!-- //grid -->
+
+                <div class="grid_footer">
+                    <div class="right_area">
+                        <div class="button_group">
+                            <button type="button" class="btn">Request Spot Approval</button><!-- 수정 20230317 : 버튼 추가-->
+                            <button type="button" class="btn fill">Save</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <script type="text/javascript">
+            ENV = {
+                ID_GRD_1: '#grd_1',
+                ID_GRD_2: '#grd_2',
+
+                ID_IPT_SEARCH_INPUT_1: '#ipt_search_input_1',
+                
+                ID_CMB_SEARCH_COMBO_1: '#cmb_search_combo_1',
+                ID_CMB_SEARCH_COMBO_2: '#cmb_search_combo_2',
+                ID_CMB_SEARCH_COMBO_3: '#cmb_search_combo_3',
+
+                ID_IPT_SEARCH_POP_1: '#ipt_search_pop_1',
+                ID_IPT_SEARCH_POP_2: '#ipt_search_pop_2',
+
+                ID_IPT_SEARCH_MULTIINPUT_1: '#ipt_search_multiinput_1',
+                ID_BTN_SEARCH_MULTIINPUT_1: '#btn_search_multiinput_1',
+                ID_IPT_SEARCH_MULTIINPUT_2: '#ipt_search_multiinput_2',
+                ID_BTN_SEARCH_MULTIINPUT_2: '#btn_search_multiinput_2',
+                ID_IPT_SEARCH_MULTIINPUT_3: '#ipt_search_multiinput_3',
+                ID_BTN_SEARCH_MULTIINPUT_3: '#btn_search_multiinput_3',
+                ID_IPT_SEARCH_MULTIINPUT_4: '#ipt_search_multiinput_4',
+                ID_BTN_SEARCH_MULTIINPUT_4: '#btn_search_multiinput_4',
+            };
+        </script>
+        
+        <!-- cello 공통소스 -->
+        <script type="text/javascript" src="../../../../@@web/js/extlibs/jquery-1.11.3.min.js"></script>
+        <script type="text/javascript" src="../../../../@@web/js/aui/aui-all.min.js"></script>
+        <script type="text/javascript" src="../../../../@@fis/js/fis/FisCommon.js"></script>
+        <script type="text/javascript" src="../../../../@@web/js/common/commonComponent.js"></script>
+        <script type="text/javascript" src="../../../../@@web/js/common/commonUtil.js"></script>
+        <!-- //cello 공통소스 -->
+        
+        <script type="text/javascript" src="../../../../js/fis/naib/naibcfg/FisNaibRouteRateMasterCfg.js"></script>
+        
+        <!-- naib 전용소스 -->
+        <script type="text/javascript" src="../../../../js/fis/naib/ui_common.js"></script>
+        <!-- //naib 전용소스 -->
+    </body>
+</html>

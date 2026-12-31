@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+    <head>
+        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta charset="utf-8" />
+        <!-- cello 공통소스 -->
+        <script type="text/javascript" src="../../../../@@web/js/extlibs/gettheme.js"></script>
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/common.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/header.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/left.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/layout.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/btn.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/component.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/aui/aui-widgets-v3.4.x.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/aui/aui.jqxfileupload.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/ext/jqx.base.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/ext/jqx.tab1.css" />
+        <!-- //cello 공통소스 -->
+
+        <!-- naib 전용소스 -->
+        <link rel="stylesheet" type="text/css" href="../../../../css/fis/naib/naib.css" />
+        <!-- //naib 전용소스 -->
+    </head>
+    <body>
+        <div class="naib">
+            <div class="depthbox1 fix">
+                <h1 id="title01">SN List</h1>
+                <div class="dir_align">
+                    <div class="btnbox">
+                        <span title="Help" class="tophelp"></span>
+                        <span title="Hide/Show Search Box" class="tophide"></span>
+                    </div>
+                    <dl class="fix" id="locationinfo">
+                        <dt>NA IBOS</dt>
+                        <dt>Order Info</dt>
+                        <dt><strong>SN/ASN</strong></dt>
+                    </dl>
+                </div>
+            </div>
+
+            <div class="search_wrap">
+                <div class="search_area">
+                    <div class="form_wrap">
+                        <div class="form_area">
+                            <div class="label">Customer ID</div>
+                            <div class="form_item">
+                                <div class="multiinput_box">
+                                    <input type="text" id="ipt_search_pop_1">
+                                    <input type="button" class="btn_search_ico">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form_area">
+                            <div class="label">Shpr Biz Unit Cd.</div>
+                            <div class="form_item">
+                                <div id="cmb_search_1" class="dropdown_box"></div>
+                            </div>
+                        </div>
+                        <div class="form_area">
+                            <div class="label">Shipping Date</div>
+                            <div class="form_item">
+                                <div id="dap_search_period_1" class="datepicker double"></div>
+                            </div>
+                        </div>
+                        <div class="form_area">
+                            <div class="label">SN No.</div>
+                            <div class="form_item">
+                                <div class="multiinput_box">
+                                    <input type="text" id="ipt_search_plus_1">
+                                    <input type="button" id="btn_search_plus_1" class="btn_plus_ico">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="form_wrap">
+                        <div class="form_area">
+                            <div class="label">MBL No.</div>
+                            <div class="form_item">
+                                <div class="multiinput_box">
+                                    <input type="text" id="ipt_search_plus_2">
+                                    <input type="button" id="btn_search_plus_2" class="btn_plus_ico">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form_area">
+                            <div class="label">Container No.</div>
+                            <div class="form_item">
+                                <div class="multiinput_box">
+                                    <input type="text" id="ipt_search_plus_3">
+                                    <input type="button" id="btn_search_plus_3" class="btn_plus_ico">
+                                </div>
+                                
+                            </div>
+                        </div>
+                        <div class="form_area">
+                            <div class="label">W/O No.</div>
+                            <div class="form_item">
+                                <div class="multiinput_box">
+                                    <input type="text" id="ipt_search_plus_4">
+                                    <input type="button" id="btn_search_plus_4" class="btn_plus_ico">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form_area">
+                            <div class="label">W/O Process Status</div>
+                            <div class="form_item">
+                                <div class="multiinput_box">
+                                    <input type="text" id="ipt_search_pop_2">
+                                    <input type="button" class="btn_search_ico">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="search_inner">
+                        <div class="form_wrap">
+                            <div class="form_area">
+                                <div class="label">W/O Perfrom Y/N</div>
+                                <div class="form_item">
+                                    <div id="cmb_search_2" class="dropdown_box"></div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">SN Status</div>
+                                <div class="form_item">
+                                    <div id="cmb_search_3" class="dropdown_box"></div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">Transport Mode(D.S.T)</div>
+                                <div class="form_item">
+                                    <div id="cmb_search_4" class="dropdown_box"></div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">Ship-to Type</div>
+                                <div class="form_item">
+                                    <div id="cmb_search_5" class="dropdown_box"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form_wrap">
+                            <div class="form_area">
+                                <div class="label">Service Term</div>
+                                <div class="form_item">
+                                    <div id="cmb_search_6" class="dropdown_box"></div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">Diversion Y/N</div>
+                                <div class="form_item">
+                                    <div id="cmb_search_7" class="dropdown_box"></div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">Diversion From</div>
+                                <div class="form_item">
+                                    <div class="multiinput_box">
+                                        <input type="text" id="ipt_search_plus_5">
+                                        <input type="button" id="btn_search_plus_5" class="btn_plus_ico">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">Diversion To</div>
+                                <div class="form_item">
+                                    <div class="multiinput_box">
+                                        <input type="text" id="ipt_search_plus_6">
+                                        <input type="button" id="btn_search_plus_6" class="btn_plus_ico">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form_wrap">
+                            <div class="form_area">
+                                <div class="label">Reroute Y/N</div>
+                                <div class="form_item">
+                                    <div id="cmb_search_8" class="dropdown_box"></div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">SSL(SCAC)</div>
+                                <div class="form_item">
+                                    <div class="multiinput_box">
+                                        <input type="text" id="ipt_search_pop_3">
+                                        <input type="button" class="btn_search_ico">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">Vessel Nm.</div>
+                                <div class="form_item">
+                                    <input type="text" id="ipt_search_single_1" class="ipt_box">
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">Container Type</div>
+                                <div class="form_item">
+                                    <div id="cmb_search_9" class="dropdown_box"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form_wrap">
+                            <div class="form_area">
+                                <div class="label">Seal No.</div>
+                                <div class="form_item">
+                                    <div class="multiinput_box">
+                                        <input type="text" id="ipt_search_plus_7">
+                                        <input type="button" id="btn_search_plus_7" class="btn_plus_ico">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">HBL No.</div>
+                                <div class="form_item">
+                                    <div class="multiinput_box">
+                                        <input type="text" id="ipt_search_plus_8">
+                                        <input type="button" id="btn_search_plus_8" class="btn_plus_ico">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">RDD</div>
+                                <div class="form_item">
+                                    <div id="dap_search_period_2" class="datepicker double"></div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">Loading Country</div>
+                                <div class="form_item">
+                                    <div class="multiinput_box">
+                                        <input type="text" id="ipt_search_pop_4">
+                                        <input type="button" class="btn_search_ico">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form_wrap">
+                            <div class="form_area">
+                                <div class="label">Loading Port</div>
+                                <div class="form_item">
+                                    <div class="multiinput_box">
+                                        <input type="text" id="ipt_search_pop_5">
+                                        <input type="button" class="btn_search_ico">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">Discharging Country</div>
+                                <div class="form_item">
+                                    <div class="multiinput_box">
+                                        <input type="text" id="ipt_search_pop_6">
+                                        <input type="button" class="btn_search_ico">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">Discharging Port</div>
+                                <div class="form_item">
+                                    <div class="multiinput_box">
+                                        <input type="text" id="ipt_search_pop_7">
+                                        <input type="button" class="btn_search_ico">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">Final Destination Country</div>
+                                <div class="form_item">
+                                    <div class="multiinput_box">
+                                        <input type="text" id="ipt_search_pop_8">
+                                        <input type="button" class="btn_search_ico">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form_wrap">
+                            <div class="form_area">
+                                <div class="label">Final Destination</div>
+                                <div class="form_item">
+                                    <div class="multiinput_box">
+                                        <input type="text" id="ipt_search_pop_9">
+                                        <input type="button" class="btn_search_ico">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">Final Destination State</div>
+                                <div class="form_item">
+                                    <div class="multiinput_box">
+                                        <input type="text" id="ipt_search_plus_9">
+                                        <input type="button" id="btn_search_plus_9" class="btn_plus_ico">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">Ship-to Party</div>
+                                <div class="form_item">
+                                    <div class="multiinput_box">
+                                        <input type="text" id="ipt_search_plus_10">
+                                        <input type="button" id="btn_search_plus_10" class="btn_plus_ico">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">Ship-to Name</div>
+                                <div class="form_item">
+                                    <div class="multiinput_box">
+                                        <input type="text" id="ipt_search_plus_11">
+                                        <input type="button" id="btn_search_plus_11" class="btn_plus_ico">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form_wrap">
+                            <div class="form_area">
+                                <div class="label">Ship-to City</div>
+                                <div class="form_item">
+                                    <div class="multiinput_box">
+                                        <input type="text" id="ipt_search_plus_12">
+                                        <input type="button" id="btn_search_plus_12" class="btn_plus_ico">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">Ship-to State</div>
+                                <div class="form_item">
+                                    <div class="multiinput_box">
+                                        <input type="text" id="ipt_search_pop_10">
+                                        <input type="button" class="btn_search_ico">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">Ship-to Postal</div>
+                                <div class="form_item">
+                                    <div class="multiinput_box">
+                                        <input type="text" id="ipt_search_plus_13">
+                                        <input type="button" id="btn_search_plus_13" class="btn_plus_ico">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">Ship-to Country</div>
+                                <div class="form_item">
+                                    <div class="multiinput_box">
+                                        <input type="text" id="ipt_search_pop_11">
+                                        <input type="button" class="btn_search_ico">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form_wrap">
+                            <div class="form_area">
+                                <div class="label">Shipping Point/Receiving Point</div>
+                                <div class="form_item">
+                                    <div class="multiinput_box">
+                                        <input type="text" id="ipt_search_plus_14">
+                                        <input type="button" id="btn_search_plus_14" class="btn_plus_ico">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">Storage Location</div>
+                                <div class="form_item">
+                                    <div class="multiinput_box">
+                                        <input type="text" id="ipt_search_plus_15">
+                                        <input type="button" id="btn_search_plus_15" class="btn_plus_ico">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">GBM</div>
+                                <div class="form_item">
+                                    <div id="cmb_search_10" class="dropdown_box"></div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">Sold-to Party</div>
+                                <div class="form_item">
+                                    <div class="multiinput_box">
+                                        <input type="text" id="ipt_search_plus_16">
+                                        <input type="button" id="btn_search_plus_16" class="btn_plus_ico">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form_wrap">
+                            <div class="form_area">
+                                <div class="label">Plant CD</div>
+                                <div class="form_item">
+                                    <input type="text" id="ipt_search_single_2" class="ipt_box">
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">SN Create Datetime</div>
+                                <div class="form_item">
+                                    <div id="dap_search_period_3" class="datepicker double"></div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">Item Cd.</div>
+                                <div class="form_item">
+                                    <div class="multiinput_box">
+                                        <input type="text" id="ipt_search_plus_17">
+                                        <input type="button" id="btn_search_plus_17" class="btn_plus_ico">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">PO No.</div>
+                                <div class="form_item">
+                                    <div class="multiinput_box">
+                                        <input type="text" id="ipt_search_plus_18">
+                                        <input type="button" id="btn_search_plus_18" class="btn_plus_ico">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="search_ctrl">
+                        <div class="search_set">
+                            <button type="button" class="btn_set">setting</button>
+                        </div>
+                        <div class="search_cnt">
+                            <button class="search_more">More Option</a>
+                        </div>
+                        <div class="search_btn button_group">
+                            <button type="button" class="btn">Reset</button>
+                            <button type="button" class="btn fill">Search</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid_wrap">
+                <div class="grid_header">
+                    <div class="left_area">
+                        <div class="count_wrap">
+                            <span class="text color1">1</span>
+                            <span class="text color2">20</span>
+                            <span class="text color3">400</span>
+                        </div>
+                        <div class="btn_wrap">
+                            <button type="button">Change Infomation</button>
+                            <button type="button">View Infomation</button>
+                            <button type="button">Create W/O</button>
+                            <button type="button">Mark not to make W/O</button>
+                        </div>
+                    </div>
+                    <div class="right_area">
+                        <div class="util_wrap">
+                            <div class="icon_dropdown iconDropdown">
+                                <button type="button" class="icon exceldown" title="When clicked, excel download.">excel download</button>
+                                <div class="list">
+                                    <ul>
+                                        <li><button type="button">Excel Download</button></li>
+                                        <li><button type="button">Excel Download All</button></li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="icon_dropdown iconDropdown">
+                                <button type="button" class="icon excelup" title="When clicked, excel upload.">excel upload</button>
+                                <div class="list">
+                                    <ul>
+                                        <li><button type="button">Excel Upload</button></li>
+                                        <li><button type="button">Excel Upload All</button></li>
+                                        <li><button type="button">Excel Template Download</button></li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="icon_dropdown iconDropdown">
+                                <button type="button" class="icon more">more</button>
+                                <div class="list">
+                                    <ul>
+                                        <li><button type="button">Setting</button></li>
+                                        <li><button type="button">Expand</button></li>
+                                        <li><button type="button">Collapse</button></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- grid -->
+                <div id="grd_1"></div>
+                <!-- //grid -->
+
+                <div class="grid_footer">
+                    <div class="right_area">
+                        <div class="button_group">
+                            <button type="button" class="btn">Reset</button>
+                            <button type="button" class="btn fill">Save</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <script type="text/javascript">
+            ENV = {
+                ID_GRD_1: '#grd_1',
+                
+                //search
+                ID_IPT_SEARCH_1: '#ipt_search_single_1',
+                ID_IPT_SEARCH_2: '#ipt_search_single_2',
+
+                ID_IPT_SEARCH_POP_1: '#ipt_search_pop_1',
+                ID_IPT_SEARCH_POP_2: '#ipt_search_pop_2',
+                ID_IPT_SEARCH_POP_3: '#ipt_search_pop_3',
+                ID_IPT_SEARCH_POP_4: '#ipt_search_pop_4',
+                ID_IPT_SEARCH_POP_5: '#ipt_search_pop_5',
+                ID_IPT_SEARCH_POP_6: '#ipt_search_pop_6',
+                ID_IPT_SEARCH_POP_7: '#ipt_search_pop_7',
+                ID_IPT_SEARCH_POP_8: '#ipt_search_pop_8',
+                ID_IPT_SEARCH_POP_9: '#ipt_search_pop_9',
+                ID_IPT_SEARCH_POP_10: '#ipt_search_pop_10',
+                ID_IPT_SEARCH_POP_11: '#ipt_search_pop_11',
+
+                ID_IPT_SEARCH_PLUS_1: '#ipt_search_plus_1',
+                ID_BTN_SEARCH_PLUS_1: '#btn_search_plus_1',
+                ID_IPT_SEARCH_PLUS_2: '#ipt_search_plus_2',
+                ID_BTN_SEARCH_PLUS_2: '#btn_search_plus_2',
+                ID_IPT_SEARCH_PLUS_3: '#ipt_search_plus_3',
+                ID_BTN_SEARCH_PLUS_3: '#btn_search_plus_3',
+                ID_IPT_SEARCH_PLUS_4: '#ipt_search_plus_4',
+                ID_BTN_SEARCH_PLUS_4: '#btn_search_plus_4',
+                ID_IPT_SEARCH_PLUS_5: '#ipt_search_plus_5',
+                ID_BTN_SEARCH_PLUS_5: '#btn_search_plus_5',
+                ID_IPT_SEARCH_PLUS_6: '#ipt_search_plus_6',
+                ID_BTN_SEARCH_PLUS_6: '#btn_search_plus_6',
+                ID_IPT_SEARCH_PLUS_7: '#ipt_search_plus_7',
+                ID_BTN_SEARCH_PLUS_7: '#btn_search_plus_7',
+                ID_IPT_SEARCH_PLUS_8: '#ipt_search_plus_8',
+                ID_BTN_SEARCH_PLUS_8: '#btn_search_plus_8',
+                ID_IPT_SEARCH_PLUS_9: '#ipt_search_plus_9',
+                ID_BTN_SEARCH_PLUS_9: '#btn_search_plus_9',
+                ID_IPT_SEARCH_PLUS_10: '#ipt_search_plus_10',
+                ID_BTN_SEARCH_PLUS_10: '#btn_search_plus_10',
+                ID_IPT_SEARCH_PLUS_11: '#ipt_search_plus_11',
+                ID_BTN_SEARCH_PLUS_11: '#btn_search_plus_11',
+                ID_IPT_SEARCH_PLUS_12: '#ipt_search_plus_12',
+                ID_BTN_SEARCH_PLUS_12: '#btn_search_plus_12',
+                ID_IPT_SEARCH_PLUS_13: '#ipt_search_plus_13',
+                ID_BTN_SEARCH_PLUS_13: '#btn_search_plus_13',
+                ID_IPT_SEARCH_PLUS_14: '#ipt_search_plus_14',
+                ID_BTN_SEARCH_PLUS_14: '#btn_search_plus_14',
+                ID_IPT_SEARCH_PLUS_15: '#ipt_search_plus_15',
+                ID_BTN_SEARCH_PLUS_15: '#btn_search_plus_15',
+                ID_IPT_SEARCH_PLUS_16: '#ipt_search_plus_16',
+                ID_BTN_SEARCH_PLUS_16: '#btn_search_plus_16',
+                ID_IPT_SEARCH_PLUS_17: '#ipt_search_plus_17',
+                ID_BTN_SEARCH_PLUS_17: '#btn_search_plus_17',
+                ID_IPT_SEARCH_PLUS_18: '#ipt_search_plus_18',
+                ID_BTN_SEARCH_PLUS_18: '#btn_search_plus_18',
+
+                ID_CMB_SEARCH_1: '#cmb_search_1',
+                ID_CMB_SEARCH_2: '#cmb_search_2',
+                ID_CMB_SEARCH_3: '#cmb_search_3',
+                ID_CMB_SEARCH_4: '#cmb_search_4',
+                ID_CMB_SEARCH_5: '#cmb_search_5',
+                ID_CMB_SEARCH_6: '#cmb_search_6',
+                ID_CMB_SEARCH_7: '#cmb_search_7',
+                ID_CMB_SEARCH_8: '#cmb_search_8',
+                ID_CMB_SEARCH_9: '#cmb_search_9',
+                ID_CMB_SEARCH_10: '#cmb_search_10',
+
+                ID_DAP_SEARCH_PERIOD_1: '#dap_search_period_1',
+                ID_DAP_SEARCH_PERIOD_2: '#dap_search_period_2',
+                ID_DAP_SEARCH_PERIOD_3: '#dap_search_period_3',
+            };
+        </script>
+        
+        <!-- cello 공통소스 -->
+        <script type="text/javascript" src="../../../../@@web/js/extlibs/jquery-1.11.3.min.js"></script>
+        <script type="text/javascript" src="../../../../@@web/js/aui/aui-all.min.js"></script>
+        <script type="text/javascript" src="../../../../@@fis/js/fis/FisCommon.js"></script>
+        <script type="text/javascript" src="../../../../@@web/js/common/commonComponent.js"></script>
+        <script type="text/javascript" src="../../../../@@web/js/common/commonUtil.js"></script>
+        <!-- //cello 공통소스 -->
+        
+        <script type="text/javascript" src="../../../../js/fis/naib/asncntrl/2-1-1-SnList.js"></script>
+        
+        <!-- naib 전용소스 -->
+        <script type="text/javascript" src="../../../../js/fis/naib/ui_common.js"></script>
+        <!-- //naib 전용소스 -->
+    </body>
+</html>

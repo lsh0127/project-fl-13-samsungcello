@@ -1,0 +1,1018 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+    <head>
+        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta charset="utf-8" />
+        <!-- cello 공통소스 -->
+        <script type="text/javascript" src="../../../../@@web/js/extlibs/gettheme.js"></script>
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/common.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/header.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/left.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/layout.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/btn.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/component.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/aui/aui-widgets-v3.4.x.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/aui/aui.jqxfileupload.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/ext/jqx.base.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/ext/jqx.tab1.css" />
+        <!-- //cello 공통소스 -->
+
+        <!-- naib 전용소스 -->
+        <link rel="stylesheet" type="text/css" href="../../../../css/fis/naib/naib.css" />
+        <!-- //naib 전용소스 -->
+    </head>
+    <body>
+        <div class="naib">
+            <div class="depthbox1 fix">
+                <h1 id="title01">SN List</h1>
+                <div class="dir_align">
+                    <div class="btnbox">
+                        <span title="Help" class="tophelp"></span>
+                        <span title="Hide/Show Search Box" class="tophide"></span>
+                    </div>
+                    <dl class="fix" id="locationinfo">
+                        <dt>NA IBOS</dt>
+                        <dt>Order Info</dt>
+                        <dt><strong>SN/ASN</strong></dt>
+                    </dl>
+                </div>
+            </div>
+
+            <div class="search_wrap">
+                <div class="search_area">
+                    <div class="form_wrap">
+                        <div class="form_area">
+                            <div class="label">W/O Create Datetime</div>
+                            <div class="form_item">
+                                <div id="dap_search_period_1" class="datepicker double"></div>
+                            </div>
+                        </div>
+                        <div class="form_area">
+                            <div class="label">W/O Status</div>
+                            <div class="form_item">
+                                <div id="cmb_search_1" class="dropdown_box"></div>
+                            </div>
+                        </div>
+                        <div class="form_area">
+                            <div class="label">W/O No</div>
+                            <div class="form_item">
+                                <div class="multiinput_box">
+                                    <input type="text" id="ipt_search_plus_1">
+                                    <input type="button" id="btn_search_plus_1" class="btn_plus_ico">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form_area">
+                            <div class="label">MBL No</div>
+                            <div class="form_item">
+                                <div class="multiinput_box">
+                                    <input type="text" id="ipt_search_plus_2">
+                                    <input type="button" id="btn_search_plus_2" class="btn_plus_ico">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="form_wrap">
+                        <div class="form_area">
+                            <div class="label">Container No</div>
+                            <div class="form_item">
+                                <div class="multiinput_box">
+                                    <input type="text" id="ipt_search_plus_3">
+                                    <input type="button" id="btn_search_plus_3" class="btn_plus_ico">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form_area">
+                            <div class="label">T/O No.</div>
+                            <div class="form_item">
+                                <div class="multiinput_box">
+                                    <input type="text" id="ipt_search_plus_4">
+                                    <input type="button" id="btn_search_plus_4" class="btn_plus_ico">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form_area">
+                            <div class="label">Customer ID</div>
+                            <div class="form_item">
+                                <div class="multiinput_box">
+                                    <input type="text" id="ipt_search_pop_1">
+                                    <input type="button" class="btn_search_ico">
+                                </div>
+                            </div>
+                        </div>
+                        <!-- 수정 20230324 : 삭제
+                        <div class="form_area">
+                            <div class="label">Customer Biz Unit Code</div>
+                            <div class="form_item">
+                                <div class="multiinput_box">
+                                    <input type="text" id="ipt_search_pop_2">
+                                    <input type="button" class="btn_search_ico">
+                                </div>
+                            </div>
+                        </div>
+                        -->
+                    </div>
+
+                    <div class="search_inner">
+                        <div class="form_wrap">
+                            <div class="form_area">
+                                <div class="label">W/O Process Status Group Code</div>
+                                <div class="form_item">
+                                    <div id="cmb_search_2" class="dropdown_box"></div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">W/O Process Status Detail Code</div>
+                                <div class="form_item">
+                                    <div class="multiinput_box">
+                                        <input type="text" id="ipt_search_pop_3">
+                                        <input type="button" class="btn_search_ico">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">W/O Progress Type</div>
+                                <div class="form_item">
+                                    <div id="cmb_search_3" class="dropdown_box"></div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">W/O Create User ID</div>
+                                <div class="form_item">
+                                    <input type="text" id="ipt_search_single_1" class="ipt_box">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form_wrap">
+                            <div class="form_area">
+                                <div class="label">PO No</div>
+                                <div class="form_item">
+                                    <div class="multiinput_box">
+                                        <input type="text" id="ipt_search_plus_5">
+                                        <input type="button" id="btn_search_plus_5" class="btn_plus_ico">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">RDD</div>
+                                <div class="form_item">
+                                    <div id="dap_search_period_2" class="datepicker double"></div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">Receiving Point</div>
+                                <div class="form_item">
+                                    <input type="text" id="ipt_search_single_2" class="ipt_box">
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">Storage Location</div>
+                                <div class="form_item">
+                                    <input type="text" id="ipt_search_single_3" class="ipt_box">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form_wrap">
+                            <div class="form_area">
+                                <div class="label">DST</div>
+                                <div class="form_item">
+                                    <div id="cmb_search_4" class="dropdown_box"></div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">Ship-to Type</div>
+                                <div class="form_item">
+                                    <div id="cmb_search_5" class="dropdown_box"></div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">Service Term</div>
+                                <div class="form_item">
+                                    <div id="cmb_search_6" class="dropdown_box"></div>
+                                </div>
+                            </div>
+                            <!-- 수정 20230324 : 삭제
+                            <div class="form_area">
+                                <div class="label">Trans Loading Y/N</div>
+                                <div class="form_item">
+                                    <div id="cmb_search_7" class="dropdown_box"></div>
+                                </div>
+                            </div>
+                            -->
+                        </div>
+                        <div class="form_wrap">
+                            <!-- 수정 20230324 : 삭제
+                            <div class="form_area">
+                                <div class="label">DirShip Y/N</div>
+                                <div class="form_item">
+                                    <div id="cmb_search_8" class="dropdown_box"></div>
+                                </div>
+                            </div>
+                            -->
+                            <!-- 수정 20230328 : 삭제
+                            <div class="form_area">
+                                <div class="label">Door Term Y/N</div>
+                                <div class="form_item">
+                                    <div id="cmb_search_9" class="dropdown_box"></div>
+                                </div>
+                            </div>
+                            -->
+                            <div class="form_area">
+                                <div class="label">ODCY Y/N</div>
+                                <div class="form_item">
+                                    <div id="cmb_search_10" class="dropdown_box"></div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">Pre-Pull Y/N</div>
+                                <div class="form_item">
+                                    <div id="cmb_search_11" class="dropdown_box"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form_wrap">
+                            <div class="form_area">
+                                <div class="label">Diversion Y/N</div>
+                                <div class="form_item">
+                                    <div id="cmb_search_12" class="dropdown_box"></div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">Reroute Y/N</div>
+                                <div class="form_item">
+                                    <div id="cmb_search_13" class="dropdown_box"></div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">Dedicated Chassis Use Y/N</div>
+                                <div class="form_item">
+                                    <div id="cmb_search_14" class="dropdown_box"></div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">IOD Y/N</div>
+                                <div class="form_item">
+                                    <div id="cmb_search_15" class="dropdown_box"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form_wrap">
+                            <div class="form_area">
+                                <div class="label">POD Y/N</div>
+                                <div class="form_item">
+                                    <div id="cmb_search_16" class="dropdown_box"></div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">Bobtail Use Y/N</div>
+                                <div class="form_item">
+                                    <div id="cmb_search_17" class="dropdown_box"></div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">Container Type</div>
+                                <div class="form_item">
+                                    <div id="cmb_search_18" class="dropdown_box"></div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">Seal No</div>
+                                <div class="form_item">
+                                    <div class="multiinput_box">
+                                        <input type="text" id="ipt_search_plus_6">
+                                        <input type="button" id="btn_search_plus_6" class="btn_plus_ico">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form_wrap">
+                            <div class="form_area">
+                                <div class="label">GBM</div>
+                                <div class="form_item">
+                                    <input type="text" id="ipt_search_single_4" class="ipt_box">
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">Plant CD</div>
+                                <div class="form_item">
+                                    <div class="multiinput_box">
+                                        <input type="text" id="ipt_search_plus_7">
+                                        <input type="button" id="btn_search_plus_7" class="btn_plus_ico">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">Vessel Name</div>
+                                <div class="form_item">
+                                    <input type="text" id="ipt_search_single_5" class="ipt_box">
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">Voyage No.</div>
+                                <div class="form_item">
+                                    <input type="text" id="ipt_search_single_6" class="ipt_box">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form_wrap">
+                            <div class="form_area">
+                                <div class="label">DEM Alret</div>
+                                <div class="form_item">
+                                    <div id="cmb_search_19" class="dropdown_box"></div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">DET Alret</div>
+                                <div class="form_item">
+                                    <div id="cmb_search_20" class="dropdown_box"></div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">SSL SCAC Code</div>
+                                <div class="form_item">
+                                    <div class="multiinput_box">
+                                        <input type="text" id="ipt_search_pop_4">
+                                        <input type="button" class="btn_search_ico">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">Rail Company SCAC Code</div>
+                                <div class="form_item">
+                                    <div class="multiinput_box">
+                                        <input type="text" id="ipt_search_pop_5">
+                                        <input type="button" class="btn_search_ico">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form_wrap">
+                            <div class="form_area">
+                                <div class="label">Trucker SCAC Code</div>
+                                <div class="form_item">
+                                    <div class="multiinput_box">
+                                        <input type="text" id="ipt_search_pop_6">
+                                        <input type="button" class="btn_search_ico">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">Loading UN/LO code</div>
+                                <div class="form_item">
+                                    <div class="multiinput_box">
+                                        <input type="text" id="ipt_search_pop_7">
+                                        <input type="button" class="btn_search_ico">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">Discharging UN/LO code</div>
+                                <div class="form_item">
+                                    <div class="multiinput_box">
+                                        <input type="text" id="ipt_search_pop_8">
+                                        <input type="button" class="btn_search_ico">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">S/A Destination UN/LO code</div>
+                                <div class="form_item">
+                                    <div class="multiinput_box">
+                                        <input type="text" id="ipt_search_pop_9">
+                                        <input type="button" class="btn_search_ico">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form_wrap">
+                            <div class="form_area">
+                                <div class="label">S/A Destination State Cd.</div>
+                                <div class="form_item">
+                                    <!-- 수정 20230328 : 변경 -->
+                                    <div class="multiinput_box">
+                                        <input type="text" id="ipt_search_plus_11">
+                                        <input type="button" id="btn_search_plus_11" class="btn_plus_ico">
+                                    </div>
+                                    <!-- //수정 20230328 : 변경 -->
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">Pickup Firms Code</div>
+                                <div class="form_item">
+                                    <div class="multiinput_box">
+                                        <input type="text" id="ipt_search_pop_11">
+                                        <input type="button" class="btn_search_ico">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">Pickup No</div>
+                                <div class="form_item">
+                                    <div class="multiinput_box">
+                                        <input type="text" id="ipt_search_plus_8">
+                                        <input type="button" id="btn_search_plus_8" class="btn_plus_ico">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">Return Firms Code</div>
+                                <div class="form_item">
+                                    <input type="text" id="ipt_search_single_7" class="ipt_box">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form_wrap">
+                            <div class="form_area">
+                                <div class="label">Final Destination Name</div>
+                                <div class="form_item">
+                                    <input type="text" id="ipt_search_single_8" class="ipt_box">
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">Ship-to Party</div>
+                                <div class="form_item">
+                                    <input type="text" id="ipt_search_single_9" class="ipt_box">
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">Ship-to Name</div>
+                                <div class="form_item">
+                                    <input type="text" id="ipt_search_single_10" class="ipt_box">
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">WH ID</div>
+                                <div class="form_item">
+                                    <div class="multiinput_box">
+                                        <input type="text" id="ipt_search_pop_12">
+                                        <input type="button" class="btn_search_ico">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form_wrap">
+                            <div class="form_area">
+                                <div class="label">ODCY Work Order No</div>
+                                <div class="form_item">
+                                    <div class="multiinput_box">
+                                        <input type="text" id="ipt_search_plus_9">
+                                        <input type="button" id="btn_search_plus_9" class="btn_plus_ico">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">ODCY Shuttle W/O Trucker SCAC</div>
+                                <div class="form_item">
+                                    <div class="multiinput_box">
+                                        <input type="text" id="ipt_search_pop_13">
+                                        <input type="button" class="btn_search_ico">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">ODCY ID</div>
+                                <div class="form_item">
+                                    <div class="multiinput_box">
+                                        <input type="text" id="ipt_search_pop_14">
+                                        <input type="button" class="btn_search_ico">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">ODCY Pile Code</div>
+                                <div class="form_item">
+                                    <div class="multiinput_box">
+                                        <input type="text" id="ipt_search_plus_10">
+                                        <input type="button" id="btn_search_plus_10" class="btn_plus_ico">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form_wrap">
+                            <div class="form_area">
+                                <div class="label">General Remarks</div>
+                                <div class="form_item">
+                                    <input type="text" id="ipt_search_single_11" class="ipt_box">
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">Shipping Date</div>
+                                <div class="form_item">
+                                    <div id="dap_search_period_3" class="datepicker double"></div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">Loading Port ATD</div>
+                                <div class="form_item">
+                                    <div id="dap_search_period_4" class="datepicker double"></div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">Discharging Port ETA</div>
+                                <div class="form_item">
+                                    <div id="dap_search_period_5" class="datepicker double"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form_wrap">
+                            <div class="form_area">
+                                <div class="label">Discharging Anchor ATA (Outer port ATA)</div>
+                                <div class="form_item">
+                                    <div id="dap_search_period_6" class="datepicker double"></div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">Discharging Port ATA</div>
+                                <div class="form_item">
+                                    <div id="dap_search_period_7" class="datepicker double"></div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">Discharging Port ACD</div>
+                                <div class="form_item">
+                                    <div id="dap_search_period_8" class="datepicker double"></div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">DEM LFD</div>
+                                <div class="form_item">
+                                    <div id="dap_search_period_9" class="datepicker double"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form_wrap">
+                            <div class="form_area">
+                                <div class="label">Rail ATD</div>
+                                <div class="form_item">
+                                    <div id="dap_search_period_10" class="datepicker double"></div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">Rail ETA</div>
+                                <div class="form_item">
+                                    <div id="dap_search_period_11" class="datepicker double"></div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">Rail ATA</div>
+                                <div class="form_item">
+                                    <div id="dap_search_period_12" class="datepicker double"></div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">Rail ATU</div>
+                                <div class="form_item">
+                                    <div id="dap_search_period_13" class="datepicker double"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form_wrap">
+                            <div class="form_area">
+                                <div class="label">Rail Ramp Stack Status</div>
+                                <div class="form_item">
+                                    <div id="cmb_search_21" class="dropdown_box"></div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">Rail Ramp Stacked YN</div>
+                                <div class="form_item">
+                                    <div id="cmb_search_22" class="dropdown_box"></div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">Terminal Available YN</div>
+                                <div class="form_item">
+                                    <div id="cmb_search_23" class="dropdown_box"></div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">Terminal Available Date</div>
+                                <div class="form_item">
+                                    <div id="dap_search_period_14" class="datepicker double"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form_wrap">
+                            <div class="form_area">
+                                <div class="label">Terminal Appointment Date</div>
+                                <div class="form_item">
+                                    <div id="dap_search_period_15" class="datepicker double"></div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">Terminal Planned Pickup Date</div>
+                                <div class="form_item">
+                                    <div id="dap_search_period_16" class="datepicker double"></div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">Planned Delivery Date</div>
+                                <div class="form_item">
+                                    <div id="dap_search_period_17" class="datepicker double"></div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">Delivery Appointment DateTime</div>
+                                <div class="form_item">
+                                    <div id="dap_search_period_18" class="datepicker double"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form_wrap">
+                            <div class="form_area">
+                                <div class="label">Terminal Gate-out</div>
+                                <div class="form_item">
+                                    <div id="dap_search_period_19" class="datepicker double"></div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">DET LFD</div>
+                                <div class="form_item">
+                                    <div id="dap_search_period_20" class="datepicker double"></div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">ODCY Gate-in (IOD)</div>
+                                <div class="form_item">
+                                    <div id="dap_search_period_21" class="datepicker double"></div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">ODCY Planned Pickup Date</div>
+                                <div class="form_item">
+                                    <div id="dap_search_period_22" class="datepicker double"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form_wrap">
+                            <div class="form_area">
+                                <div class="label">ODCY Gate-out</div>
+                                <div class="form_item">
+                                    <div id="dap_search_period_23" class="datepicker double"></div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">Pre-Pull Gate-in</div>
+                                <div class="form_item">
+                                    <div id="dap_search_period_24" class="datepicker double"></div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">Pre-Pull Planned Pickup Date</div>
+                                <div class="form_item">
+                                    <div id="dap_search_period_25" class="datepicker double"></div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">Pre-Pull Gate-out</div>
+                                <div class="form_item">
+                                    <div id="dap_search_period_26" class="datepicker double"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form_wrap">
+                            <div class="form_area">
+                                <div class="label">Actual Delivery DateTime (IOD)</div>
+                                <div class="form_item">
+                                    <div id="dap_search_period_27" class="datepicker double"></div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">Drop & Hook Y/N</div>
+                                <div class="form_item">
+                                    <div id="cmb_search_24" class="dropdown_box"></div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">Empty Notice Sent Datetime</div>
+                                <div class="form_item">
+                                    <div id="dap_search_period_28" class="datepicker double"></div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">W/H GR Request Datetime</div>
+                                <div class="form_item">
+                                    <div id="dap_search_period_29" class="datepicker double"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form_wrap">
+                            <div class="form_area">
+                                <div class="label">W/H GR Datetime</div>
+                                <div class="form_item">
+                                    <div id="dap_search_period_30" class="datepicker double"></div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">Bobtail Planned Pickup Date</div>
+                                <div class="form_item">
+                                    <div id="dap_search_period_31" class="datepicker double"></div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">Empty Return</div>
+                                <div class="form_item">
+                                    <div id="dap_search_period_32" class="datepicker double"></div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">Group ID</div><!-- 수정 20230324 : 텍스트 변경 -->
+                                <div class="form_item">
+                                    <div class="multiinput_box">
+                                        <input type="text" id="ipt_search_pop_15">
+                                        <input type="button" class="btn_search_ico">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form_wrap">
+                            <div class="form_area">
+                                <div class="label">SN No</div>
+                                <div class="form_item">
+                                    <input type="text" id="ipt_search_single_12" class="ipt_box">
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">PO No</div>
+                                <div class="form_item">
+                                    <input type="text" id="ipt_search_single_13" class="ipt_box">
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">Storage Location</div>
+                                <div class="form_item">
+                                    <input type="text" id="ipt_search_single_14" class="ipt_box">
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">Item Code</div>
+                                <div class="form_item">
+                                    <input type="text" id="ipt_search_single_15" class="ipt_box">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="search_ctrl">
+                        <div class="search_set">
+                            <button type="button" class="btn_set">setting</button>
+                        </div>
+                        <div class="search_cnt">
+                            <button class="search_more">More Option</a>
+                        </div>
+                        <div class="search_btn button_group">
+                            <button type="button" class="btn">Reset</button>
+                            <button type="button" class="btn fill">Search</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid_wrap">
+                <div class="grid_header">
+                    <div class="left_area">
+                        <div class="count_wrap">
+                            <span class="text color1">1</span>
+                            <span class="text color2">20</span>
+                            <span class="text color3">400</span>
+                        </div>
+                        <div class="btn_wrap">
+                            <button type="button">Change Info</button>
+                            <button type="button">View Info</button>
+                            <button type="button">RateShop</button>
+                            <div class="icon_dropdown iconDropdown">
+                                <button type="button" class="btn">ODCY</button>
+                                <div class="list">
+                                    <ul>
+                                        <li><button type="button">Create ODCY W/O</button></li>
+                                        <li><button type="button">Cancel ODCY W/O</button></li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <button type="button">Update Visibility</button>
+                            <div class="icon_dropdown iconDropdown">
+                                <button type="button" class="btn">Management</button>
+                                <div class="list">
+                                    <ul>
+                                        <li><button type="button">LFD mgmt.</button></li>
+                                        <li><button type="button">Stack Status mgmt.</button></li>
+                                        <li><button type="button">Cancel ASN</button></li>
+                                        <li><button type="button">Create ASN</button></li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="icon_dropdown iconDropdown">
+                                <button type="button" class="btn">Match Info</button>
+                                <div class="list">
+                                    <ul>
+                                        <li><button type="button">Group Mapping</button></li>
+                                        <li><button type="button">WH ID Mapping</button></li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="icon_dropdown iconDropdown">
+                                <button type="button" class="btn">Request Tender</button>
+                                <div class="list">
+                                    <ul>
+                                        <li><button type="button">Send Tender Email</button></li>
+                                        <li><button type="button">Send Tender Cancellation Email</button></li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="icon_dropdown iconDropdown">
+                                <button type="button" class="btn">Update AN</button>
+                                <div class="list">
+                                    <ul>
+                                        <li><button type="button">Input Firms Code</button></li>
+                                        <li><button type="button">nput Pickup No</button></li>
+                                        <li><button type="button">Cancel ASN</button></li>
+                                        <li><button type="button">Create ASN</button></li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="icon_dropdown iconDropdown">
+                                <button type="button" class="btn">Diversion/Reroute/TL</button>
+                                <div class="list">
+                                    <ul>
+                                        <li><button type="button">Assign and Cancel exist Tender</button></li>
+                                        <li><button type="button">Cancel Assigned</button></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="right_area">
+                        <div class="util_wrap">
+                            <div class="icon_dropdown iconDropdown">
+                                <button type="button" class="icon exceldown" title="When clicked, excel download.">excel download</button>
+                                <div class="list">
+                                    <ul>
+                                        <li><button type="button">Excel Download</button></li>
+                                        <li><button type="button">Excel Download All</button></li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="icon_dropdown iconDropdown">
+                                <button type="button" class="icon more">more</button>
+                                <div class="list">
+                                    <ul>
+                                        <li><button type="button">Setting</button></li>
+                                        <li><button type="button">Expand</button></li>
+                                        <li><button type="button">Collapse</button></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- grid -->
+                <div id="grd_1"></div>
+                <!-- //grid -->
+
+                <div class="grid_footer">
+                    <div class="right_area">
+                        <div class="button_group">
+                            <button type="button" class="btn">Reset</button>
+                            <button type="button" class="btn fill">Save</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <script type="text/javascript">
+            ENV = {
+                ID_GRD_1: '#grd_1',
+                
+                //search
+                ID_IPT_SEARCH_SINGLE_1: '#ipt_search_single_1',
+                ID_IPT_SEARCH_SINGLE_2: '#ipt_search_single_2',
+                ID_IPT_SEARCH_SINGLE_3: '#ipt_search_single_3',
+                ID_IPT_SEARCH_SINGLE_4: '#ipt_search_single_4',
+                ID_IPT_SEARCH_SINGLE_5: '#ipt_search_single_5',
+                ID_IPT_SEARCH_SINGLE_6: '#ipt_search_single_6',
+                ID_IPT_SEARCH_SINGLE_7: '#ipt_search_single_7',
+                ID_IPT_SEARCH_SINGLE_8: '#ipt_search_single_8',
+                ID_IPT_SEARCH_SINGLE_9: '#ipt_search_single_9',
+                ID_IPT_SEARCH_SINGLE_10: '#ipt_search_single_10',
+                ID_IPT_SEARCH_SINGLE_11: '#ipt_search_single_11',
+                ID_IPT_SEARCH_SINGLE_12: '#ipt_search_single_12',
+                ID_IPT_SEARCH_SINGLE_13: '#ipt_search_single_13',
+                ID_IPT_SEARCH_SINGLE_14: '#ipt_search_single_14',
+                ID_IPT_SEARCH_SINGLE_15: '#ipt_search_single_15',
+
+                ID_IPT_SEARCH_POP_1: '#ipt_search_pop_1',
+                // ID_IPT_SEARCH_POP_2: '#ipt_search_pop_2',
+                ID_IPT_SEARCH_POP_3: '#ipt_search_pop_3',
+                ID_IPT_SEARCH_POP_4: '#ipt_search_pop_4',
+                ID_IPT_SEARCH_POP_5: '#ipt_search_pop_5',
+                ID_IPT_SEARCH_POP_6: '#ipt_search_pop_6',
+                ID_IPT_SEARCH_POP_7: '#ipt_search_pop_7',
+                ID_IPT_SEARCH_POP_8: '#ipt_search_pop_8',
+                ID_IPT_SEARCH_POP_9: '#ipt_search_pop_9',
+                // ID_IPT_SEARCH_POP_10: '#ipt_search_pop_10',
+                ID_IPT_SEARCH_POP_11: '#ipt_search_pop_11',
+                ID_IPT_SEARCH_POP_12: '#ipt_search_pop_12',
+                ID_IPT_SEARCH_POP_13: '#ipt_search_pop_13',
+                ID_IPT_SEARCH_POP_14: '#ipt_search_pop_14',
+                ID_IPT_SEARCH_POP_15: '#ipt_search_pop_15',
+
+                ID_IPT_SEARCH_PLUS_1: '#ipt_search_plus_1',
+                ID_BTN_SEARCH_PLUS_1: '#btn_search_plus_1',
+                ID_IPT_SEARCH_PLUS_2: '#ipt_search_plus_2',
+                ID_BTN_SEARCH_PLUS_2: '#btn_search_plus_2',
+                ID_IPT_SEARCH_PLUS_3: '#ipt_search_plus_3',
+                ID_BTN_SEARCH_PLUS_3: '#btn_search_plus_3',
+                ID_IPT_SEARCH_PLUS_4: '#ipt_search_plus_4',
+                ID_BTN_SEARCH_PLUS_4: '#btn_search_plus_4',
+                ID_IPT_SEARCH_PLUS_5: '#ipt_search_plus_5',
+                ID_BTN_SEARCH_PLUS_5: '#btn_search_plus_5',
+                ID_IPT_SEARCH_PLUS_6: '#ipt_search_plus_6',
+                ID_BTN_SEARCH_PLUS_6: '#btn_search_plus_6',
+                ID_IPT_SEARCH_PLUS_7: '#ipt_search_plus_7',
+                ID_BTN_SEARCH_PLUS_7: '#btn_search_plus_7',
+                ID_IPT_SEARCH_PLUS_8: '#ipt_search_plus_8',
+                ID_BTN_SEARCH_PLUS_8: '#btn_search_plus_8',
+                ID_IPT_SEARCH_PLUS_9: '#ipt_search_plus_9',
+                ID_BTN_SEARCH_PLUS_9: '#btn_search_plus_9',
+                ID_IPT_SEARCH_PLUS_10: '#ipt_search_plus_10',
+                ID_BTN_SEARCH_PLUS_10: '#btn_search_plus_10',
+                ID_IPT_SEARCH_PLUS_11: '#ipt_search_plus_11',
+                ID_BTN_SEARCH_PLUS_11: '#btn_search_plus_11',
+
+                ID_CMB_SEARCH_1: '#cmb_search_1',
+                ID_CMB_SEARCH_2: '#cmb_search_2',
+                ID_CMB_SEARCH_3: '#cmb_search_3',
+                ID_CMB_SEARCH_4: '#cmb_search_4',
+                ID_CMB_SEARCH_5: '#cmb_search_5',
+                ID_CMB_SEARCH_6: '#cmb_search_6',
+                // ID_CMB_SEARCH_7: '#cmb_search_7',
+                // ID_CMB_SEARCH_8: '#cmb_search_8',
+                // ID_CMB_SEARCH_9: '#cmb_search_9',
+                ID_CMB_SEARCH_10: '#cmb_search_10',
+                ID_CMB_SEARCH_11: '#cmb_search_11',
+                ID_CMB_SEARCH_12: '#cmb_search_12',
+                ID_CMB_SEARCH_13: '#cmb_search_13',
+                ID_CMB_SEARCH_14: '#cmb_search_14',
+                ID_CMB_SEARCH_15: '#cmb_search_15',
+                ID_CMB_SEARCH_16: '#cmb_search_16',
+                ID_CMB_SEARCH_17: '#cmb_search_17',
+                ID_CMB_SEARCH_18: '#cmb_search_18',
+                ID_CMB_SEARCH_19: '#cmb_search_19',
+                ID_CMB_SEARCH_20: '#cmb_search_20',
+                ID_CMB_SEARCH_21: '#cmb_search_21',
+                ID_CMB_SEARCH_22: '#cmb_search_22',
+                ID_CMB_SEARCH_23: '#cmb_search_23',
+                ID_CMB_SEARCH_24: '#cmb_search_24',
+
+                ID_DAP_SEARCH_PERIOD_1: '#dap_search_period_1',
+                ID_DAP_SEARCH_PERIOD_2: '#dap_search_period_2',
+                ID_DAP_SEARCH_PERIOD_3: '#dap_search_period_3',
+                ID_DAP_SEARCH_PERIOD_4: '#dap_search_period_4',
+                ID_DAP_SEARCH_PERIOD_5: '#dap_search_period_5',
+                ID_DAP_SEARCH_PERIOD_6: '#dap_search_period_6',
+                ID_DAP_SEARCH_PERIOD_7: '#dap_search_period_7',
+                ID_DAP_SEARCH_PERIOD_8: '#dap_search_period_8',
+                ID_DAP_SEARCH_PERIOD_9: '#dap_search_period_9',
+                ID_DAP_SEARCH_PERIOD_10: '#dap_search_period_10',
+                ID_DAP_SEARCH_PERIOD_11: '#dap_search_period_11',
+                ID_DAP_SEARCH_PERIOD_12: '#dap_search_period_12',
+                ID_DAP_SEARCH_PERIOD_13: '#dap_search_period_13',
+                ID_DAP_SEARCH_PERIOD_14: '#dap_search_period_14',
+                ID_DAP_SEARCH_PERIOD_15: '#dap_search_period_15',
+                ID_DAP_SEARCH_PERIOD_16: '#dap_search_period_16',
+                ID_DAP_SEARCH_PERIOD_17: '#dap_search_period_17',
+                ID_DAP_SEARCH_PERIOD_18: '#dap_search_period_18',
+                ID_DAP_SEARCH_PERIOD_19: '#dap_search_period_19',
+                ID_DAP_SEARCH_PERIOD_20: '#dap_search_period_20',
+                ID_DAP_SEARCH_PERIOD_21: '#dap_search_period_21',
+                ID_DAP_SEARCH_PERIOD_22: '#dap_search_period_22',
+                ID_DAP_SEARCH_PERIOD_23: '#dap_search_period_23',
+                ID_DAP_SEARCH_PERIOD_24: '#dap_search_period_24',
+                ID_DAP_SEARCH_PERIOD_25: '#dap_search_period_25',
+                ID_DAP_SEARCH_PERIOD_26: '#dap_search_period_26',
+                ID_DAP_SEARCH_PERIOD_27: '#dap_search_period_27',
+                ID_DAP_SEARCH_PERIOD_28: '#dap_search_period_28',
+                ID_DAP_SEARCH_PERIOD_29: '#dap_search_period_29',
+                ID_DAP_SEARCH_PERIOD_30: '#dap_search_period_30',
+                ID_DAP_SEARCH_PERIOD_31: '#dap_search_period_31',
+                ID_DAP_SEARCH_PERIOD_32: '#dap_search_period_32',
+            };
+        </script>
+        
+        <!-- cello 공통소스 -->
+        <script type="text/javascript" src="../../../../@@web/js/extlibs/jquery-1.11.3.min.js"></script>
+        <script type="text/javascript" src="../../../../@@web/js/aui/aui-all.min.js"></script>
+        <script type="text/javascript" src="../../../../@@fis/js/fis/FisCommon.js"></script>
+        <script type="text/javascript" src="../../../../@@web/js/common/commonComponent.js"></script>
+        <script type="text/javascript" src="../../../../@@web/js/common/commonUtil.js"></script>
+        <!-- //cello 공통소스 -->
+        
+        <script type="text/javascript" src="../../../../js/fis/naib/asncntrl/2-2-1-WoList.js"></script>
+        
+        <!-- naib 전용소스 -->
+        <script type="text/javascript" src="../../../../js/fis/naib/ui_common.js"></script>
+        <!-- //naib 전용소스 -->
+    </body>
+</html>

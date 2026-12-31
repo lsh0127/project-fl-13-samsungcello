@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+    <head>
+        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta charset="utf-8" />
+        <!-- cello 공통소스 -->
+        <script type="text/javascript" src="../../../../@@web/js/extlibs/gettheme.js"></script>
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/common.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/header.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/left.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/layout.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/btn.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/component.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/aui/aui-widgets-v3.4.x.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/aui/aui.jqxfileupload.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/ext/jqx.base.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/ext/jqx.tab1.css" />
+        <!-- //cello 공통소스 -->
+
+        <!-- naib 전용소스 -->
+        <link rel="stylesheet" type="text/css" href="../../../../css/fis/naib/naib.css" />
+        <!-- //naib 전용소스 -->
+    </head>
+    <body>
+        <div class="naib">
+            <div class="depthbox1 fix">
+                <h1 id="title01">Port CY Master</h1>
+                <div class="dir_align">
+                    <div class="btnbox">
+                        <span title="Help" class="tophelp"></span>
+                        <span title="Hide/Show Search Box" class="tophide"></span>
+                    </div>
+                    <dl class="fix" id="locationinfo">
+                        <dt>NA IBOS</dt>
+                        <dt>Master</dt>
+                        <dt><strong>Port CY Master</strong></dt>
+                    </dl>
+                </div>
+            </div>
+
+            <div class="search_wrap">
+                <div class="search_area">
+                    <div class="form_wrap">
+                        <div class="form_area">
+                            <div class="label">Shipper ID</div>
+                            <div class="form_item">
+                                <div class="multiinput_box">
+                                    <input type="text" id="ipt_search_pop_1">
+                                    <input type="button" class="btn_search_ico">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form_area">
+                            <div class="label">CY ID</div>
+                            <div class="form_item">
+                                <div class="multiinput_box">
+                                    <input type="text" id="ipt_search_multiinput_1">
+                                    <input type="button" id="btn_search_multiinput_1" class="btn_plus_ico">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form_area">
+                            <div class="label">CY Name</div>
+                            <div class="form_item">
+                                <input type="text" id="ipt_search_input_1" class="ipt_box">
+                            </div>
+                        </div>
+                        <div class="form_area">
+                            <div class="label">CY Description</div>
+                            <div class="form_item">
+                                <input type="text" id="ipt_search_input_2" class="ipt_box">
+                            </div>
+                        </div>
+                    </div>
+                    <!-- 수정 20230126 : 약어, 항목 -->
+                    <div class="search_inner">
+                        <div class="form_wrap">
+                            <div class="form_area">
+                                <div class="label">Firms Code</div>
+                                <div class="form_item">
+                                    <div class="multiinput_box">
+                                        <input type="text" id="ipt_search_multiinput_2">
+                                        <input type="button" id="btn_search_multiinput_2" class="btn_plus_ico">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">Payment Method</div>
+                                <div class="form_item">
+                                    <div id="cmb_search_combo_1" class="dropdown_box"></div><!-- 수정 20230105 : dropdown_box 클래스 추가 -->
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">Nation Code</div>
+                                <div class="form_item">
+                                    <div class="multiinput_box">
+                                        <input type="text" id="ipt_search_pop_2">
+                                        <input type="button" class="btn_search_ico">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">Nation Name</div>
+                                <div class="form_item">
+                                    <input type="text" id="ipt_search_input_3" class="ipt_box">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form_wrap">
+                            <div class="form_area">
+                                <div class="label">State Code</div>
+                                <div class="form_item">
+                                    <div class="multiinput_box">
+                                        <input type="text" id="ipt_search_multiinput_3">
+                                        <input type="button" id="btn_search_multiinput_3" class="btn_plus_ico">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">State Name</div>
+                                <div class="form_item">
+                                    <input type="text" id="ipt_search_input_4" class="ipt_box">
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">City Code</div>
+                                <div class="form_item">
+                                    <div class="multiinput_box">
+                                        <input type="text" id="ipt_search_multiinput_4">
+                                        <input type="button" id="btn_search_multiinput_4" class="btn_plus_ico">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">City Name</div>
+                                <div class="form_item">
+                                    <input type="text" id="ipt_search_input_5" class="ipt_box">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form_wrap">
+                            <div class="form_area">
+                                <div class="label">Zip code</div>
+                                <div class="form_item">
+                                    <input type="text" id="ipt_search_input_6" class="ipt_box">
+                                </div>
+                            </div>
+                            <div class="form_area">
+                                <div class="label">Address</div>
+                                <div class="form_item">
+                                    <input type="text" id="ipt_search_input_7" class="ipt_box">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- //수정 20230126 : 약어, 항목 -->
+                    <div class="search_ctrl">
+                        <div class="search_set">
+                            <button type="button" class="btn_set">setting</button>
+                        </div>
+                        <div class="search_cnt">
+                            <button class="search_more">More Option</a>
+                        </div>
+                        <div class="search_btn button_group">
+                            <button type="button" class="btn">Reset</button>
+                            <button type="button" class="btn fill">Search</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row_wrap">
+                <div class="col col_35">
+                    <!-- left -->
+                    <div class="grid_wrap">
+                        <div class="grid_header">
+                            <div class="left_area">
+                                <div class="count_wrap">
+                                    <span class="text color1">1</span>
+                                    <span class="text color2">20</span>
+                                    <span class="text color3">400</span>
+                                </div>
+                                <div class="util_wrap">
+                                    <button type="button" title="Add" class="btn_grid_util add"></button>
+                                    <button type="button" title="Delete" class="btn_grid_util del"></button>
+                                </div>
+                            </div>
+                            <div class="right_area">
+                                <div class="util_wrap">
+                                    <div class="icon_dropdown iconDropdown">
+                                        <button type="button" class="icon exceldown" title="When clicked, excel download.">excel download</button>
+                                        <div class="list">
+                                            <ul>
+                                                <li><button type="button">Excel Download</button></li>
+                                                <li><button type="button">Excel Download All</button></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                    <div class="icon_dropdown iconDropdown">
+                                        <button type="button" class="icon excelup" title="When clicked, excel upload.">excel upload</button>
+                                        <div class="list">
+                                            <ul>
+                                                <li><button type="button">Excel Upload</button></li>
+                                                <li><button type="button">Excel Upload All</button></li>
+                                                <li><button type="button">Excel Template Download</button></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- grid -->
+                        <div id="grd_1"></div>
+                        <!-- //grid -->
+
+                        <div class="grid_footer">
+                            <div class="right_area">
+                                <div class="button_group">
+                                    <button type="button" class="btn">MDMS 등록</button>
+                                </div>
+                                <div class="button_group">
+                                    <button type="button" class="btn">Reset</button>
+                                    <button type="button" class="btn fill">Save</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- left -->
+                </div>
+                <div class="col col_65 col_bar">
+                    <!-- detail -->
+                    <h2 class="subtitle02">Port CY Contents Detail</h2>
+                    <div class="tbl_detail_wrap">
+                        <table class="tbl_detail">
+                            <colgroup>
+                            <col style="width:10%" />
+                            <col style="width:23%" />
+                            <col style="width:10%" />
+                            <col style="width:23%" />
+                            <col style="width:10%" />
+                            <col style="width:24%" />
+                            </colgroup>
+                            <tbody>
+                            <tr>
+                                <th>CY ID</th>
+                                <td>RAILRAMPCY00001</td>
+                                <th>CY Name</th>
+                                <td>HAS-BNSF</td>
+                                <th>CY Description</th>
+                                <td>BNSF CY at Haslet</td>
+                            </tr>
+                            <tr>
+                                <th>Node type</th>
+                                <td>Rail Ramp CY</td>
+                                <th>Nation Cd</th>
+                                <td>US</td>
+                                <th>Nation Nm</th>
+                                <td>UNITED STATES</td>
+                            </tr>
+                            <tr>
+                                <th>State Cd</th>
+                                <td>TX</td>
+                                <th>State Nm</th>
+                                <td>Texas</td>
+                                <th>City Cd</th>
+                                <td>HXC</td>
+                            </tr>
+                            <tr>
+                                <th>City Nm</th>
+                                <td>Haslet</td>
+                                <th>Zip code</th>
+                                <td>22334</td>
+                                <th>Address</th>
+                                <td>1111 Intermodal Pkwy, Fort Worth, TX 76177, US</td>
+                            </tr>
+                            <tr>
+                                <th>latitude</th>
+                                <td>2.23252</td>
+                                <th>longitude</th>
+                                <td>-43.24232</td>
+                                <th>Shipper ID</th>
+                                <td>C310</td>
+                            </tr>
+                            <tr>
+                                <th>Shipper Abbr. Name</th>
+                                <td>SEA</td>
+                                <th></th>
+                                <td></td>
+                                <th></th>
+                                <td></td>
+                            </tr>
+                            </tbody>
+                        </table>
+
+                        <div class="tbl_box1"><!-- show/hide 퍼블페이지에서만 필요 -->
+                            <table class="tbl_detail mt30">
+                                <colgroup>
+                                <col style="width:10%" />
+                                <col style="width:23%" />
+                                <col style="width:10%" />
+                                <col style="width:23%" />
+                                <col style="width:10%" />
+                                <col style="width:24%" />
+                                </colgroup>
+                                <tbody>
+                                <tr>
+                                    <th>Firms Code</th>
+                                    <td>T926</td>
+                                    <th>Rail Company CODE</th>
+                                    <td>BNSF</td>
+                                    <th>Operating Method</th>
+                                    <td>Hybrid(Grounded/Wheeled)</td>
+                                </tr>
+                                <tr>
+                                    <th>Operating Hours</th>
+                                    <td colspan="5">Mon~Sat 07:00~03:00, Sun 07:00~11:00</td>
+                                </tr>
+                                </tbody>
+                            </table>
+                            <div class="grid_footer">
+                                <div class="right_area">
+                                    <div class="button_group">
+                                        <button type="button" class="btn">Edit</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="tbl_box2" style="display:none;"><!-- show/hide 퍼블페이지에서만 필요 -->
+                            <div class="tbl_form_wrap">
+                                <table class="tbl_form">
+                                    <colgroup>
+                                    <col style="width:10%" />
+                                    <col style="width:23%" />
+                                    <col style="width:10%" />
+                                    <col style="width:23%" />
+                                    <col style="width:10%" />
+                                    <col style="width:24%" />
+                                    </colgroup>
+                                    <tbody>
+                                    <tr>
+                                        <th>Firms Code</th>
+                                        <td><input type="text" id="ipt_detail_input_1" class="ipt_box"></td>
+                                        <th>Rail Company CODE</th>
+                                        <td><input type="text" id="ipt_detail_input_2" class="ipt_box"></td>
+                                        <th>Operating Method</th>
+                                        <td><div id="cmb_detail_combo_1" class="dropdown_box"></div></td>
+                                    </tr>
+                                    <tr>
+                                        <th>Operating Hours</th>
+                                        <td colspan="5"><input type="text" id="ipt_detail_input_3" class="ipt_box"></td>
+                                    </tr>
+                                    </tbody>
+                                </table>
+                                <div class="grid_footer">
+                                    <div class="right_area">
+                                        <div class="button_group">
+                                            <button type="button" class="btn">Cancel</button>
+                                            <button type="button" class="btn fill">Save</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- detail -->
+
+                    <!-- Sub Detail -->
+                    <div class="sub_detail_wrap">
+                        <h2 class="subtitle02">ODCY CY Detail</h2>
+                        <div class="grid_wrap">
+                            <div class="grid_header">
+                                <div class="left_area">
+                                    <div class="count_wrap">
+                                        <span class="text color1">1</span>
+                                        <span class="text color2">20</span>
+                                        <span class="text color3">400</span>
+                                    </div>
+                                    <div class="util_wrap">
+                                        <button type="button" title="Add" class="btn_grid_util add"></button>
+                                        <button type="button" title="Delete" class="btn_grid_util del"></button>
+                                    </div>
+                                </div>
+                                <div class="right_area">
+                                    <div class="util_wrap">
+                                        <div class="icon_dropdown iconDropdown">
+                                            <button type="button" class="icon exceldown" title="When clicked, excel download.">excel download</button>
+                                            <div class="list">
+                                                <ul>
+                                                    <li><button type="button">Excel Download</button></li>
+                                                    <li><button type="button">Excel Download All</button></li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                        <div class="icon_dropdown iconDropdown">
+                                            <button type="button" class="icon excelup" title="When clicked, excel upload.">excel upload</button>
+                                            <div class="list">
+                                                <ul>
+                                                    <li><button type="button">Excel Upload</button></li>
+                                                    <li><button type="button">Excel Upload All</button></li>
+                                                    <li><button type="button">Excel Template Download</button></li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- grid -->
+                            <div id="grd_2"></div>
+                            <!-- //grid -->
+        
+                            <div class="grid_footer">
+                                <div class="right_area">
+                                    <div class="button_group">
+                                        <button type="button" class="btn fill">Save</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Sub Detail -->
+
+                    <!-- Contact Point -->
+                    <div class="sub_detail_wrap">
+                        <h2 class="subtitle02">Contact Point</h2>
+                        <div class="grid_wrap">
+                            <div class="grid_header">
+                                <div class="left_area">
+                                    <div class="count_wrap">
+                                        <span class="text color1">1</span>
+                                        <span class="text color2">20</span>
+                                        <span class="text color3">400</span>
+                                    </div>
+                                    <div class="util_wrap">
+                                        <button type="button" title="Add" class="btn_grid_util add"></button>
+                                        <button type="button" title="Delete" class="btn_grid_util del"></button>
+                                    </div>
+                                </div>
+                                <div class="right_area">
+                                    <div class="util_wrap">
+                                        <div class="icon_dropdown iconDropdown">
+                                            <button type="button" class="icon exceldown" title="When clicked, excel download.">excel download</button>
+                                            <div class="list">
+                                                <ul>
+                                                    <li><button type="button">Excel Download</button></li>
+                                                    <li><button type="button">Excel Download All</button></li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                        <div class="icon_dropdown iconDropdown">
+                                            <button type="button" class="icon excelup" title="When clicked, excel upload.">excel upload</button>
+                                            <div class="list">
+                                                <ul>
+                                                    <li><button type="button">Excel Upload</button></li>
+                                                    <li><button type="button">Excel Upload All</button></li>
+                                                    <li><button type="button">Excel Template Download</button></li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- grid -->
+                            <div id="grd_3"></div>
+                            <!-- //grid -->
+        
+                            <div class="grid_footer">
+                                <div class="right_area">
+                                    <div class="button_group">
+                                        <button type="button" class="btn fill">Save</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Contact Point -->
+                </div>
+            </div>
+        </div>
+        
+        <script type="text/javascript">
+            ENV = {
+                ID_GRD_1: '#grd_1',
+                ID_GRD_2: '#grd_2',
+                ID_GRD_3: '#grd_3',
+
+                ID_IPT_SEARCH_INPUT_1: '#ipt_search_input_1',
+                ID_IPT_SEARCH_INPUT_2: '#ipt_search_input_2',
+                ID_IPT_SEARCH_INPUT_3: '#ipt_search_input_3',
+                ID_IPT_SEARCH_INPUT_4: '#ipt_search_input_4',
+                ID_IPT_SEARCH_INPUT_5: '#ipt_search_input_5',
+                ID_IPT_SEARCH_INPUT_6: '#ipt_search_input_6',
+                ID_IPT_SEARCH_INPUT_7: '#ipt_search_input_7',
+
+                ID_CMB_SEARCH_COMBO_1: '#cmb_search_combo_1',
+
+                ID_IPT_SEARCH_POP_1: '#ipt_search_pop_1',
+                ID_IPT_SEARCH_POP_2: '#ipt_search_pop_2',
+
+                ID_IPT_SEARCH_MULTIINPUT_1: '#ipt_search_multiinput_1',
+                ID_BTN_SEARCH_MULTIINPUT_1: '#btn_search_multiinput_1',
+                ID_IPT_SEARCH_MULTIINPUT_2: '#ipt_search_multiinput_2',
+                ID_BTN_SEARCH_MULTIINPUT_2: '#btn_search_multiinput_2',
+                ID_IPT_SEARCH_MULTIINPUT_3: '#ipt_search_multiinput_3',
+                ID_BTN_SEARCH_MULTIINPUT_3: '#btn_search_multiinput_3',
+                ID_IPT_SEARCH_MULTIINPUT_4: '#ipt_search_multiinput_4',
+                ID_BTN_SEARCH_MULTIINPUT_4: '#btn_search_multiinput_4',
+
+                ID_IPT_DETAIL_INPUT_1: '#ipt_detail_input_1',
+                ID_IPT_DETAIL_INPUT_2: '#ipt_detail_input_2',
+                ID_IPT_DETAIL_INPUT_3: '#ipt_detail_input_3',
+                ID_CMB_DETAIL_COMBO_1: '#cmb_detail_combo_1',
+            };
+        </script>
+        
+        <!-- cello 공통소스 -->
+        <script type="text/javascript" src="../../../../@@web/js/extlibs/jquery-1.11.3.min.js"></script>
+        <script type="text/javascript" src="../../../../@@web/js/aui/aui-all.min.js"></script>
+        <script type="text/javascript" src="../../../../@@fis/js/fis/FisCommon.js"></script>
+        <script type="text/javascript" src="../../../../@@web/js/common/commonComponent.js"></script>
+        <script type="text/javascript" src="../../../../@@web/js/common/commonUtil.js"></script>
+        <!-- //cello 공통소스 -->
+        
+        <script type="text/javascript" src="../../../../js/fis/naib/naibcfg/FisNaibPortCyMasterCfg.js"></script>
+        
+        <!-- naib 전용소스 -->
+        <script type="text/javascript" src="../../../../js/fis/naib/ui_common.js"></script>
+        <!-- //naib 전용소스 -->
+    </body>
+</html>
+
+<script>
+    /* ==============================
+        단순 ui이해를 돕기 위한 소스이므로 개발에서는 가져갈 필요 없습니다.
+    ============================== */
+    $(function(){
+        $('.tbl_box1 .btn').on('click', function(){
+            $('.tbl_box1').hide();
+            $('.tbl_box2').show();
+        });
+        $('.tbl_box2 .btn').on('click', function(){
+            $('.tbl_box2').hide();
+            $('.tbl_box1').show();
+        });
+    });
+</script>

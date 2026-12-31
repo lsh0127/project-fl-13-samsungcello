@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+    <head>
+        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta charset="utf-8" />
+        <!-- cello 공통소스 -->
+        <script type="text/javascript" src="../../../../@@web/js/extlibs/gettheme.js"></script>
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/common.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/header.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/left.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/layout.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/btn.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/component.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/aui/aui-widgets-v3.4.x.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/aui/aui.jqxfileupload.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/ext/jqx.base.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/ext/jqx.tab1.css" />
+        <!-- //cello 공통소스 -->
+
+        <!-- naib 전용소스 -->
+        <link rel="stylesheet" type="text/css" href="../../../../css/fis/naib/naib.css" />
+        <!-- //naib 전용소스 -->
+    </head>
+    <body>
+        <div class="naib temp_sample_wrap">
+            <h1>검색 영역</h1>
+            <div class="temp_o_article">
+                <strong class="temp_o_title">search_wrap</strong>
+                <div class="temp_o_guide">
+                    <dl>
+                        <div class="row">
+                            <dt>Toggle 함수</dt>
+                            <dd>ui_searchAreaToggle();</dd>
+                        </div>
+                        <div class="row">
+                            <dt>toggle 되는 영역 클래스</dt>
+                            <dd>.search_inner</dd>
+                        </div>
+                        <div class="row">
+                            <dt>field 영역 max-width:</dt>
+                            <dd>1340px</dd>
+                        </div>
+                    </dl>
+                </div>
+                <div class="temp_o_body">
+                    <div class="inner">
+                        <div class="search_wrap">
+                            <div class="search_area">
+                                <!-- 실제 개발 반영된 소스 -->
+                                <div class="form_wrap">
+                                    <div class="form_area">
+                                        <div class="label require"><span metaID="">Customer ID</span></div>
+                                        <div class="form_item">
+                                            <div class="multiinput_box">
+                                                <input type="text" id="ipt_orderPatyId">
+                                                <input type="button" id="btn_orderPatyId" class="btn_search_ico">
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- //실제 개발 반영된 소스 -->
+                                <div class="form_wrap">
+                                    <div class="form_area">
+                                        <div class="label require">Order Party</div>
+                                        <div class="form_item">
+                                            <input type="text" id="ipt_search_single_1" class="ipt_box">
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="form_wrap">
+                                    <div class="form_area">
+                                        <div class="label">Shpr Biz Unit</div>
+                                        <div class="form_item">
+                                            <div id="cmb_search_combo_1" class="dropdown_box"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="form_wrap">
+                                    <div class="form_area">
+                                        <div class="label require">Ord. In/Out Code</div>
+                                        <div class="form_item">
+                                            <div class="multiinput_box">
+                                                <input type="text" id="ipt_search_multiinput_1">
+                                                <input type="button" id="btn_search_multiinput_1" class="btn_plus_ico">
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="form_area">
+                                        <div class="label">Order Date</div>
+                                        <div class="form_item">
+                                            <div class="multiinput_box">
+                                                <input type="text" id="ipt_search_multiinput_2">
+                                                <input type="button" id="btn_search_multiinput_2" class="btn_plus_ico">
+                                                <i class="bar"></i>
+                                                <input type="button" class="btn_search_ico">
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="form_area">
+                                        <div class="label">Pricing Job Cd</div>
+                                        <div class="form_item">
+                                            <div class="multiinput_box">
+                                                <input type="text" id="ipt_search_pop_1">
+                                                <input type="button" class="btn_search_ico">
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="form_wrap">
+                                    <div class="form_area">
+                                        <div class="label">Service</div>
+                                        <div class="form_item">
+                                            <div id="dap_search_date_1" class="datepicker single"></div>
+                                        </div>
+                                    </div>
+                                    <div class="form_area">
+                                        <div class="label">D. S. T.</div>
+                                        <div class="form_item">
+                                            <div id="dap_search_period_1" class="datepicker double"></div>
+                                        </div>
+                                    </div>
+                                    <div class="form_area">
+                                        <div class="label">Job Cd</div>
+                                        <div class="form_item">
+                                            <div id='num_search_1' class="ipt_num"></div>
+                                        </div>
+                                    </div>
+                                </div>
+            
+                                <div class="form_wrap">
+                                    <div class="form_area">
+                                        <div class="label">D. S. T.</div>
+                                        <div class="form_item">
+                                            <div class="multiinput_box">
+                                                <input type="text" id="ipt_search_pop_2">
+                                                <input type="button" class="btn_search_ico">
+                                            </div>
+                                            <i class="blank"></i>
+                                            <div class="ipt_box_wrap">
+                                                <input type="text" id="ipt_search_single_2" class="ipt_box" readonly>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="form_area">
+                                        <div class="label">D. S. T.</div>
+                                        <div class="form_item">
+                                            <div class="ipt_box_wrap">
+                                                <input type="text" id="ipt_search_single_3" class="ipt_box">
+                                            </div>
+                                            <i class="blank dash"></i>
+                                            <div id="dap_search_date_2" class="datepicker single"></div>
+                                        </div>
+                                    </div>
+                                    <div class="form_area">
+                                        <div class="label">D. S. T.</div>
+                                        <div class="form_item">
+                                            <div id="cmb_search_combo_2" class="dropdown_box"></div>
+                                            <i class="blank"></i>
+                                            <div class="ipt_box_wrap">
+                                                <input type="text" id="ipt_search_single_4" class="ipt_box">
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="form_area">
+                                        <div class="label">D. S. T.</div>
+                                        <div class="form_item">
+                                            <div class="multiinput_box">
+                                                <input type="text" id="ipt_search_pop_3">
+                                                <input type="button" class="btn_search_ico">
+                                            </div>
+                                            <i class="blank"></i>
+                                            <div class="multiinput_box">
+                                                <input type="text" id="ipt_search_pop_4">
+                                                <input type="button" class="btn_search_ico">
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+            
+                                <div class="form_wrap">
+                                    <div class="form_area">
+                                        <div class="label">Order Party</div>
+                                        <div class="form_item">
+                                            <input type="text" id="ipt_search_single_5" class="ipt_box">
+                                        </div>
+                                    </div>
+                                    <div class="form_area col3">
+                                        <div class="label">Order Party</div>
+                                        <div class="form_item">
+                                            <input type="text" id="ipt_search_single_6" class="ipt_box">
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="form_wrap">
+                                    <div class="form_area col2">
+                                        <div class="label">Order Party</div>
+                                        <div class="form_item">
+                                            <input type="text" id="ipt_search_single_7" class="ipt_box">
+                                        </div>
+                                    </div>
+                                    <div class="form_area col2">
+                                        <div class="label">Order Party</div>
+                                        <div class="form_item">
+                                            <input type="text" id="ipt_search_single_8" class="ipt_box">
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="form_wrap">
+                                    <div class="form_area col4">
+                                        <div class="label">Order Party</div>
+                                        <div class="form_item">
+                                            <input type="text" id="ipt_search_single_9" class="ipt_box">
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="search_inner">
+                                    <div class="form_wrap">
+                                        <div class="form_area">
+                                            <div class="label">Order Party</div>
+                                            <div class="form_item">
+                                                form
+                                            </div>
+                                        </div>
+                                        <div class="form_area">
+                                            <div class="label">Ord. In/Out Code</div>
+                                            <div class="form_item">
+                                                form
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="form_wrap">
+                                        <div class="form_area">
+                                            <div class="label">Order Party</div>
+                                            <div class="form_item">
+                                                form
+                                            </div>
+                                        </div>
+                                        <div class="form_area">
+                                            <div class="label">Ord. In/Out Code</div>
+                                            <div class="form_item">
+                                                form
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="search_ctrl">
+                                    <div class="search_set">
+                                        <button type="button" class="btn_set">setting</button>
+                                    </div>
+                                    <div class="search_cnt">
+                                        <button class="search_more">More Option</a>
+                                    </div>
+                                    <div class="search_btn button_group">
+                                        <button type="button" class="btn">Reset</button>
+                                        <button type="button" class="btn fill">Search</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- jqx : invalid message -->
+                            <!-- ==============================
+                                화면에 뿌려지는건 개발에서 처리
+                            ============================== -->
+                            <div class="jqx-validator-hint jqx-rc-all" style="position: absolute; left: 300px; top: 20px; display: block;">
+                                The search period of Shpping Date is possible up to 90 day(s).
+                                <div class="jqx-validator-hint-arrow" style="background-image: none; position: absolute; left: -4.5px; top: 0px;">
+                                    <img src="http://105.1.13.195/cello/web/css/ext/images/multi-arrow.gif" alt="Arrow" style="position: relative; top: 0px; left: 0px; width: 9px; height: 9px;">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+     
+        <script type="text/javascript">
+             ENV = {
+                ID_IPT_SEARCH_SINGLE_1: '#ipt_search_single_1',
+                ID_IPT_SEARCH_SINGLE_2: '#ipt_search_single_2',
+                ID_IPT_SEARCH_SINGLE_3: '#ipt_search_single_3',
+                ID_IPT_SEARCH_SINGLE_4: '#ipt_search_single_4',
+                ID_IPT_SEARCH_SINGLE_5: '#ipt_search_single_5',
+                ID_IPT_SEARCH_SINGLE_6: '#ipt_search_single_6',
+                ID_IPT_SEARCH_SINGLE_7: '#ipt_search_single_7',
+                ID_IPT_SEARCH_SINGLE_8: '#ipt_search_single_8',
+                ID_IPT_SEARCH_SINGLE_9: '#ipt_search_single_9',
+                
+                ID_CMB_SEARCH_COMBO_1: '#cmb_search_combo_1',
+                ID_CMB_SEARCH_COMBO_2: '#cmb_search_combo_2',
+
+                ID_IPT_SEARCH_MULTIINPUT_1: '#ipt_search_multiinput_1',
+                ID_BTN_SEARCH_MULTIINPUT_1: '#btn_search_multiinput_1',
+                ID_IPT_SEARCH_MULTIINPUT_2: '#ipt_search_multiinput_2',
+                ID_BTN_SEARCH_MULTIINPUT_2: '#btn_search_multiinput_2',
+
+                ID_IPT_SEARCH_POP_1: '#ipt_search_pop_1',
+                ID_IPT_SEARCH_POP_2: '#ipt_search_pop_2',
+                ID_IPT_SEARCH_POP_3: '#ipt_search_pop_3',
+                ID_IPT_SEARCH_POP_4: '#ipt_search_pop_4',
+
+                ID_DAP_SEARCH_DATE_1: '#dap_search_date_1',
+                ID_DAP_SEARCH_DATE_2: '#dap_search_date_2',
+                ID_DAP_SEARCH_PERIOD_1: '#dap_search_period_1',
+
+                ID_NUM_SEARCH_1: '#num_search_1',
+            };
+        </script>
+        
+        <!-- cello 공통소스 -->
+        <script type="text/javascript" src="../../../../@@web/js/extlibs/jquery-1.11.3.min.js"></script>
+        <script type="text/javascript" src="../../../../@@web/js/aui/aui-all.min.js"></script>
+        <script type="text/javascript" src="../../../../@@fis/js/fis/FisCommon.js"></script>
+        <script type="text/javascript" src="../../../../@@web/js/common/commonComponent.js"></script>
+        <script type="text/javascript" src="../../../../@@web/js/common/commonUtil.js"></script>
+        <!-- //cello 공통소스 -->
+        
+        <script type="text/javascript" src="../../../../js/fis/naib/@sample/search.js"></script>
+        
+        <!-- naib 전용소스 -->
+        <script type="text/javascript" src="../../../../js/fis/naib/ui_common.js"></script>
+        <!-- //naib 전용소스 -->
+    </body>
+</html>

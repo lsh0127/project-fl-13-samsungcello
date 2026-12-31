@@ -1,0 +1,1924 @@
+/* Anyframe UI Extension for jqWidget-v3.4.x built on 2014-07-24, 6:52:45 PM */
+
+
+/*
+ * aui pager style 2016-01-25 minjae4832.lee -->
+ */
+.aui-pager {
+    display: inline-block;
+    text-align: center;
+}
+
+.aui-pager a {
+    text-decoration: none;
+    font-family: 'Open Sans', sans-serif;
+    font-size: 12px;
+    background-color: #fff;
+    box-sizing: border-box;
+    float: left; /* for new line of <a> */
+    cursor: pointer;
+}
+
+.aui-pager a:hover {
+    background-color: rgba(13, 13, 13, 0.09);
+}
+
+.aui-pager-container {
+    list-style-type: none; /*remove list style*/
+    padding: 0;
+    margin: 0;
+    display: inline-block;
+}
+
+.aui-pager-custom {
+    margin-left: 5px;
+}
+
+.aui-pager-container > li {
+    text-align: center;
+    display: inline;
+    padding: 0;
+    float: left; /* reason for height and width of li tag on condition of display : inline */
+    margin-left: -1px
+}
+
+.aui-pager-control {
+    padding: 6px 12px;
+    border: 1px solid #ddd;
+    color: rgb(40, 121, 208);
+    font-weight: bold;
+}
+
+.aui-pager-control.aui-pager-first {
+    border-bottom-left-radius: 3px;
+    border-top-left-radius: 3px;
+}
+
+.aui-pager-control.aui-pager-last {
+    border-bottom-right-radius: 3px;
+    border-top-right-radius: 3px;
+}
+
+.aui-pager-icon {
+    background-repeat: no-repeat;
+    height: 8px;
+    display: inline-block;
+}
+
+.aui-pager-control.aui-pager-disabled > .aui-pager-icon {
+    opacity: 0.35;
+    filter: alpha(opacity=35);
+}
+
+.aui-pager-prev > .aui-pager-icon {
+    background-image: url('./images/ico-prev.png');
+    width: 6px;
+}
+
+.aui-pager-next > .aui-pager-icon {
+    background-image: url('./images/ico-next.png');
+    width: 6px;
+}
+
+.aui-pager-first > .aui-pager-icon {
+    background-image: url('./images/ico-first.png');
+    width: 12px;
+}
+
+.aui-pager-last > .aui-pager-icon {
+    background-image: url('./images/ico-last.png');
+    width: 12px;
+}
+
+.aui-pager-page {
+    padding: 6px 12px;
+    border: 1px solid #ddd;
+    color: rgb(40, 121, 208);
+}
+
+.aui-pager-selected {
+    background-color: #428bca !important;
+    color: #fff !important;
+}
+
+.aui-pager-disabled {
+    color: rgba(0, 0, 0, 0.3);
+    cursor: default !important;
+}
+
+.aui-pager-disabled:hover {
+    background-color: #fff !important;
+}
+
+/*
+ * <--  aui pager style 2016-01-25 minjae4832.lee
+ */
+
+.aui-double-calendar {
+    padding-top : 3px;
+    padding-bottom: 3px;
+    border: 1px solid;
+    border-color:#c7c7c7;
+    /* height:17px; */ /* 2014-07-01 kangminkyung */
+    z-index:9999999; /* 2014-06-23 kyeong.oh*/
+}
+
+.aui-double-calendar > .jqx-calendar:first-child {margin-right:2px !important} /* 2014-07-02 kangminkyung */
+
+.aui-double-calendar-footer {
+    /* margin-top : 5px;*/
+}
+
+.aui-double-calendar-footer > button{
+    /* margin-top : 5px;*/
+    font-size : 0.75em;
+    padding: 2px 4px;margin: 0 2px; /* 2014-07-02 kangminkyung */
+    cursor: pointer; /* 2014-09-23 */
+}
+
+.aui-double-calendar-dash {
+    position:relative;
+    top:-5px;
+}
+
+/* Footer Buttons *//*
+.aui-double-calendar-footer-today.jqx-button{
+    padding : 0px;
+}
+
+.aui-double-calendar-footer-1month.jqx-button{
+    padding : 0px;
+}
+
+.aui-double-calendar-footer-1week.jqx-button{
+    padding : 0px;
+}
+
+.aui-double-calendar-footer-3month.jqx-button{
+    padding : 0px;
+}
+
+.aui-double-calendar-footer-clear.jqx-button{
+    padding : 0px;
+}
+*/
+
+
+
+
+/*File upload Area*/
+.aui-fileuploader-area {
+    padding: 10px;
+    border: 1px solid lightgray;
+    overflow: hidden;
+}
+
+/*Title Area*/
+.aui-fileuploader-title-area {
+    height: 40px;
+    background-color: #37c8ec;
+    font-size: 30px;
+    font-family: calibri;
+    font-weight: bold;
+    color: #ffffff;
+    padding-left:14px;
+}
+
+/*Control Area*/
+.aui-fileuploader-control-area {
+    margin: 0 5px 0 5px;
+    padding-top: 5px;
+}
+
+/*Control Area: Progress Area*/
+.aui-fileuploader-progress-area {
+    padding-right: 10px;
+}
+/*Control Area: Progress Area: Info Area*/
+.aui-fileuploader-progressinfo {
+    font-size: 12px;
+    color : #00C5E0;
+    margin-bottom:4px;
+}
+/*Control Area: Progress Area: Info Text*/
+.aui-fileuploader-progressinfo-text{
+}
+/*Control Area: Progress Area: Info Text: total size text*/
+.aui-fileuploader-progressinfo-totalsize-text {
+    margin: 0 0 0 2px;
+}
+/*Control Area: Progress Area: total size number*/
+.aui-fileuploader-progressinfo-totalsize {
+    margin: 0 2px 0 0;
+}
+/*Control Area: Progress Area: uploaded file count*/
+.aui-fileuploader-progressinfo-uploadedfilecount {
+    margin-right: 4px;
+}
+/*Control Area: Progress Area: total count number*/
+.aui-fileuploader-progressinfo-totalcount {
+    margin-right: 4px;
+}
+/*Control Area: Progress Area: total count text*/
+.aui-fileuploader-progressinfo-totalcount-text {
+}
+/*Control Area: Progress Area: ProgressBar*/
+.aui-fileuploader-progressbar {
+    min-width: 100px;
+    height: 20px;
+}
+
+/*Control Area: Button Area*/
+.aui-fileuploader-button-area {
+    padding-right: 10px;
+}
+
+.aui-fileuploader-button-area button{
+    border: 0;
+    background-color: #01C4A4;
+    color: #FFFFFF;
+    cursor: pointer;
+}
+/*Control Area: Button Area: Button Text*/
+.aui-fileuploader-control-button-text {
+    margin: 0 2px 0 2px;
+}
+/*Control Area: Button Area: Button Icon*/
+.aui-fileuploader-control-img-16 {
+    cursor: pointer;
+    background-size: 12px 12px;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+/*Control Area: Button Area: Add Button*/
+.aui-fileuploader-control-addbtn {
+    margin-left: 3px;
+}
+/*Control Area: Button Area: Add Button Icon*/
+.aui-fileuploader-control-addimg {
+    background-image: url(./images/fu-add_file.png);
+}
+/*Control Area: Button Area: Add Button Text*/
+.aui-fileuploader-control-addtxt {
+}
+
+.aui-fileuploader-control-uploadbtn {
+    margin-left: 3px;
+}
+
+.aui-fileuploader-control-uploadimg {
+    background-image: url(./images/fu-upload_all.png);
+}
+
+.aui-fileuploader-control-uploadtxt {
+}
+
+.aui-fileuploader-control-resetbtn {
+    margin-left: 3px;
+}
+
+.aui-fileuploader-control-resetimg {
+    background-image: url(./images/fu-full-trash.png);
+}
+
+.aui-fileuploader-control-resettxt {
+}
+
+.aui-fileuploader-control-cancelbtn {
+    margin-left: 3px;
+}
+
+.aui-fileuploader-control-cancelimg {
+    background-image: url(./images/fu-stop.png);
+}
+
+.aui-fileuploader-control-canceltxt {
+}
+
+.aui-fileuploader-list-area {
+    font-size: 12px;
+    margin: 5px 5px;
+    border-top: 1px solid lightgrey;
+    color : #3A3A3A;
+    padding: 5px 0px;
+}
+
+.aui-fileuploader-item-area {
+    background-color: #F5F5F5;
+    margin: 8px 0px;
+    padding: 5px 5px;
+}
+
+.aui-fileuploader-item-area:hover {
+    background-color: #D0E7E3;
+}
+
+.aui-fileuploader-item-area:active {
+    background-color: #91DFD1;
+}
+
+.aui-fileuploader-item-area-dragline-top {
+    border-top: 1px dashed limegreen;
+}
+
+.aui-fileuploader-item-area-dragline-bottom {
+    border-bottom: 1px dashed limegreen;
+}
+
+.aui-fileuploader-item-area-fileexticon-20 {
+    margin: 3px 3px 0 0;
+}
+
+.aui-fileuploader-item-area-fileexticon-20-excel {
+    background-image: url(./images/fu-excel_icon_20.png);
+}
+
+.aui-fileuploader-item-area-fileexticon-20-file {
+    background-image: url(./images/fu-file_icon_20.png);
+}
+
+.aui-fileuploader-item-area-fileexticon-20-html {
+    background-image: url(./images/fu-html_icon_20.png);
+}
+
+.aui-fileuploader-item-area-fileexticon-20-mov {
+    background-image: url(./images/fu-movie_icon_20.png);
+}
+
+.aui-fileuploader-item-area-fileexticon-20-pic {
+    background-image: url(./images/fu-pic_icon_20.png);
+}
+
+.aui-fileuploader-item-area-fileexticon-20-ppt {
+    background-image: url(./images/fu-ppt_icon_20.png);
+}
+
+.aui-fileuploader-item-area-fileexticon-20-word {
+    background-image: url(./images/fu-word_icon_20.png);
+}
+
+.aui-fileuploader-item-area-fileexticon-20-zip {
+    background-image: url(./images/fu-zip_icon_20.png);
+}
+
+.aui-fileuploader-item-area-filename {
+    width: 100px;
+}
+
+.aui-fileuploader-item-area-fileprogress {
+    min-width: 50px;
+    margin: 8px 3px 0 5px;
+}
+
+.aui-fileuploader-item-area-filesize {
+    width: 125px;
+    text-align: center;
+}
+
+.aui-fileuploader-item-area-filesize-uploadedsize {
+}
+
+.aui-fileuploader-item-area-filesize-originalsize {
+}
+
+.aui-fileuploader-item-area-filebuttonarea {
+}
+.aui-fileuploader-item-btn {
+    margin: 3px 2px 0 2px;
+    border: 0px;
+    background-color: #01C4A4;
+    color: #FFFFFF
+}
+.aui-fileuploader-item-button-text {
+    margin: 2px 2px 0 2px;
+}
+.aui-fileuploader-item-img-16 {
+    cursor: pointer;
+    /*margin: -1px 2px 0 0;*/
+    background-size: 12px 12px;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.aui-fileuploader-item-startbtn {
+}
+/*.aui-fileuploader-item-startbtn:hover {*/
+    /*background-color: #2fddac;*/
+/*}*/
+/*.aui-fileuploader-item-startbtn:active {*/
+    /*background-color: #05fabc;*/
+/*}*/
+.aui-fileuploader-item-startimg-16 {
+    background-image: url(./images/fu-start-icon-16.png);
+}
+.aui-fileuploader-item-starttxt {
+}
+
+.aui-fileuploader-item-cancelbtn {
+}
+/*.aui-fileuploader-item-cancelbtn:hover {*/
+    /*background-color: #2fddac;*/
+/*}*/
+/*.aui-fileuploader-item-cancelbtn:active {*/
+    /*background-color: #05fabc;*/
+/*}*/
+.aui-fileuploader-item-cancelimg-16 {
+    background-image: url(./images/fu-cancel-icon-16.png);
+}
+.aui-fileuploader-item-canceltxt {
+}
+
+.aui-fileuploader-item-area-filestatusarea {
+    width: 120px;
+}
+.aui-fileuploader-item-area-filestatusarea-text {
+}
+.aui-fileuploader-item-area-filestatusarea-icon {
+    margin: 5px 5px 0 5px;
+}
+.aui-fileuploader-item-area-filestatusarea-readyicon {
+    background-image: url(./images/fu-added_icon.png);
+}
+
+.aui-fileuploader-item-area-filestatusarea-readytext {
+}
+
+.aui-fileuploader-item-area-filestatusarea-uplodingicon {
+    background-image: url(./images/fu-upload-status-icon-16.png);
+}
+
+.aui-fileuploader-item-area-filestatusarea-uploadingtext {
+}
+
+.aui-fileuploader-item-area-filestatusarea-completedicon {
+    background-image: url(./images/fu-complete-status-icon-16.png);
+}
+
+.aui-fileuploader-item-area-filestatusarea-completedtext {
+}
+
+.aui-fileuploader-item-area-filestatusarea-canceledicon {
+    background-image: url(./images/fu-cancel-status-icon-16.png);
+}
+
+.aui-fileuploader-item-area-filestatusarea-canceledtext {
+}
+
+/* Global Area */
+/* Progress Bar Color*/
+.jqx-progressbar-value.jqx-fill-state-pressed {
+    box-sizing: content-box;
+    border-color: #999;
+    background: #01C4A4;
+}
+/* Loading Icon for IE */
+.aui-fileuploader-loading-icon {
+    background-image: url(./images/fu-loader.gif);
+    height: 20px;
+    width: 220px;
+}
+/* Loading Icon Background */
+.container-upload-overlay {
+    background-color: rgb( 255, 255, 255);
+    opacity: 0.5;
+    filter: alpha(opacity = 50); /* IE7 & 8 */
+    width: 100%;
+    height: 100%;
+}
+
+
+/*   SearchBox Area  */
+.aui-searchbox  {
+}
+
+
+.aui-searchbox li {
+    list-style: none;
+}
+
+/* 占쎈쐻占쎈뼑占쎄땔占쎌굲 占쎈쐻占쎈짗占쎌굲占쎈쐻占쎈짗占쎌굲 占쎈쐻占쎈쑆癰귨옙/占쎈쐻占쎈짗占쎌굲 占쎈쐻占쎈뼑占쎄땔占쎌굲占쎈쐻占쎈짗占쎌굲占쎈쐻占쎈짗占쎌굲 */
+.aui-searchbox .aui-searchbox-searcharea button{
+
+}
+
+.aui-searchbox .aui-searchbox-searcharea { /* 2014-07-24 占쎈쐻占쎈짗占쎌굲占쎈쐻占쎈짗占쎌굲 */
+    position:relative;background-color:#ededed;width: 100%; padding-bottom: 40px; 
+}
+
+.aui-searchbox-searcharea {
+    position:relative;background-color:#ededed;width: 100%;
+}
+
+.aui-searchbox .aui-searchbox-searcharea .aui-searchbox-btnarea {
+     text-align:right; position:absolute;right:0;bottom:5px; /* 2014-07-23 占쎈쐻占쎈짗占쎌굲占쎈쐻占쎈짗占쎌굲 */
+ }
+ 
+.aui-searchbox-btnarea {
+    text-align:right;padding:10px 20px 5px 0 !important;width: 100%    
+}
+
+
+/* 占쎈쐻占쎈짗占쎌굲占쎈쐻占쎈짗占쎌굲 占쎈쐻占쎈뼑占쎈섣占쎌굲 */
+.aui-searchbox-settingpopup {
+    padding : 3px
+}
+
+.aui-searchbox-settingpopup button{
+    cursor : pointer;
+    height:22px;
+    border:0;
+    padding : 3px;
+    vertical-align:middle;
+}
+
+/* setting 占쎈쐻占쎈뼑占쎈섣占쎌굲占쎈쐻占쎈짗占쎌굲 占쏙옙占쎈쐻占쎈짗占쎌굲占쏙옙 */
+.aui-searchbox-settingpopup .aui-searchbox-setting-title {
+        background: #01458c !important;
+        color: #fff;
+        font-weight: bold;
+}
+
+/* setting 占쎈쐻占쎈뼑占쎈섣占쎌굲占쎈쐻占쎈짗占쎌굲 contents 占쎈쐻占쎈뼢�뇡�빘�굲*/
+.aui-searchbox-settingpopup .aui-searchbox-settingarea {
+        padding-top: 10px;
+}
+
+.aui-searchbox-settingpopup .aui-searchbox-settingarea > div {
+        padding: 0px 5px;
+}
+
+.aui-searchbox-settingpopup .aui-searchbox-settingarea .aui-searchbox-btnarea {
+    margin-top : 5px;
+    padding: 0px 5px 5px 0 !important;
+}
+
+/* setting 占쎈쐻占쎈뼑占쎈섣占쎌굲占쎈쐻占쎈짗占쎌굲 占쎈쐻占쎈짗占쎌굲占쎈쐻占쎈짗占쎌굲 占쎈쐻占쎈짗占쎌굲占쎈쐻占쎈짗占쎌굲占쎈쐻占쎈짗占쎌굲 占쎈쐻占쎈짗占쎌굲占쎈뱣 占쎈쐻占쎈짗占쎌굲占쎈쐻占쎈짗占쎌굲*/
+.aui-searchbox-settingpopup .aui-searchbox-settingarea .aui-searchbox-btnarea-lr > button{
+    margin-top:5px;
+}
+
+.aui-searchbox-settingpopup .aui-searchbox-settingarea .aui-searchbox-setting-item {
+    font-size: 11px;
+}
+
+
+.aui-searchbox-settingpopup .aui-searchbox-txt-warning{
+    color : grey;
+    font-size: 9px;
+    float:left
+}
+
+.aui-searchbox-hr {
+    width:90%;
+    margin-right:5%;
+    height:1px;
+    background-color:grey;
+}
+
+.aui-searchbox-txt-warning{
+    color : grey;
+    font-size: 9px;
+    float:left
+}
+
+/* 占쎈쐻占쎈솯�ⓦ끉�굲 占쎈쐻占쎈짗占쎌굲占쎈뱣 占쎈쐻占쎈짗占쎌굲占쎈쐻占쎈짗占쎌굲 占쎈쐻占쎈짗占쎌굲占쎈쐻占쎈짗占쎌굲 */
+
+.aui-searchbox-btn-search.jqx-button {
+    margin-right:-5px;
+    display:inline-block;
+    height:21px;
+    line-height:21px;
+    font-weight:bold;
+    color:#fff;
+    padding-left:35px;
+    padding-right:10px;
+    background:#058bea url("../../images/ico/ico_search.gif") no-repeat left top;
+    border:0 none;
+    cursor:pointer; /*2014-06-24 kyeong.oh*/
+}
+.aui-searchbox-btn-reset.jqx-button {
+    height:21px;
+    line-height:19px;
+    display:inline-block;
+    padding:0 10px;
+    color:#000;
+    border:1px solid #d0d0d0;
+    background-color:#f8f8f8;
+    border-radius:4px;
+    -moz-border-radius:4px;
+    cursor:pointer;
+    margin-right:5px;
+}
+
+.aui-searchbox-btn-reset.jqx-button:hover {
+    color:#fff;
+    border:1px solid #86b431;
+    background-color:#93c92f;
+    cursor:pointer;
+}
+
+.aui-searchbox-btn-show.jqx-button {
+    width:25px;
+    height:21px;
+    background:url("../../images/ico/ico_plus.gif") no-repeat left top;
+    vertical-align:middle;
+    border:0 none;
+    cursor:pointer; /*2014-06-24 kyeong.oh*/
+}
+
+.aui-searchbox-btn-hide.jqx-button {
+    width:25px;
+    height:21px;
+    background:url("../../images/ico/ico_minus.gif") no-repeat left top;
+    vertical-align:middle;
+    border:0 none;
+    cursor:pointer; /*2014-06-24 kyeong.oh*/
+}
+
+.aui-searchbox-btn-setting.jqx-button {
+    height:19px;
+    line-height:19px;
+    display:inline-block;
+    padding:0 10px;
+    color:#000;
+    border:1px solid #d0d0d0;
+    background-color:#f8f8f8;
+    border-radius:4px;
+    -moz-border-radius:4px;
+    float:left;
+    cursor:pointer;
+}
+
+.aui-searchbox-btn-setting.jqx-button:hover {
+    color:#fff;
+    border:1px solid #86b431;
+    background-color:#93c92f;
+    cursor:pointer;
+}
+
+.aui-searchbox-btn-save.jqx-button {
+    height:21px;
+    line-height:19px;
+    display:inline-block;
+    padding:0 10px;
+    color:#000;
+    border:1px solid #d0d0d0;
+    background-color:#f8f8f8;
+    border-radius:4px;
+    -moz-border-radius:4px;
+    cursor:pointer;     
+    margin-right:3px;
+}
+
+.aui-searchbox-btn-cancel.jqx-button {
+    height:21px;
+    line-height:19px;
+    display:inline-block;
+    padding:0 10px;
+    color:#000;
+    border:1px solid #d0d0d0;
+    background-color:#f8f8f8;
+    border-radius:4px;
+    -moz-border-radius:4px;
+    cursor:pointer; 
+}
+
+.aui-searchbox-btn-clear.jqx-button {
+    height:21px;
+    line-height:19px;
+    display:inline-block;
+    padding:0 10px;
+    color:#000;
+    border:1px solid #d0d0d0;
+    background-color:#f8f8f8;
+    border-radius:4px;
+    -moz-border-radius:4px;
+    cursor:pointer; 
+    float:left;
+}
+
+.aui-searchbox-setting-title .jqx-window-close-button-background .jqx-window-close-button.jqx-icon-close {background: url(./images/pop_close.png);}
+
+.aui-searchbox-btn-left.jqx-button {
+}
+
+.aui-searchbox-btn-right.jqx-button {
+}
+
+.aui-searchbox-btn-setting.jqx-fill-state-disabled {
+    display:none;
+}
+
+
+/*@AUI*/
+/*applied to the tab favorite button.*/
+.aui-tabs-check-button-checkbox > input[type=checkbox]{
+    height:16px;
+    width:16px;
+    margin: 1px 4px 0 0;
+    padding:0;
+    border:0;
+}
+/* 2014-09-03 star占쎈쐻占쎈뼓獄�袁⑹굲占쎈쐻占쎈짗占쎌굲 占쎈쐻占쎈짗占쎌굲占쎈쐻占쎈짗占쎌굲 */
+.aui-tabs-check-button
+{
+    outline: none;
+    background-image: url(./images/star_disabled.png);
+    cursor: pointer;
+    margin: 0 0 0 0; /* 2014-09-23 占쎈쐻占쎈짗占쎌굲占쎈쐻占쎈짗占쎌굲 */
+    padding: 0 0 0 0;
+    /*position: relative;
+    right: 5px;*/
+    background-repeat: no-repeat;
+    width: 12px;
+    height: 11px;margin-top: 1px;
+}
+/*applied to the tab favorite button when the tab is selected.*/
+.aui-tabs-check-button-selected
+{
+    outline: none;
+    background-image: url(./images/star.png);
+    cursor: pointer;
+    margin: 0 0 0 0; /* 2014-09-23 占쎈쐻占쎈짗占쎌굲占쎈쐻占쎈짗占쎌굲 */
+    padding: 0 0 0 0;
+    /*position: relative;
+    right: 5px;*/
+    background-repeat: no-repeat;
+    width: 12px;
+    height: 11px;margin-top: 1px;
+}
+/*applied to the tab favorite button when the mouse is over the tab.*/
+.aui-tabs-check-button-hover
+{
+    outline: none;
+    background-image: url(./images/star_hover.png);
+    cursor: pointer;
+    margin: 0 0 0 0; /* 2014-09-23 占쎈쐻占쎈짗占쎌굲占쎈쐻占쎈짗占쎌굲 */
+    padding: 0 0 0 0;
+    /*position: relative;
+    right: 5px;*/
+    background-repeat: no-repeat;
+    width: 12px;
+    height: 11px;margin-top: 1px;
+}
+
+.aui-tabs-list-icon {
+    width: 100px;
+    height: 16px;
+    z-index: 30;
+    position: absolute;
+    top: 0px;
+    cursor: pointer;
+    text-align: center;
+    border: 1px #d3d3d3 solid;
+    margin-top: 3px;
+    margin-bottom: 1px;
+}
+
+.aui-tabs-list-icon span {
+    width: 50px;
+    height: 16px;
+    display: block;
+}
+
+.aui-tabs-list-icon:hover {
+    background-color: #C2722E;
+}
+
+.aui-tabs-list {
+    height: auto;
+    border: 1px #d3d3d3 solid;
+    background-color: #e8e8e8;
+    max-height: 113px;
+    /*max-width: 140px;*/
+    overflow-y: auto;
+    overflow-x: hidden;
+    z-index: 1000;
+}
+
+.aui-tabs-list ul {
+    padding: 0;
+    margin: 0;
+    background-color: transparent;
+}
+
+.aui-tabs-list li {
+    text-align: center;
+    width: 140px;
+    margin: 0 0 0 0;
+}
+
+/*applied to the tab's title when the tab is selected and the jqxTab's position property is set to 'RIGHT' .*/
+.aui-tabs-list-title-selected {
+    border-color: #aaa;
+    background-color: #fff;
+}
+/*@AUI--*/
+
+
+/*
+    [Replace] 占쎈쐻占쎈짗占쎌굲占쎈쐻占쎈짗占쎌굲 css占쎈쐻占쎈짗占쎌굲 replace占쎈쐻占쎈짗占쎌굲 占쎈쐻占쎈짗占쎌굲
+    [New] 占쎈쐻占쎈짗占쎌굲占쎈쐻占쎈짗占쎌굲 占쎈쐻占쎈짗占쎌굲占쎈쐻占쎈짗占쎌굲 css
+*/
+
+
+/* [Replace] 占쎈쐻占쎈짗占쎌굲占쎈쐻占쎈짗占쎌굲 燁삳떣�쐻占쎈짗占쎌굲占쎈뱜*/
+.jqx-calendar-row-cell {
+    color: /* #696969 */#8dc22c;
+    font-size: 0.8em;
+    white-space: nowrap;
+}
+
+/* [New] special date [ isHoliday : false, isEvent : true ]*/
+.jqx-calendar-cell-specialDate-event {
+    color:#008a00;
+}
+
+/* [New] special date [ isHoliday : true, isEvent : false ] */
+.jqx-calendar-cell-specialDate-holiday {
+    color: #FF0000;
+}
+
+/* [New] special date [ isHoliday : false, isEvent : false ]*/
+.jqx-calendar-cell-specialDate-nothing {
+}
+
+/* [New] 占쎈쐻占쎈짗占쎌굲占쎈쐻占쎈짗占쎌굲 占쎈쐻占쎈짗占쎌굲占쎈쐻�뜝占� Week*/
+.jqx-calendar-week-header {
+    color: #8dc22c; /* 2014-09-18 占쎈쐻占쎈짗占쎌굲占쎈쐻占쎈짗占쎌굲 */
+}
+
+/* [New] cell 占쎈쐻占쎈뼣占쎌뒻占쎌굲占쎈쐻占쎈짗占쎌굲*/
+.jqx-calendar-cell-weekend-sun {
+    color: red;
+    margin: 0 0 0 0;
+    cursor: pointer;
+}
+
+/* [New] cell 占쎈쐻占쎈짗占쎌굲占쎈쐻占쎈짗占쎌굲占쎈쐻�뜝占�*/
+.jqx-calendar-cell-weekend-sat {
+    /*cell 占쎈쐻占쎈짗占쎌굲占쎈쐻占쎈짗占쎌굲占쎈쐻�뜝占�*/
+    color: dodgerblue;
+    margin: 0 0 0 0;
+    cursor: pointer;
+}
+
+/* [New] 占쎈쐻占쎈짗占쎌굲占쎈쐻�뜝占� 占쎈쐻占쎈뼣占쎌뒻占쎌굲占쎈쐻占쎈짗占쎌굲*/
+.jqx-calendar-column-cell-sun {
+    color: red !important;
+}
+
+/* [New] 占쎈쐻占쎈짗占쎌굲占쎈쐻�뜝占� 占쎈쐻占쎈짗占쎌굲占쎈쐻占쎈짗占쎌굲占쎈쐻�뜝占�*/
+.jqx-calendar-column-cell-sat {
+    color: dodgerblue;
+}
+
+
+/*jqxgrid Extension AUI CSS*/
+/*Custom Window Style*/
+.aui-grid-customwindow
+{
+    display: none;
+}
+
+.aui-grid-customwindow-title
+{
+
+}
+
+.aui-grid-customwindow-grid
+{
+
+}
+
+.aui-grid-customwindow-button-area
+{
+    float: right;
+    margin-top: 10px; /* 2014-08-12 */
+    position: absolute;
+    right: 1px;
+}
+
+.aui-grid-customwindow-cancelbutton.jqx-button
+{
+    height:21px;
+    line-height:19px;
+    display:inline-block;
+    padding:0 10px;
+    color:#000;
+    border:1px solid #d0d0d0;
+    background-color:#f8f8f8;
+    border-radius:4px;
+    -moz-border-radius:4px;
+    cursor:pointer;
+    margin-right:5px;
+}
+
+.aui-grid-customwindow-savebutton.jqx-button
+{
+    height:21px;
+    line-height:19px;
+    display:inline-block;
+    padding:0 10px;
+    color:#000;
+    border:1px solid #d0d0d0;
+    background-color:#f8f8f8;
+    border-radius:4px;
+    -moz-border-radius:4px;
+    cursor:pointer;
+    margin-right:5px;
+}
+
+.aui-grid-customwindow-clearbutton.jqx-button
+{
+    height:21px;
+    line-height:19px;
+    display:inline-block;
+    padding:0 10px;
+    color:#000;
+    border:1px solid #d0d0d0;
+    background-color:#f8f8f8;
+    border-radius:4px;
+    -moz-border-radius:4px;
+    cursor:pointer;
+    margin-right:810px;
+}
+
+/* grid-customwindow *//* 2014-08-12 */
+.aui-grid-customwindow {/* height: 170px !important; */}
+.aui-grid-customwindow .jqx-window-header {width: 100% !important;box-sizing: border-box;height: 34px;padding: 4px 0 0 20px;background: #01458c !important;}
+.aui-grid-customwindow .jqx-window-header div {font-size: 16px;color: #fff;}
+.aui-grid-customwindow .jqx-window-close-button-background {right: 20px !important;top: 7px;}
+.aui-grid-customwindow .jqx-window-close-button.jqx-icon-close {background: url(./images/pop_close.png);}
+.aui-grid-customwindow .jqx-window-content.jqx-rc-b {padding: 20px 5px;box-sizing: border-box;     /* height: 136px !important; */}
+.aui-grid-customwindow-button-area .jqx-button {height: 22px;line-height: 22px;display: inline-block;padding: 0 10px;font-weight: bold;color: #000;border: 1px solid #d0d0d0;background-color: #f8f8f8;border-radius: 4px;-moz-border-radius: 4px;margin-left: 5px}
+.aui-grid-customwindow-button-area .jqx-button.jqx-fill-state-hover {color: #fff;border: 1px solid #86b431;background-color: #93c92f;}
+
+
+@media screen and (min-width:1180px){ 
+    .aui-searchbox-btnarea {padding:0 20px 5px 0 !important}
+}
+
+
+
+
+
+
+/*top rounded Corners*/
+.jqx-rc-t {
+  -moz-border-radius-topleft: 3px;
+  -webkit-border-top-left-radius: 3px;
+  border-top-left-radius: 3px;
+  -moz-border-radius-topright: 3px;
+  -webkit-border-top-right-radius: 3px;
+  border-top-right-radius: 3px;
+}
+/*bottom rounded Corners*/
+.jqx-rc-b {
+  -moz-border-radius-bottomleft: 3px;
+  -webkit-border-bottom-left-radius: 3px;
+  border-bottom-left-radius: 3px;
+  -moz-border-radius-bottomright: 3px;
+  -webkit-border-bottom-right-radius: 3px;
+  border-bottom-right-radius: 3px;
+}
+/*right rounded Corners*/
+.jqx-rc-r {
+  -moz-border-radius-topright: 3px;
+  -webkit-border-top-right-radius: 3px;
+  border-top-right-radius: 3px;
+  -moz-border-radius-bottomright: 3px;
+  -webkit-border-bottom-right-radius: 3px;
+  border-bottom-right-radius: 3px;
+}
+/*left rounded Corners*/
+.jqx-rc-l {
+  -moz-border-radius-topleft: 3px;
+  -webkit-border-top-left-radius: 3px;
+  border-top-left-radius: 3px;
+  -moz-border-radius-bottomleft: 3px;
+  -webkit-border-bottom-left-radius: 3px;
+  border-bottom-left-radius: 3px;
+}
+/*all rounded Corners*/
+.jqx-rc-all {
+  -moz-border-radius: 3px;
+  -webkit-border-radius: 3px;
+  border-radius: 3px;
+}
+/*reset rounded corners*/
+.jqx-rc-reset {
+  -moz-border-radius: 0px !important;
+  -webkit-border-radius: 0px !important;
+  border-radius: 0px !important;
+}
+/*Reset Style*/
+.jqx-reset {
+  padding: 0;
+  margin: 0;
+  border: none;
+  background: transparent;
+  outline: none;
+  box-sizing: content-box;
+}
+.jqx-clear {
+  left: 0px;
+  top: 0px;
+  -webkit-appearance: none !important;
+  outline: none !important;
+  padding: 0px;
+  margin: 0px;
+}
+.jqx-popup {
+  box-sizing: content-box;
+}
+.jqx-border-reset {
+  border: none !important;
+}
+.jqx-overflow-hidden {
+  overflow: hidden !important;
+}
+.jqx-position-relative {
+  position: relative !important;
+}
+.jqx-position-absolute {
+  position: absolute !important;
+}
+.jqx-max-size {
+  width: 100% !important;
+  height: 100% !important;
+}
+.jqx-background-reset {
+  background: transparent !important;
+}
+/*Disable browser selection*/
+.jqx-disableselect {
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  user-select: none;
+  -ms-user-select: none;
+  -webkit-touch-callout: none;
+  -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+}
+/*jqxButton, jqxToggleButton, jqxRepeatButton Style*/
+.jqx-button {
+  outline: none;
+  border: 1px solid transparent;
+  padding: 5px;
+  text-align: center;
+  vertical-align: central;
+  margin: 0 0 0 0;
+  cursor: default;
+}
+button.jqx-button,
+input[type=button].jqx-button,
+input[type=submit].jqx-button {
+  box-sizing: border-box !important;
+  -moz-box-sizing: border-box !important;
+}
+/*jqx widget elements*/
+.jqx-widget,
+.jqx-widget-content,
+.jqx-widget-header,
+.jqx-fill-state-normal {
+  line-height: 1.231;
+}
+/*applied to the Grid's element.*/
+.jqx-grid {
+  overflow: hidden;
+  border-style: solid;
+  border-width: 1px;
+}
+.jqx-grid .jqx-adaptive-table {
+  border-collapse: collapse;
+  border: none;
+  width: 100%;
+}
+.jqx-grid .jqx-adaptive-table td,
+.jqx-grid .jqx-adaptive-table th {
+  border-bottom: 1px solid #ddd;
+  padding: 8px;
+  overflow: auto;
+}
+.jqx-grid .jqx-adaptive-table tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+.jqx-grid .jqx-adaptive-table th {
+  padding-top: 12px;
+  padding-bottom: 12px;
+  text-align: left;
+  background-color: #4CAF50;
+  color: white;
+}
+.jqx-grid .jqx-adaptive-view a {
+  padding: 10px;
+  text-decoration: none;
+  color: orangered;
+}
+/*applied to the Pager.*/
+.jqx-grid-pager {
+  border: none;
+  border-top: 1px solid transparent;
+}
+/*applied to the Grid's bottom-right area between the horizontal and vertical scrollbars.*/
+/*applied to the Grid's header area.*/
+.jqx-grid-header {
+  border-style: solid;
+  border-width: 0px 0px 1px 0px;
+  overflow: hidden;
+  border-color: transparent;
+  margin: 0px;
+  padding: 0px;
+}
+/*applied to the columns.*/
+.jqx-grid-column-header,
+.jqx-grid-columngroup-header {
+  border-width: 0px 1px 0px 0px;
+  border-color: transparent;
+  white-space: nowrap;
+  border-style: solid;
+  font-weight: normal;
+  overflow: hidden;
+  text-align: left;
+  padding: 0px;
+  margin: 0px;
+}
+.jqx-grid-columngroup-header {
+  border-bottom-width: 1px;
+  border-left-width: 1px;
+}
+/*applied to the column's button.*/
+.jqx-grid-column-menubutton {
+  border-style: solid;
+  border-width: 0px 0px 0px 1px;
+  border-color: transparent;
+  background-image: url('images/icon-menu-small.png') !important;
+  background-repeat: no-repeat;
+  background-position: center !important;
+  cursor: pointer;
+}
+/*applied to the column's sort button when the sort order is ascending.*/
+.jqx-grid-column-sortascbutton {
+  border: none;
+  background-image: url('images/sortascbutton.png');
+  background-repeat: no-repeat;
+  background-position: center;
+  cursor: pointer;
+}
+/*applied to the column's sort button when the sort order is descending.*/
+.jqx-grid-column-sortdescbutton {
+  border: none;
+  background-image: url('images/sortdescbutton.png');
+  background-repeat: no-repeat;
+  background-position: center;
+  cursor: pointer;
+}
+/*applied to the column's filter button.*/
+.jqx-grid-column-filterbutton {
+  border: none;
+  background-image: url('images/filter.png');
+  background-repeat: no-repeat;
+  background-position: center;
+  margin-top: 1px;
+}
+/*applied to the groups header area.*/
+.jqx-grid-groups-header,
+.jqx-grid-toolbar {
+  border-style: solid;
+  border-width: 0px 0px 1px 0px;
+  border-color: #aaa;
+  white-space: nowrap;
+  overflow: hidden;
+  text-align: left;
+  padding: 0px;
+  margin: 0px;
+}
+/*applied to a grid cell*/
+.jqx-grid-cell {
+  border-style: solid;
+  border-width: 0px 1px 1px 0px;
+  margin-right: 1px;
+  margin-bottom: 1px;
+  border-color: transparent;
+  background: #fff;
+  white-space: nowrap;
+  font-weight: normal;
+  font-size: inherit;
+  overflow: hidden;
+  position: absolute !important;
+  height: 100%;
+  outline: none;
+}
+.jqx-grid-cell-locked {
+  color: #aaa !important;
+}
+.jqx-grid-cell-left-align {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  padding-bottom: 2px;
+  text-align: left;
+  margin-right: 2px;
+  margin-left: 4px;
+}
+.jqx-grid-cell-middle-align {
+  text-overflow: ellipsis;
+  overflow: hidden;
+  padding-bottom: 2px;
+  text-align: center;
+}
+.jqx-grid-cell-right-align {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  padding-bottom: 2px;
+  text-align: right;
+  margin-right: 4px;
+  margin-left: 2px;
+}
+.jqx-grid-cell-add-new-row {
+  background: #fdfcf3 !important;
+  color: #000 !important;
+}
+.jqx-widget .jqx-grid-cleared-cell,
+.jqx-grid-cleared-cell {
+  border: transparent !important;
+}
+/*applied to a pinned grid cell.*/
+.jqx-grid-cell-pinned {
+  background-color: #e5e5e5;
+}
+/*applied to the selection area.*/
+.jqx-grid-selectionarea {
+  border: 1px solid transparent;
+  opacity: 0.5;
+  filter: alpha(opacity=50);
+}
+/*applied to the Grid when its loading the data.*/
+.jqx-grid-load {
+  padding-right: 0px;
+  background-image: url(images/loader.gif);
+  background-position: 50% 50%;
+  background-repeat: no-repeat;
+  z-index: 9999;
+  display: block;
+}
+/*jqxCheckBox*/
+.jqx-checkbox {
+  overflow: hidden;
+  text-align: left;
+  border: none;
+  outline: none;
+  margin: 0 0 0 0;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+/*applied to the check box.*/
+.jqx-checkbox-default {
+  text-align: left;
+  float: left;
+  padding: 0px;
+  border: 1px solid transparent;
+  outline: none;
+  margin: 0px 3px 0px 3px;
+}
+/*applied to the check box when the mouse cursor is over it.*/
+.jqx-checkbox-hover {
+  cursor: pointer;
+  float: left;
+  padding: 0px;
+  border: 1px solid transparent;
+  outline: none;
+  margin: 0px 3px 0px 3px;
+}
+/*applied to the widget when it is disabled.*/
+.jqx-checkbox-disabled {
+  cursor: default;
+  background: transparent;
+  padding: 0px;
+  border: none;
+  outline: none;
+  margin: 0px 0px 0px 0px;
+}
+/*applied to the check box when it is checked. Displays a check icon.*/
+.jqx-checkbox-check-checked {
+  float: left;
+  background: transparent url(images/check_black.png) center center no-repeat;
+  padding: 0px;
+  border: none;
+  outline: none;
+  margin: 0 0 0 0;
+}
+.jqx-listbox {
+  -webkit-appearance: none;
+  outline: none;
+  border: 1px solid transparent;
+  padding: 0px;
+  margin: 0px;
+  cursor: default;
+  overflow: hidden;
+}
+/*applied to a list item in default state.*/
+.jqx-listitem-state-normal {
+  white-space: nowrap;
+  padding: 3px;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  border: 1px solid transparent;
+  outline: none;
+  visibility: inherit;
+  display: inherit;
+  text-align: left;
+  overflow: hidden;
+  position: absolute;
+  left: 0;
+  top: 0;
+  cursor: default;
+}
+/*applied to a list item in hovered state.*/
+.jqx-listitem-state-hover {
+  white-space: nowrap;
+  background: transparent;
+  padding: 3px 3px 3px 3px;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  border: 1px solid transparent;
+}
+/*applied to a list item when the item is selected.*/
+.jqx-listitem-state-selected {
+  white-space: nowrap;
+  padding: 3px 3px 3px 3px;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  border: 1px solid transparent;
+}
+.jqx-listitem-element {
+  -ms-touch-action: none;
+  border: none;
+  width: 100%;
+  height: 100%;
+  align: left;
+  valign: top;
+  position: absolute;
+}
+/*jqxDropDownList Style*/
+/*applied to the dropdownlist's content element which displays the selected item's text or html.*/
+.jqx-dropdownlist-content {
+  padding: 0px;
+  overflow: hidden;
+  padding-left: 4px;
+  padding-top: 0px;
+  padding-bottom: 0px;
+  margin: 0px;
+  text-align: left;
+  vertical-align: middle;
+  white-space: nowrap;
+  -webkit-appearance: none;
+  outline: 0 none;
+  border: none;
+}
+/*applied to the dropdownlist's content element which displays the selected item's text or html and the widget is disabled. */
+/*applied to the dropdownlist in default state.*/
+.jqx-dropdownlist-state-normal {
+  -webkit-appearance: none;
+  outline: none;
+  border: 1px solid transparent;
+  overflow: hidden;
+  margin: 0 0 0 0;
+  cursor: pointer;
+}
+/*applied to the dropdownlist in hovered state.*/
+.jqx-dropdownlist-state-hover {
+  overflow: hidden;
+  border: 1px solid transparent;
+  margin: 0 0 0 0;
+  cursor: pointer;
+}
+/*applied to the dropdownlist in selected state.*/
+.jqx-dropdownlist-state-selected {
+  overflow: hidden;
+  background-color: transparent;
+  border: 1px solid transparent;
+  margin: 0 0 0 0;
+  cursor: pointer;
+}
+/*applied to the dropdownlist in focused state.*/
+.jqx-dropdownlist-state-focus {
+  border: 1px solid #909090;
+}
+/*applied to the dropdownlist in disabled state.*/
+/*jqxScrollBar Style*/
+.jqx-scrollbar {
+  background: transparent;
+  margin: 0;
+  padding: 0;
+  border: none;
+}
+/*applied to the scrollbar in default state.*/
+.jqx-scrollbar-state-normal {
+  background: #efefef;
+  margin: 0px;
+  padding: 0px;
+  border: 1px solid transparent;
+}
+/*applied to the scrollbar buttons in default state.*/
+.jqx-scrollbar-button-state-normal {
+  margin: 0px;
+  padding: 0px;
+  border: 1px solid transparent;
+}
+/*applied to the horizontal scrollbar thumb in default state.*/
+.jqx-scrollbar-thumb-state-normal-horizontal {
+  margin: 0px;
+  padding: 0px;
+  background: transparent;
+  border: 1px solid transparent;
+  touch-action: none;
+}
+/*applied to the horizontal scrollbar thumb in hovered state.*/
+.jqx-scrollbar-thumb-state-hover-horizontal {
+  margin: 0px;
+  padding: 0px;
+  border: 1px solid transparent;
+}
+/*applied to the vertical scrollbar thumb in default state.*/
+.jqx-scrollbar-thumb-state-normal {
+  margin: 0px;
+  padding: 0px;
+  border: 1px solid transparent;
+  touch-action: none;
+}
+/*applied to the vertical scrollbar thumb in default state.*/
+.jqx-scrollbar-thumb-state-hover {
+  margin: 0px;
+  padding: 0px;
+  background: transparent;
+  border: 1px solid transparent;
+}
+/*applied to the vertical scrollbar thumb in default state.*/
+.jqx-scrollbar-thumb-state-pressed {
+  margin: 0px;
+  padding: 0px;
+  background: #d1d1d1;
+  border: 1px solid #909090;
+}
+/* jqxWindow */
+.jqx-window {
+  position: absolute;
+  overflow: hidden;
+  border: 1px solid transparent;
+}
+/*applied to the jqxWindow when it占쎌뀼 disabled*/
+/*applied to the window占쎌뀼 header*/
+.jqx-window-header {
+  outline: none;
+  border-width: 0px;
+  border-bottom: 1px solid transparent;
+  padding: 7px;
+  height: auto;
+  white-space: nowrap;
+  overflow: hidden;
+}
+/*applied to the window占쎌뀼 header when the window is disabled*/
+/*applied to the window占쎌뀼 content*/
+.jqx-window-content {
+  outline: none;
+  overflow: auto;
+  text-align: left;
+  background-color: transparent;
+  padding: 10px;
+  -webkit-background-clip: padding-box;
+  background-clip: padding-box;
+}
+/*applied to the window占쎌뀼 content when the window is disabled*/
+.jqx-window-content-disabled {
+  outline: none;
+  overflow: auto;
+  text-align: left;
+  padding: 5px;
+}
+/*applied to the window占쎌뀼 close button*/
+.jqx-window-close-button {
+  cursor: pointer;
+  background-image: url(images/close.png);
+  background-repeat: no-repeat;
+  margin-top: 2px;
+}
+/*applied to the window's collapse button*/
+.jqx-window-collapse-button {
+  background-image: url(images/icon-up.png);
+  cursor: pointer;
+  margin-top: 3px;
+}
+/*setting styles of the modal window占쎌뀼 background*/
+.jqx-window-modal {
+  background-color: Black;
+}
+.jqx-icon-close {
+  cursor: pointer;
+  background-image: url(images/close.png);
+  background-repeat: no-repeat;
+  background-position: center;
+}
+.jqx-icon-arrow-left,
+.jqx-icon-arrow-left-hover,
+.jqx-icon-arrow-left-selected {
+  background-image: url('images/icon-left.png');
+  background-repeat: no-repeat;
+  background-position: center;
+}
+.jqx-icon-arrow-right,
+.jqx-icon-arrow-right-hover,
+.jqx-icon-arrow-right-selected {
+  background-image: url('images/icon-right.png');
+  background-repeat: no-repeat;
+  background-position: center;
+}
+/*applied to all widgets*/
+.jqx-widget {
+  -moz-box-sizing: content-box;
+  box-sizing: content-box;
+  -ms-touch-action: none;
+  zoom: 1 !important;
+  color: #000000;
+  -moz-background-clip: padding;
+  background-clip: padding-box;
+  -webkit-text-size-adjust: none;
+  -ms-text-size-adjust: none;
+  -webkit-appearance: none;
+  -webkit-background-clip: padding-box;
+  direction: ltr !important;
+  -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+  font-family: Verdana, Arial, sans-serif;
+  font-style: normal;
+  font-size: 13px;
+}
+.jqx-item {
+  -ms-touch-action: none;
+  -moz-box-sizing: content-box;
+  box-sizing: content-box;
+  color: inherit;
+  -webkit-text-size-adjust: none;
+}
+/*applied to containers to set a background and border color. Tabs, NavigationBar, Calendar content.*/
+.jqx-widget-content {
+  -moz-box-sizing: content-box;
+  box-sizing: content-box;
+  -ms-touch-action: none;
+  -moz-background-clip: padding;
+  -webkit-text-size-adjust: none;
+  background-clip: padding-box;
+  -webkit-background-clip: padding-box;
+  -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+  font-family: Verdana, Arial, sans-serif;
+  font-style: normal;
+  font-size: 13px;
+  border-color: #c7c7c7;
+  background: #fff;
+}
+/*applied to header areas. Tabs, Menu, Window, Calendar.*/
+.jqx-widget-header {
+  -moz-box-sizing: content-box;
+  box-sizing: content-box;
+  -ms-touch-action: none;
+  -moz-background-clip: padding;
+  -webkit-text-size-adjust: none;
+  background-clip: padding-box;
+  -webkit-background-clip: padding-box;
+  -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+  border-color: #c5c5c5;
+  background: #e8e8e8;
+}
+.jqx-fill-state-normal {
+  -moz-box-sizing: content-box;
+  box-sizing: content-box;
+  -ms-touch-action: none;
+  font-family: Verdana, Arial, sans-serif;
+  font-style: normal;
+  font-size: 13px;
+  border-color: #aaa;
+  background: #efefef;
+}
+.jqx-fill-state-hover {
+  -moz-box-sizing: content-box;
+  box-sizing: content-box;
+  border-color: #999;
+  background: #e8e8e8;
+  color:#000 !important;
+}
+.jqx-fill-state-pressed {
+  -moz-box-sizing: content-box;
+  box-sizing: content-box;
+  border-color: #999;
+  background: #d1d1d1;
+}
+.jqx-fill-state-focus {
+  border-color: #555;
+}
+.jqx-fill-state-disabled {
+  cursor: default;
+  color: #000;
+  opacity: .55;
+  filter: alpha(opacity=45);
+}
+.jqx-fill-state-normal td,
+.jqx-fill-state-hover td,
+.jqx-fill-state-pressed td,
+.jqx-fill-state-disabled td,
+.jqx-fill-state-focus td,
+.jqx-widget td,
+.jqx-widget-content td,
+.jqx-widget-header td {
+  box-sizing: border-box;
+  -moz-box-sizing: border-box;
+}
+.jqx-widget .jqx-grid-cell,
+.jqx-widget .jqx-grid-column-header,
+.jqx-widget .jqx-grid-group-cell {
+  border-color: #aaa;
+}
+.jqx-widget .jqx-grid-column-menubutton,
+.jqx-widget .jqx-grid-column-sortascbutton,
+.jqx-widget .jqx-grid-column-sortdescbutton,
+.jqx-widget .jqx-grid-column-filterbutton {
+  background-color: transparent;
+  border-color: #aaa;
+}
+.jqx-grid-bottomright {
+  background-color: #e5e5e5;
+}
+/*jqxMaskedInput and jqxNumberInput Styles*/
+.jqx-input {
+  -webkit-appearance: none;
+  padding: 0 0 0 0;
+  outline: none;
+  border-width: 1px;
+  border-style: solid;
+  -moz-background-clip: padding;
+  background-clip: padding-box;
+  -webkit-background-clip: padding-box;
+}
+/*applied to the grouping column's drag and drop item when the drop operation is allowed.*/
+.jqx-grid-drag-icon {
+  background-image: url('images/drag.png');
+  background-repeat: no-repeat;
+  background-position: left center;
+  width: 16px;
+  height: 16px;
+}
+/*applied to the grouping column's drag and drop item when the drop operation is not allowed.*/
+.jqx-grid-dragcancel-icon {
+  background-image: url('images/dragcancel.png');
+  background-repeat: no-repeat;
+  background-position: left center;
+  width: 16px;
+  height: 16px;
+}
+/*applied to a grouping row.*/
+.jqx-grid-groups-row {
+  font-weight: bold;
+  white-space: nowrap;
+  text-align: left;
+  padding: 0px;
+  top: 50%;
+  margin-top: -8px;
+}
+/*applied to a grouping column.*/
+.jqx-grid-group-column {
+  border: 1px solid transparent;
+  white-space: nowrap;
+  border-style: solid;
+  font-weight: normal;
+  overflow: hidden;
+  text-align: left;
+  padding: 0px;
+  margin: 0px;
+}
+/*applied to the lines between the group columns.*/
+.jqx-grid-group-column-line {
+  background: #aaa;
+}
+/*applied to the drop line indicators displayed in the grouping header.*/
+.jqx-grid-group-drag-line {
+  background: #80be09;
+}
+/*jqxgrid Extension AUI CSS*/
+/*Custom Window Style*/
+.aui-grid-customwindow {
+  display: none;
+}
+.aui-grid-customwindow .jqx-window-content {
+  overflow: hidden;
+}
+.aui-grid-customwindow-fx-pd {
+  display: flex;
+  padding: 5px 0 5px;
+}
+.aui-grid-customwindow-fx-pd .jqx-button:not(:last-child) {
+  margin-right: 5px;
+}
+.aui-grid-customwindow-fx-pd .box-left {
+  display: inline-flex;
+  padding: 5px 0 5px;
+}
+.aui-grid-customwindow-fx-pd .box-right {
+  margin-left: auto;
+  padding: 5px 0 5px;
+}
+.aui-grid-customwindow-fx-pd .box-right .jqx-button:not(:last-child) {
+  margin-right: 5px;
+}
+.aui-grid-customwindow-fr-pd {
+  float: right;
+  padding: 5px 0 5px;
+}
+/* aui arrow button */
+.aui-grid-customwindow-fx-pd .aui-grid-customwindow-up,
+.aui-grid-customwindow-fx-pd .aui-grid-customwindow-down {
+  position: relative; /* added */
+  width: 32px;
+  cursor: pointer;
+  background: #efefef;
+  margin: 0 5px 0 0;
+  border-radius: 3px;
+  border: 1px solid #aaaaaa;
+  opacity: 0.3;
+}
+.aui-grid-customwindow-fx-pd .aui-grid-customwindow-up:before,
+.aui-grid-customwindow-fx-pd .aui-grid-customwindow-down:before {
+    content:""; 
+    position: absolute; 
+    top:50%;
+    left:50%;
+    -webkit-transform: translate(-50%, -50%);    
+    transform: translate(-50%, -50%);  
+    width: 0;
+    height: 0;
+    border-style: solid;
+}
+.aui-grid-customwindow-fx-pd .aui-grid-customwindow-up:before {
+    border-width: 0 5px 10px 5px;
+    border-color: transparent transparent #000000 transparent;
+}
+.aui-grid-customwindow-fx-pd .aui-grid-customwindow-down:before {
+  border-width: 10px 5px 0 5px;
+  border-color: #000000 transparent transparent transparent;
+}
+/* //aui arrow button*/
+/*jqxgrid Extension AUI CSS*/
+/*Custom Add New GridSet Window & File Rename Style*/
+.aui-small-popup-row {
+  display:flex;
+  align-items: center;
+}
+.aui-small-popup-row:last-child {
+  display:flex;
+  align-items: center;
+  float:right;
+}
+.aui-small-popup-row .title {
+  display:flex;
+  align-items:center;
+  width: 80px;
+  height: 45px;
+}
+.aui-small-popup-row .title.w-95 {
+  width: 95px;
+}
+.aui-small-popup-row .txtfield {
+  flex:1;
+  width:190px;
+}
+.aui-small-popup-row > input[type=button] {
+  margin-left: 5px;
+}
+/*@AUI ----  [AUI-RASS] 筌롳옙占쎈뼒 ordering 筌욑옙占쎌뜚*/
+.jqx-grid-column-header-selected {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(1, 1, 1, 0.1);
+}
+.jqx-grid-column-header-selected > .jqx-icon-arrow-left {
+  position: absolute;
+  top: 0;
+  height: 13px;
+  width: 13px;
+}
+.jqx-grid-column-header-selected > .jqx-icon-arrow-right {
+  position: absolute;
+  top: 0;
+  right: 0;
+  height: 13px;
+  width: 13px;
+}
+.jqx-grid-column-header-selected > div:hover {
+  opacity: 0.6;
+}
+/*@AUI ---->*/
+/*@AUI --- 占쎄쉭嚥≪뮉�굨 Grid */
+.personalization-tree {
+  display: inline-block;
+  border: solid 1px #c5c5c5;
+  font-family: Verdana;
+  font-size: 13px;
+  font-weight: normal;
+  font-stretch: normal;
+  font-style: normal;
+  line-height: normal;
+  letter-spacing: normal;
+  color: #333333;
+}
+.personalization-tree-header {
+  height: 27px;
+  display: flex;
+  background-color: #e8e8e8;
+  border-bottom: 1px solid #c5c5c5;
+}
+.personalization-tree-content {
+  width: 498px;
+  height: 390px;
+  overflow-y: auto;
+}
+.personalization-tree-content .select {
+  background-color: rgba(0, 0, 0, 0.09);
+}
+.personalization-tree-content .placeholder-upper {
+  border-top: dashed 1px #000000 !important;
+}
+.personalization-tree-content .placeholder-downer {
+  border-bottom: dashed 1px #000000 !important;
+}
+.personalization-tree-item {
+  height: 100%;
+  height: 27px;
+  border-right: solid 1px #c5c5c5;
+  flex-basis: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.personalization-tree-item:first-child {
+  flex-basis: 260px;
+  cursor: pointer;
+}
+.personalization-tree-item:last-child {
+  border-right: 0px;
+}
+.personalization-tree-row {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  border-bottom: 1px solid #c5c5c5;
+}
+.personalization-tree-row > .personalization-tree-item:first-child {
+  justify-content: flex-start;
+} 
+.personalization-tree-row:hover {
+  box-shadow: 0 0 0 1px #000000 inset;
+}
+
+.personalization-tree-row-group {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+}
+.personalization-tree-row-label {
+  padding-left: 6px;
+}
+.personalization-tree-row-group-item {
+  width: 13px;
+  height: 13px;
+  margin: 0px -2px 1px 22px;
+  background-image: url('images/personalization_group_item.png');
+  background-repeat: no-repeat;
+  background-position: center center;
+}
+.personalization-tree-row-hidden-item {
+  width: 14px;
+  height: 13px;
+  background-image: url('images/personalization_display_item.png');
+  background-repeat: no-repeat;
+  background-position: center center;
+  cursor: pointer;
+}
+.personalization-tree-row-width-item {
+  width: 90px;
+  border: 0;
+  background-color: transparent;
+}
+.personalization-tree-row-hidden-item.invisible {
+  opacity: 0.4;
+}
+/*@AUI ---> */
+
+/*@AUI --- 媛쒖씤�솕 洹몃━�뱶 �꽕�젙 0媛쒖씪�븣 */
+.aui-grid-customwindow-grid-empty {
+  display: none;
+}
+.gird-empty-show {
+  height: 422px;
+  width: 500px;
+  border: solid 1px #c5c5c5;
+  text-align: center;
+  display: table-cell;
+  vertical-align: middle;
+}

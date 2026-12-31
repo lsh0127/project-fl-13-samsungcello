@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+     <head>
+        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta charset="utf-8" />
+
+        <!-- cello 공통소스 -->
+        <script type="text/javascript" src="/cello/web/js/extlibs/gettheme.js"></script>
+        <link rel="stylesheet" type="text/css" href="/cello/web/css/common/common.css" />
+        <link rel="stylesheet" type="text/css" href="/cello/web/css/common/header.css" />
+        <link rel="stylesheet" type="text/css" href="/cello/web/css/common/left.css" />
+        <link rel="stylesheet" type="text/css" href="/cello/web/css/common/layout.css" />
+        <link rel="stylesheet" type="text/css" href="/cello/web/css/common/btn.css" />
+        <link rel="stylesheet" type="text/css" href="/cello/web/css/common/component.css" />
+        <link rel="stylesheet" type="text/css" href="/cello/web/css/aui/aui-widgets-v3.4.x.css" />
+        <link rel="stylesheet" type="text/css" href="/cello/web/css/aui/aui.jqxfileupload.css" />
+        <link rel="stylesheet" type="text/css" href="/cello/web/css/ext/jqx.base.css" />
+        <link rel="stylesheet" type="text/css" href="/cello/web/css/ext/jqx.tab1.css" />
+        <!-- //cello 공통소스 -->
+        <!-- naib 전용소스 -->
+        <link rel="stylesheet" type="text/css" href="/cello/web/css/fis/naib/naib.css" />
+        <!-- //naib 전용소스 -->
+    </head>
+    <body>
+    
+         <!-- 팝업 본문 : 여기서부터 복사해 가세요 -->
+         <div class="search_wrap">
+             <div class="search_area">
+                 <div class="form_wrap">
+                     <div class="form_area">
+                         <div class="label">ID</div>
+                         <div class="form_item">
+                             <input type="text" id="ipt_1" class="ipt_box">
+                         </div>
+                     </div>
+                     <div class="form_area">
+                         <div class="label">Name (Eng)</div>
+                         <div class="form_item">
+                             <input type="text" id="ipt_2" class="ipt_box">
+                         </div>
+                     </div>
+                     <div class="form_area">
+                         <div class="label">Identify No.</div>
+                         <div class="form_item">
+                             <input type="text" id="ipt_3" class="ipt_box">
+                         </div>
+                     </div>
+                 </div>
+                 <div class="form_wrap">
+                     <div class="form_area">
+                         <div class="label">Abbr. Nm</div>
+                         <div class="form_item">
+                             <input type="text" id="ipt_4" class="ipt_box">
+                         </div>
+                     </div>
+                 </div>
+                 <div class="search_ctrl">
+                     <div class="search_btn button_group">
+                         <button type="button" class="btn" id="btn_reset_fisNaibShprSrchPop">Reset</button>
+                         <button type="button" class="btn fill" id="btn_search_fisNaibShprSrchPop">Search</button>
+                     </div>
+                 </div>
+             </div>
+         </div>
+
+         <div class="grid_wrap">
+             <div class="grid_header">
+                 <div class="left_area">
+                     <div class="count_wrap">
+                         <span class="text color2" id="total2_fisNaibShprSrchPop">20</span>
+                         <span class="text color3" id="total3_fisNaibShprSrchPop">400</span>
+                     </div>
+                 </div>
+             </div>
+
+             <!-- grid -->
+             <div id="grd_1"></div>
+             <!-- //grid -->
+
+             <div class="grid_footer">
+                 <div class="right_area">
+                     <div class="button_group">
+                         <button type="button" class="btn fill" id="btn_aply_fisNaibShprSrchPop">Apply</button>
+                     </div>
+                 </div>
+             </div>
+         </div>
+         <!-- //팝업 본문 : 여기서부터 복사해 가세요 -->
+                       
+
+        <script type="text/javascript">
+            ENV = {
+                ID_GRD_FIS_NAIB_SHPR_SRCH_POP: '#grd_1',
+
+                ID_IPT_SHPR_ID_FIS_NAIB_SHPR_SRCH_POP: '#ipt_1',
+                ID_IPT_SHPR_NM_FIS_NAIB_SHPR_SRCH_POP: '#ipt_2',
+                ID_IPT_IDTFY_NO_FIS_NAIB_SHPR_SRCH_POP: '#ipt_3',
+                ID_IPT_ABBR_NM_FIS_NAIB_SHPR_SRCH_POP: '#ipt_4',
+                
+                ID_TOTAL2_FIS_NAIB_SHPR_SRCH_POP: '#total2_fisNaibShprSrchPop',
+                ID_TOTAL3_FIS_NAIB_SHPR_SRCH_POP: '#total3_fisNaibShprSrchPop',
+                
+                ID_BTN_RESET_FIS_NAIB_SHPR_SRCH_POP : '#btn_reset_fisNaibShprSrchPop',
+                ID_BTN_SEARCH_FIS_NAIB_SHPR_SRCH_POP: '#btn_search_fisNaibShprSrchPop',
+                ID_BTN_APLY_FIS_NAIB_SHPR_SRCH_POP  : '#btn_aply_fisNaibShprSrchPop',
+            };
+        </script>
+
+        <script type="text/javascript" src="/cello/fis/js/fis/naib/naibcfg/FisNaibShipperSearchPop.js"></script>
+        
+        <!-- naib 전용소스 -->
+        <script type="text/javascript" src="/cello/web/js/fis/naib/ui_common.js"></script>
+        <!-- //naib 전용소스 -->
+
+    </body>
+</html>

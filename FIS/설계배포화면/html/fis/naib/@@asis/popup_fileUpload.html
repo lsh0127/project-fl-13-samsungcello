@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+    <head>
+        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta charset="utf-8" />
+        <!-- cello 공통소스 -->
+        <script type="text/javascript" src="../../../../@@web/js/extlibs/gettheme.js"></script>
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/common.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/header.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/left.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/layout.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/btn.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/component.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/aui/aui-widgets-v3.4.x.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/aui/aui.jqxfileupload.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/ext/jqx.base.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/ext/jqx.tab1.css" />
+        <!-- //cello 공통소스 -->
+
+        <!-- naib 전용소스 -->
+        <link rel="stylesheet" type="text/css" href="../../../../css/fis/naib/naib.css" />
+        <!-- //naib 전용소스 -->
+    </head>
+    <body>
+        <div style="background:#000;opacity:0.1;width:100%;height:100%;"></div>
+
+        <div name="MdmPopPatyIdSrchP01Screen" style="background-color: rgb(204, 204, 204); opacity: 0.4; z-index: 999; position: absolute; left: 0px; top: 0px; width: 100%; height: 100%;"></div>
+
+        <div name="fileUploadForm_popup" class="pop_wrap" style="background-color: rgb(255, 255, 255); position: absolute; left: 275.5px; top: 30px; z-index: 1050; width: 760px; height: 400px;">
+            <div name="fileUploadForm_popupHeader" class="pop_haeder" style="user-select: none; cursor: default;">
+                <h1 id="titlefileUploadForm_popup">File Uploads</h1>
+            </div>
+            <div name="jqxpanel_fileUploadForm_popup" id="jqxWidget21125fd8" class="jqx-panel jqx-widget jqx-widget-content jqx-rc-all" style="border-width: 0px; width: 760px; height: 366px;">
+                <div id="panelWrapperjqxWidget21125fd8" style="overflow: hidden; width: 100%; height: 100%; background-color: transparent; -webkit-appearance: none; outline: none; align:left; border: 0px; padding: 0px; margin: 0px; left: 0px; top: 0px; valign:top; position: relative;">
+                    <div id="panelContentjqxWidget21125fd8" style="appearance: none; box-sizing: border-box; width: 100%; height: 100%; outline: none; border: none; padding: 0px; position: absolute; margin: 0px; left: 0px; top: 0px; max-width: 1e+07px; overflow: visible;" class="jqx-widget-content">
+                        <div name="fileUploadForm_popupContent" class="pop_cont" style="position: relative; overflow: hidden;">
+
+
+                            <meta charset="utf-8">
+                            <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+
+                            <div id="singleton_fileuploader" style="border: 0px; padding: 0px;">
+                                <div class="informationArea" style="border: 1px solid lightgray; padding: 10px 10px 0px; max-height: 260px; overflow: auto;">
+                                    <div style="float: left;"></div><span>Total : </span><span class="fileSize">0.0MB</span><span> | </span><span class="uploadedCnt">0</span><span> of </span><span class="totalCnt">0</span><span> file(s) uploaded</span>
+                                    <div style="color: #999; float: right;">Upload File size : <span class="limitFileSize">10.0MB</span> / <span class="fileExtensions">xls,xlsx</span><img style="width: 13px; height: 13px; display: none;" src="/cello/web/images/btn/btn_availformat.svg" id="availeFormat"></div><input type="file" name="files_nm" class="browseFile" multiple="" style="display: none;">
+                                    <form name="uploadForm" id="uploadForm" enctype="multipart/form-data" method="post">
+                                        <div id="dropZone" style="background-color: #f9f9f9; height: 60px; border:1px solid #e5e5e5; margin: 6px 0px 10px 0px; justify-content: center; display: flex;">
+                                            <div style="align-self: center;"><img style="width: 16px; height: 16px; margin-right:4px;" src="/cello/web/images/btn/btn_drag.png"><span style="font-size: 12px; color: #999;">Drag and drop or Click here</span></div>
+                                        </div>
+                                    </form>
+                                    <div class="upload_list fileList" style="width:100%; padding-top: 0px !important;">
+                                        <ul class="currentList"></ul>
+                                        <ul class="uploadedList"></ul>
+                                    </div>
+                                </div><button type="button" value="Clear All" class="clearAll btn_pc jqx-rc-all jqx-button jqx-widget jqx-fill-state-normal jqx-fill-state-disabled" style="margin-top: 5px;" id="jqxWidget90bbdd63" role="button" disabled="">Clear All</button><button type="button" value="Upload All" class="uploadAll btn_pc jqx-rc-all jqx-button jqx-widget jqx-fill-state-normal jqx-fill-state-disabled" style="float: right; margin-top: 5px;" id="jqxWidgeteccedbb7" role="button" disabled="">Upload</button>
+                                <div id="streamUploader"></div>
+                            </div>
+                            <script>
+                                $(document).ready(function () {
+                                    var popup = CELLO_POPUP.getPopup(FILE_ENV.UPLOAD_POPUP_FORM_NAME);
+                                    var popupOptions = popup.getPopupArgs();
+                                    $(FILE_ENV.ID_SINGLETON_UPLOADER).celloFileuploader({
+                                        docCtgryAlias: popupOptions.docCtgryAlias,
+                                        atchFileGrpNo: popupOptions.atchFileGrpNo,
+                                        uploadCnt: popupOptions.uploadCnt,
+                                        callbackFunction: function () {// on Success
+                                            if (popupOptions.closePopup == "Y") {
+                                                CELLO_POPUP.destroyPopup(FILE_ENV.UPLOAD_POPUP_FORM_NAME);
+                                            }
+                                        },
+                                        callbackFunctionParam: popupOptions.callbackFunctionParam,
+                                        closePopup: popupOptions.closePopup,
+                                        validationFunction: popupOptions.validationFunction,
+                                        genAtchFileGrpNoPerDocId: popupOptions.genAtchFileGrpNoPerDocId,
+                                        isPopup: true,
+                                        showControlArea: true,
+                                        showAddBtn: true,
+                                        showUploadBtn: true,
+                                        showCancelBtn: true,
+                                        showClearBtn: true,
+                                        opener: popupOptions.opener
+                                    });
+                                    popup.saveResult({
+                                        uploader: $(FILE_ENV.ID_SINGLETON_UPLOADER)
+                                    });
+                                });
+
+                            </script>
+
+
+                        </div>
+                    </div>
+                    <div id="jqxWidget21125fd8verticalScrollBar" style="left: 741px; top: 0px; position: absolute; visibility: hidden; width: 15px; height: 364px;" class="jqx-scrollbar jqx-widget jqx-widget-content jqx-rc-all">
+                        <div id="jqxScrollOuterWrapjqxWidget21125fd8verticalScrollBar" style="box-sizing: content-box; width:100%; height: 100%; align:left; border: 0px; valign:top; position: relative;" class="jqx-reset">
+                            <div id="jqxScrollWrapjqxWidget21125fd8verticalScrollBar" style="box-sizing: content-box; width: 17px; height: 100%; left: 0px; top: 0px; position: absolute;" class="jqx-reset jqx-scrollbar-state-normal">
+                                <div id="jqxScrollBtnUpjqxWidget21125fd8verticalScrollBar" style="box-sizing: content-box; left: 0px; top: 0px; position: absolute; width: 15px; height: 15px;" class="jqx-scrollbar-button-state-normal jqx-rc-t">
+                                    <div class="jqx-reset jqx-icon-arrow-up"></div>
+                                </div>
+                                <div id="jqxScrollAreaUpjqxWidget21125fd8verticalScrollBar" style="box-sizing: content-box; left: 0px; top: 17px; position: absolute; height: 0px; width: 15px;" class="jqx-reset"></div>
+                                <div id="jqxScrollThumbjqxWidget21125fd8verticalScrollBar" style="box-sizing: content-box; left: 0px; top: 17px; position: absolute; width: 15px; height: 84px; visibility: inherit;" class="jqx-scrollbar-thumb-state-normal jqx-fill-state-normal jqx-rc-all"></div>
+                                <div id="jqxScrollAreaDownjqxWidget21125fd8verticalScrollBar" style="box-sizing: content-box; left: 0px; top: 101px; position: absolute; height: 244px; width: 15px;" class="jqx-reset"></div>
+                                <div id="jqxScrollBtnDownjqxWidget21125fd8verticalScrollBar" style="box-sizing: content-box; left: 0px; top: 347px; position: absolute; width: 15px; height: 15px;" class="jqx-scrollbar-button-state-normal jqx-rc-b">
+                                    <div class="jqx-reset jqx-icon-arrow-down"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="jqxWidget21125fd8horizontalScrollBar" style="left: 0px; top: 347px; position: absolute; visibility: hidden; height: 15px; width: 758px;" class="jqx-scrollbar jqx-widget jqx-widget-content jqx-rc-all">
+                        <div id="jqxScrollOuterWrapjqxWidget21125fd8horizontalScrollBar" style="box-sizing: content-box; width:100%; height: 100%; align:left; border: 0px; valign:top; position: relative;" class="jqx-reset">
+                            <div id="jqxScrollWrapjqxWidget21125fd8horizontalScrollBar" style="box-sizing: content-box; width: 100%; height: 17px; left: 0px; top: 0px; position: absolute;" class="jqx-reset jqx-scrollbar-state-normal">
+                                <div id="jqxScrollBtnUpjqxWidget21125fd8horizontalScrollBar" style="box-sizing: content-box; left: 0px; top: 0px; position: absolute; width: 15px; height: 15px;" class="jqx-scrollbar-button-state-normal jqx-rc-l">
+                                    <div class="jqx-reset jqx-icon-arrow-left"></div>
+                                </div>
+                                <div id="jqxScrollAreaUpjqxWidget21125fd8horizontalScrollBar" style="box-sizing: content-box; left: 17px; top: 0px; position: absolute; height: 15px;" class="jqx-reset"></div>
+                                <div id="jqxScrollThumbjqxWidget21125fd8horizontalScrollBar" style="box-sizing: content-box; left: 17px; top: 0px; position: absolute; width: 307px; height: 15px; visibility: inherit;" class="jqx-scrollbar-thumb-state-normal-horizontal jqx-fill-state-normal jqx-rc-all"></div>
+                                <div id="jqxScrollAreaDownjqxWidget21125fd8horizontalScrollBar" style="box-sizing: content-box; left: 326px; top: 0px; position: absolute; width: 415px; height: 15px;" class="jqx-reset"></div>
+                                <div id="jqxScrollBtnDownjqxWidget21125fd8horizontalScrollBar" style="box-sizing: content-box; left: 741px; top: 0px; position: absolute; width: 15px; height: 15px;" class="jqx-scrollbar-button-state-normal jqx-rc-r">
+                                    <div class="jqx-reset jqx-icon-arrow-right"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="bottomRightjqxWidget21125fd8" style="left: 0px; top: 0px; position: absolute; visibility: hidden;" class="jqx-panel-bottomright jqx-scrollbar-state-normal"></div>
+                </div>
+            </div><a href="" class="close"><img src="/cello/web/images/common/pop_close.png" alt="close"></a>
+        </div>
+
+        <script type="text/javascript">
+            ENV = {
+
+            };
+        </script>
+
+        <!-- cello 공통소스 -->
+        <script type="text/javascript" src="../../../../@@web/js/extlibs/jquery-1.11.3.min.js"></script>
+        <script type="text/javascript" src="../../../../@@web/js/aui/aui-all.min.js"></script>
+        <script type="text/javascript" src="../../../../@@fis/js/fis/FisCommon.js"></script>
+        <script type="text/javascript" src="../../../../@@web/js/common/commonComponent.js"></script>
+        <script type="text/javascript" src="../../../../@@web/js/common/commonUtil.js"></script>
+        <!-- //cello 공통소스 -->
+
+        <script type="text/javascript" src="js/asis.js"></script>
+
+        <!-- naib 전용소스 -->
+        <script type="text/javascript" src="../../../../js/fis/naib/ui_common.js"></script>
+        <!-- //naib 전용소스 -->
+    </body>
+</html>

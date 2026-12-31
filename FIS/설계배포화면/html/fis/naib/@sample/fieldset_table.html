@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+    <head>
+        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta charset="utf-8" />
+        <!-- cello 공통소스 -->
+        <script type="text/javascript" src="../../../../@@web/js/extlibs/gettheme.js"></script>
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/common.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/header.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/left.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/layout.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/btn.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/component.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/aui/aui-widgets-v3.4.x.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/aui/aui.jqxfileupload.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/ext/jqx.base.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/ext/jqx.tab1.css" />
+        <!-- //cello 공통소스 -->
+
+        <!-- naib 전용소스 -->
+        <link rel="stylesheet" type="text/css" href="../../../../css/fis/naib/naib.css" />
+        <!-- //naib 전용소스 -->
+    </head>
+    <body>
+        <div class="naib temp_sample_wrap">
+            <h1>FIELDSET / TABLE</h1>
+
+            <div class="temp_o_article">
+                <strong class="temp_o_title">tbl_detail</strong>
+                <div class="temp_o_body">
+                    <strong class="temp_o_title">기본 형태</strong>
+                    <div class="inner">
+                        <div class="tbl_detail_wrap">
+                            <table class="tbl_detail">
+                                <colgroup>
+                                <col style="width:10%" />
+                                <col style="width:15%" />
+                                <col style="width:10%" />
+                                <col style="width:15%" />
+                                <col style="width:10%" />
+                                <col style="width:15%" />
+                                <col style="width:10%" />
+                                <col style="width:15%" />
+                                </colgroup>
+                                <tbody>
+                                    <tr>
+                                        <th>LSP ID</th>
+                                        <td>DJTS</td>
+                                        <th>LSP Name</th>
+                                        <td>P.B. INDUSTRIES, INC</td>
+                                        <th>LSP Abbr Name</th>
+                                        <td>PBI</td>
+                                        <th>LSP ID</th>
+                                        <td>DJTS</td>
+                                    </tr>
+                                    <tr>
+                                        <th>LSP Type</th>
+                                        <td>Trucker</td>
+                                        <th>USE YN</th>
+                                        <td>Y</td>
+                                        <th>Identify No.</th>
+                                        <td>363382458</td>
+                                        <th>LSP Type</th>
+                                        <td>Trucker</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                            <div class="grid_footer">
+                                <div class="right_area">
+                                    <div class="button_group">
+                                        <button type="button" class="btn line">Cancel</button>
+                                        <button type="button" class="btn fill">Save</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="temp_o_body">
+                    <strong class="temp_o_title">form (jqx-plugin)</strong>
+                    <div class="inner">
+                        <div class="tbl_detail_wrap">
+                            <table class="tbl_detail">
+                                <colgroup>
+                                <col style="width:10%" />
+                                <col style="width:23%" />
+                                <col style="width:10%" />
+                                <col style="width:23%" />
+                                <col style="width:10%" />
+                                <col style="width:24%" />
+                                </colgroup>
+                                <tbody>
+                                    <tr>
+                                        <th>LSP ID</th>
+                                        <td><input type="text" id="ipt_field_single_1" class="ipt_box"></td>
+                                        <th>LSP Name</th>
+                                        <td><div id="cmb_field_combo_1" class="dropdown_box"></div></td>
+                                        <th>LSP Abbr Name</th>
+                                        <td>
+                                            <div class="multiinput_box">
+                                                <input type="text" id="ipt_field_pop_1">
+                                                <input type="button" class="btn_search_ico">
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <th>LSP Type</th>
+                                        <td>
+                                            <div class="multiinput_box">
+                                                <input type="text" id="ipt_field_multiinput_1">
+                                                <input type="button" id="btn_field_multiinput_1" class="btn_plus_ico">
+                                            </div>
+                                        </td>
+                                        <th>USE YN</th>
+                                        <td><div id="dap_field_date_1" class="datepicker single"></div></td>
+                                        <th>Identify No.</th>
+                                        <td><div id='num_field_1' class="ipt_num"></div></td>
+                                    </tr>
+                                    <tr>
+                                        <th>LSP ID</th>
+                                        <td>
+                                            <div class="file_box">
+                                                <div id="file_field_1"></div>
+                                            </div>
+                                        </td>
+                                        <th></th>
+                                        <td></td>
+                                        <th></th>
+                                        <td></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                            <div class="grid_footer">
+                                <div class="right_area">
+                                    <div class="button_group">
+                                        <button type="button" class="btn line">Cancel</button>
+                                        <button type="button" class="btn fill">Save</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="temp_o_article">
+                <strong class="temp_o_title">tbl_form</strong>
+                <div class="temp_o_guide">
+                    <p>데이터 수정용으로 사용</p>
+                </div>
+                <div class="temp_o_body">
+                    <strong class="temp_o_title">기본 형태</strong>
+                    <div class="inner">
+                        <div class="tbl_form_wrap">
+                            <table class="tbl_form">
+                                <colgroup>
+                                <col style="width:10%" />
+                                <col style="width:23%" />
+                                <col style="width:10%" />
+                                <col style="width:23%" />
+                                <col style="width:10%" />
+                                <col style="width:24%" />
+                                </colgroup>
+                                <tbody>
+                                    <tr>
+                                        <th>LSP SCAC</th>
+                                        <td><input type="text" id="ipt_field2_1" class="ipt_box"></td>
+                                        <th>Operation Guide(SOP)</th>
+                                        <td colspan="3">
+                                            <div class="file_box">
+                                                <div id="file_field2_1"></div>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <th>Tracking URL</th>
+                                        <td colspan="3">
+                                            <input type="text" id="ipt_field2_2" class="ipt_box">
+                                        </td>
+                                        <th>Preferred CY Ops Type</th>
+                                        <td>
+                                            <div id="cmb_field2_1" class="dropdown_box"></div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <th>Remark</th>
+                                        <td colspan="5">
+                                            <textarea class="textarea_box"></textarea>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                            <div class="grid_footer">
+                                <div class="right_area">
+                                    <div class="button_group">
+                                        <button type="button" class="btn">Cancel</button>
+                                        <button type="button" class="btn fill">Save</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <script type="text/javascript">
+            ENV = {
+                // tbl_detail
+                ID_IPT_FIELD_SINGLE_1:       '#ipt_field_single_1',
+                ID_CMB_FIELD_COMBO_1:       '#cmb_field_combo_1',
+                ID_IPT_FIELD_POP_1:         '#ipt_field_pop_1',
+                ID_IPT_FIELD_MULTIINPUT_1:  '#ipt_field_multiinput_1',
+                ID_BTN_FIELD_MULTIINPUT_1:  '#btn_field_multiinput_1',
+                ID_DAP_FIELD_DATE_1:        '#dap_field_date_1',
+                ID_NUM_FIELD_1:             '#num_field_1',
+                ID_FILE_FIELD_1:            '#file_field_1',
+
+                // tbl_form
+                ID_IPT_FIELD2_1: '#ipt_field2_1',
+                ID_IPT_FIELD2_2: '#ipt_field2_2',
+                ID_CMB_FIELD2_1: '#cmb_field2_1',
+                ID_FILE_FIELD2_1: '#file_field2_1',
+            };
+        </script>
+        
+        <!-- cello 공통소스 -->
+        <script type="text/javascript" src="../../../../@@web/js/extlibs/jquery-1.11.3.min.js"></script>
+        <script type="text/javascript" src="../../../../@@web/js/aui/aui-all.min.js"></script>
+        <script type="text/javascript" src="../../../../@@fis/js/fis/FisCommon.js"></script>
+        <script type="text/javascript" src="../../../../@@web/js/common/commonComponent.js"></script>
+        <script type="text/javascript" src="../../../../@@web/js/common/commonUtil.js"></script>
+        <!-- //cello 공통소스 -->
+        
+        <script type="text/javascript" src="../../../../js/fis/naib/@sample/fieldset_table.js"></script>
+        
+        <!-- naib 전용소스 -->
+        <script type="text/javascript" src="../../../../js/fis/naib/ui_common.js"></script>
+        <!-- //naib 전용소스 -->
+    </body>
+</html>

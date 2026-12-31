@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+    <head>
+        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta charset="utf-8" />
+        <!-- cello 공통소스 -->
+        <script type="text/javascript" src="../../../../@@web/js/extlibs/gettheme.js"></script>
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/common.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/header.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/left.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/layout.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/btn.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/component.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/aui/aui-widgets-v3.4.x.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/aui/aui.jqxfileupload.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/ext/jqx.base.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/ext/jqx.tab1.css" />
+        <!-- //cello 공통소스 -->
+
+        <!-- naib 전용소스 -->
+        <link rel="stylesheet" type="text/css" href="../../../../css/fis/naib/naib.css" />
+        <!-- //naib 전용소스 -->
+    </head>
+    <body>
+        <div class="depthbox1 fix mt25">
+            <h1 id="title01">Pricing Management</h1>
+            <div class="dir_align">
+                <div class="btnbox"><div id="searchConditionSavePlaceHolder" style="float: left;"></div></div>
+                <dl class="fix" id="locationinfo"></dl>
+            </div>
+        </div>
+        <div id="searchBox" class="search_box mt10">
+            <div class="search_area fix">
+                <div class="type4_area1 option" data-name="clr_job_ccd" data-length="1" data-essential="true"><span class="tit meta tit90 essential" metaID="CLR_JOB_CCD#3">Pricing Job Cd</span><div id="cmb_clrJobCcd" class="fL"></div>
+                </div>
+                <div class="type4_area1 option" data-name="order_iob_ccd" data-length="1"><span class="tit meta tit90" metaID="ORDER_IOB_CCD#2">Ord. In/Out Code</span><div id="cmb_orderIobCcd" class="fL"></div>
+                </div>
+                <div class="type4_area2 option" data-name="order_date" data-length="2" data-essential="true"><span class="tit meta tit90 essential" metaID="ORDER_DATE#2">Order Date</span><div id="dap_orderDate"></div>
+                </div>
+                <div class="type4_area1 option" data-name="order_paty_id" data-length="1"><span class="tit meta tit90" metaID="ORDER_PATY#1">Order Party</span><div class="searchinput_ico fL"><input id="ipt_orderPatyId" type="text" /><input id="btn_orderPatyId" type="button" class="btn_search_ico" /></div>
+                </div>
+                <div class="type4_area1 option" data-name="shpr_biz_unit_id" data-length="1"><span class="tit meta tit90" metaID="SHPR_BIZ_UNIT#1">Shpr Biz Unit</span><div id="cmb_shprBizUnitId" class="fL"></div>
+                </div>
+                <div class="type4_area1 option" data-name="svc_id" data-length="1"><span class="tit meta tit90" metaID="SVC#1">Service</span><div id="cmb_svcId" class="fL"></div>
+                </div>
+                <div class="type4_area1 option" data-name="detl_svc_id" data-length="1"><span class="tit meta tit90" metaID="DETL_SVC_TCD#2">D. S. T.</span><div id="cmb_detlSvcId" class="fL"></div>
+                </div>
+                <div class="type4_area1 option" data-name="order_doc_no" data-length="1"><span class="tit meta tit90" metaID="ORDER_DOC_NO#2">Ord. Doc No.</span><div class="searchinput_ico"><input id="ipt_orderDocNo" type="text" class="fL" /><input id="btn_orderDocNo" type="button" class="btn_plus_ico" /></div>
+                </div>
+                <div class="type4_area1 option" data-name="hbl_no" data-length="1"><span class="tit meta tit90" metaID="HBL_NO#2">HBL No.</span><div class="searchinput_ico"><input id="ipt_hblNo" type="text" class="fL" /><input id="btn_hblNo" type="button" class="btn_plus_ico" /></div>
+                </div>
+                <div class="type4_area1 option" data-name="consol_no" data-length="1"><span class="tit meta tit90" metaID="CONSOL_NO#2">Consol No.</span><div class="searchinput_ico"><input id="ipt_consolNo" type="text" class="fL" /><input id="btn_consolNo" type="button" class="btn_plus_ico" /></div>
+                </div>
+                <div class="type4_area1 option" data-name="mbl_no" data-length="1"><span class="tit meta tit90" metaID="MBL_NO#2">MBL No.</span><div class="searchinput_ico"><input id="ipt_mblNo" type="text" class="fL" /><input id="btn_mblNo" type="button" class="btn_plus_ico" /></div>
+                </div>
+            </div>
+            <div class="search_area fix">
+                <div class="line-area">
+                    <div class="line-detail"></div>
+                </div>
+                <div class="type4_area1 option" data-name="ar_scd" data-length="1"><span class="tit meta tit90" metaID="AR_SCD#1">AR Scd</span><div id="cmb_arScd" class="fL"></div>
+                </div>
+                <div class="type4_area1 option" data-name="ap_scd" data-length="1"><span class="tit meta tit90" metaID="AP_SCD#1">AP Scd</span><div id="cmb_apScd" class="fL"></div>
+                </div>
+                <div class="type4_area2 option" data-name="onbd_date" data-length="2"><span class="tit meta tit90" metaID="ONBD_DATE#2">Onbd. Date</span><div id="dap_onbdDate"></div>
+                </div>
+                <div class="type4_area1 option" data-name="ar_bms_scd" data-length="1"><span class="tit meta tit90" metaID="AR_BMS_SCD#1">AR BMS Scd</span><div id="cmb_arBmsScd" class="fL"></div>
+                </div>
+                <div class="type4_area1 option" data-name="ap_bms_scd" data-length="1"><span class="tit meta tit90" metaID="AP_BMS_SCD#1">AP BMS Scd</span><div id="cmb_apBmsScd" class="fL"></div>
+                </div>
+                <div class="type4_area2 option" data-name="pod_date" data-length="2"><span class="tit meta tit90" metaID="POD_DATE#1">POD Date</span><div id="dap_podDate"></div>
+                </div>
+                <div class="type4_area1 option" data-name="inco_cd" data-length="1"><span class="tit meta tit90" metaID="INCO_CD#2">Incoterms</span><div id="cmb_incoCd" class="fL"></div>
+                </div>
+                <div class="type4_area1 option" data-name="obj_lss_id" data-length="1"><span class="tit meta tit90" metaID="OBJ_LSS_ID#2">Obj. LSS ID</span><div id="cmb_objLssId" class="fL"></div>
+                </div>
+                <div class="type4_area2 option" data-name="etd_date" data-length="2"><span class="tit meta tit90" metaID="ETD_DATE#1">ETD Date</span><div id="dap_etdDate"></div>
+                </div>
+                <div class="type4_area1 option" data-name="itr_no" data-length="1"><span class="tit meta tit90" metaID="ITR_NO#2">ITR No.</span><div class="searchinput_ico"><input id="ipt_itrNo" type="text" class="fL" /><input id="btn_itrNo" type="button" class="btn_plus_ico" /></div>
+                </div>
+                <div class="type4_area1 option" data-name="clr_grp_id" data-length="1"><span class="tit meta tit90" metaID="CLR_GRP_ID#2">Pricing Group ID</span><div class="searchinput_ico"><input id="ipt_clrGrpId" type="text" class="fL" /><input id="btn_clrGrpId" type="button" class="btn_plus_ico" /></div>
+                </div>
+                <div class="type4_area2 option" data-name="eta_date" data-length="2"><span class="tit meta tit90" metaID="ETA_DATE#1">ETA Date</span><div id="dap_etaDate"></div>
+                </div>
+                <div class="type4_area1 option" data-name="plant_cd" data-length="1"><span class="tit meta tit90" metaID="PLANT_CD#2">Plant Code</span><div class="searchinput_ico fL"><input id="ipt_plantCdCd" type="text" /><input id="btn_plantCd" type="button" class="btn_search_ico" /></div>
+                </div>
+                <div class="type4_area1 option" data-name="pol_node_cd" data-length="1"><span class="tit meta tit90" metaID="POL_NODE_CD#2">POL</span><div class="searchinput_ico fL"><input id="ipt_polNodeCdCd" type="text" /><input id="btn_polNodeCd" type="button" class="btn_search_ico" /></div>
+                </div>
+                <div class="type4_area2 option" data-name="gr_date" data-length="2"><span class="tit meta tit90" metaID="GR_DATE#1">GR Date</span><div id="dap_grDate"></div>
+                </div>
+                <div class="type4_area1 option" data-name="podis_node_cd" data-length="1"><span class="tit meta tit90" metaID="PODIS_NODE_CD#2">POD</span><div class="searchinput_ico fL"><input id="ipt_podisNodeCdCd" type="text" /><input id="btn_podisNodeCd" type="button" class="btn_search_ico" /></div>
+                </div>
+                <div class="type4_area1 option" data-name="final_arrp_cd" data-length="1"><span class="tit meta tit90" metaID="FINAL_ARRP_CD#2">Final Destination</span><div class="searchinput_ico fL"><input id="ipt_finalArrpCdCd" type="text" /><input id="btn_finalArrpCd" type="button" class="btn_search_ico" /></div>
+                </div>
+                <div class="type4_area2 option" data-name="ata_date" data-length="2"><span class="tit meta tit90" metaID="ATA_DATE#1">ATA Date</span><div id="dap_ataDate"></div>
+                </div>
+                <div class="type4_area1 option" data-name="cnee_id" data-length="1"><span class="tit meta tit90" metaID="CNEE_ID#1">Consignee ID</span><div class="searchinput_ico fL"><input id="ipt_cneeIdCd" type="text" /><input id="btn_cneeId" type="button" class="btn_search_ico" /></div>
+                </div>
+                <div class="type4_area1 option" data-name="fwdr_id" data-length="1"><span class="tit meta tit90" metaID="FWDR_ID#1">Forwarder ID</span><div class="searchinput_ico fL"><input id="ipt_fwdrIdCd" type="text" /><input id="btn_fwdrId" type="button" class="btn_search_ico" /></div>
+                </div>
+                <div class="type4_area1 option" data-name="carr_id" data-length="1"><span class="tit meta tit90" metaID="CARR_ID#2">Carrier ID</span><div class="searchinput_ico fL"><input id="ipt_carrIdCd" type="text" /><input id="btn_carrId" type="button" class="btn_search_ico" /></div>
+                </div>
+                <div class="type4_area1 option" data-name="cb_id" data-length="1"><span class="tit meta tit90" metaID="CB_ID#2">Customs Broker</span><div class="searchinput_ico fL"><input id="ipt_cbIdCd" type="text" /><input id="btn_cbId" type="button" class="btn_search_ico" /></div>
+                </div>
+                <div class="type4_area1 option" data-name="trucker_id" data-length="1"><span class="tit meta tit90" metaID="TRUCKER_ID#1">Trucker ID</span><div class="searchinput_ico fL"><input id="ipt_truckerIdCd" type="text" /><input id="btn_truckerId" type="button" class="btn_search_ico" /></div>
+                </div>
+                <div class="type4_area1 option" data-name="cntr_consol_no" data-length="1"><span class="tit meta tit90" metaID="CNTR_CONSOL_NO#2">Cntr. Consol No.</span><div class="searchinput_ico"><input id="ipt_cntrConsolNo" type="text" class="fL" /><input id="btn_cntrConsolNo" type="button" class="btn_plus_ico" /></div>
+                </div>
+                <div class="type4_area1 option" data-name="inv_no" data-length="1"><span class="tit meta tit90" metaID="INV_NO#1">Invoice No.</span><div class="searchinput_ico"><input id="ipt_invNo" type="text" class="fL" /><input id="btn_invNo" type="button" class="btn_plus_ico" /></div>
+                </div>
+                <div class="type4_area1 option" data-name="uld_no" data-length="1"><span class="tit meta tit90" metaID="ULD_NO#1">ULD No.</span><div class="searchinput_ico"><input id="ipt_uldNo" type="text" class="fL" /><input id="btn_uldNo" type="button" class="btn_plus_ico" /></div>
+                </div>
+                <div class="type4_area1 option" data-name="lcc_chrg_cond_cd" data-length="1"><span class="tit meta tit90" metaID="LCC_CHRG_COND_CD#2">Freight Term</span><div id="cmb_lccChrgCondCd" class="fL"></div>
+                </div>
+                <div class="type4_area1 option" data-name="order_ccd" data-length="1"><span class="tit meta tit90" metaID="ORDER_CCD#1">Order Ccd</span><div id="cmb_orderCcd" class="fL"></div>
+                </div>
+                <div class="type4_area2 option" data-name="cce_acpt_dtm" data-length="2"><span class="tit meta tit90" metaID="CCE_ACPT_DTM#2">CCE Acpt. Date</span><div id="dap_cceAcptDtm"></div>
+                </div>
+                <div class="type4_area1 option" data-name="dir_prgs_yn" data-length="4"><span class="tit meta tit90" metaID="DIR_PRGS_YN#2">Dir. Prgs. Y/N</span><div id="cmb_dirPrgsYn" class="fL"></div>
+                </div>
+                <div class="type4_area1 option" data-name="rfwd_yn" data-length="1"><span class="tit meta tit90" metaID="RFWD_YN#1">Reforward Y/N</span><div id="cmb_rfwdYn" class="fL"></div>
+                </div>
+                <div class="type4_area1 option" data-name="strg_loc_cd" data-length="1"><span class="tit meta tit90" metaID="STRG_LOC_CD#1">Storage Loc. Cd</span><div class="searchinput_ico"><input id="ipt_strgLocCd" type="text" class="fL" /><input id="btn_strgLocCd" type="button" class="btn_plus_ico" /></div>
+                </div>
+                <div class="type4_area1 option" data-name="trns_obj_tcd" data-length="1"><span class="tit meta tit90" >Shipment Attr.</span><div class="searchinput_ico"><input id="ipt_trnsObjTcd" type="text" class="fL" /><input id="btn_trnsObjTcd" type="button" class="btn_plus_ico" /></div>
+                </div>
+                <div class="type4_area1 option" data-name="depnt_ar_price_cal_scd" data-length="1"><span class="tit meta tit90">AR AtCost Scd</span><div id="cmb_depntArPriceCalScd" class="fL"></div>
+                </div>
+                <div class="type4_area1 option" data-name="depnt_ap_price_cal_scd" data-length="1"><span class="tit meta tit90">AP AtCost Scd</span><div id="cmb_depntApPriceCalScd" class="fL"></div>
+                </div>
+                <div class="type4_area1 option" data-name="prty_sel_yn" data-length="1"><span class="tit meta tit90" metaID="PRTY_SEL_YN#1">Priority Y/N</span><div id="cmb_prtySelYn" class="fL"></div>
+                </div>
+                <div class="type4_area1 option" data-name="ptnr_id" data-length="1"><span class="tit meta tit90" metaID="PTNR_ID#1">Partner ID</span><div class="searchinput_ico fL"><input id="ipt_ptnrIdCd" type="text" /><input id="btn_ptnrId" type="button" class="btn_search_ico" /></div>
+                </div>
+                <div class="type4_area1 option" data-name="door_chg_yn" data-length="1"><span class="tit meta tit90" metaID="DOOR_CHG_YN#4">Door To Door</span><div id="cmb_doorChgYn" class="fL"></div>
+                </div>
+                <div class="type4_area1 option" data-name="dlvry_lane_cd" data-length="1"><span class="tit meta tit90" metaID="DLVRY_RANG#1">Delivery Range</span><div id="cmb_dlvryLaneCd" class="fL"></div>
+                </div>
+                <div class="type4_area1 option" data-name="tax_pp_yn" data-length="1"><span class="tit meta tit90" metaID="TAX_PP_YN#2">Duty Prepaid Y/N</span><div id="cmb_taxPpYn" class="fL"></div>
+                </div>
+                <div class="type4_area1 option" data-name="dlvry_consol_no" data-length="1"><span class="tit meta tit90" metaID="DLVRY_CONSOL_NO#2">Dlvry. Consol No.</span><div class="searchinput_ico"><input id="ipt_dlvryConsolNo" type="text" class="fL" /><input id="btn_dlvryConsolNo" type="button" class="btn_plus_ico" /></div>
+                </div>
+                <div class="type4_area1 option" data-name="Hub Consol Y/N" data-length="1"><span class="tit meta tit90" metaID="HUB_CONSOL_YN#2">Hub Consol Y/N</span><div id="cmb_hubConsolYn" class="fL"></div>
+                </div>
+                <div class="type4_area1 option" data-name="lsp_event_pricing" data-length="1"><span class="tit meta tit90" metaID="LSP_EVT_CLR#1">LSP Event Pricing</span><div id="cmb_lspEventPricing" class="fL"></div>
+                </div>
+                <div class="type4_area1 option" data-name="AR Mapping Y/N" data-length="1"><span class="tit meta tit90" metaID="AR_LCC_MPG_YN#1">AR Mapping Y/N</span><div id="cmb_arLccMpgYn" class="fL"></div>
+                </div>
+                <div class="type4_area1 option" data-name="AP Mapping Y/N" data-length="1"><span class="tit meta tit90" metaID="AP_LCC_MPG_YN#1">AP Mapping Y/N</span><div id="cmb_apLccMpgYn" class="fL"></div>
+                </div>
+                <div class="type4_area1 option" data-name="lsp_confirm" data-length="1"><span class="tit meta tit90" metaID="LSP_CNFM_MIW#1">LSP Confirm</span><div id="cmb_apPriceCalLspCnfmYn" class="fL"></div>
+                </div>
+                <div class="type4_area1 option"><span class="tit meta tit90">No Pricing Reason</span><div id="cmb_noPricing" class="fL"></div>
+                </div>
+                <div class="line-area">
+                    <div class="line-detail"></div>
+                </div>
+            </div>
+        </div>
+        <div id="div_aply" class="apply_box mt20">
+            <div class="apply_area fix">
+                <div class="type4_area1 clear"><span class="tit meta tit110" metaID="AR_PRICE_CAL_NONE#1">AR No Pricing</span><div id="cmb_arPriceCalNone" class="fL"></div>
+                </div>
+                <div class="type4_area1"><span class="tit meta tit110" metaID="AP_PRICE_CAL_NONE#1">AP No Pricing</span><div id="cmb_apPriceCalNone" class="fL"></div>
+                </div>
+                <div class="type4_area1"><span class="tit meta tit110" >AR No Pricing Reason</span><div id="cmb_arPriceCalNoneReason" class="fL"></div>
+                </div>
+                <div class="type4_area1"><span class="tit meta tit110" >AP No Pricing Reason</span><div id="cmb_apPriceCalNoneReason" class="fL"></div>
+                </div>
+                <p class="btnarea"><span id="apply" class="btn_cc">Apply</span></p>
+            </div>
+        </div>
+        <div class="gridtable fix mt15" style="">
+            <div class="table_total"><span id="total1_priceCalObjList" class="total_color1">0</span>/<span id="total2_priceCalObjList" class="total_color2">0</span>/<span id="total3_priceCalObjList" class="total_color3">0</span></div>
+            <div class="icorightbox"><span id="btn_priceCalObjExlDown" title="Excel Download" class="exceldown"></span><span id="btn_priceCalLccExlDown" title="Excel Download" class="exceldown g_icoml"></span><span id="btn_lccExlTmpltDown" title="Excel Template Download" class="template g_icoml"></span><span id="btn_lccExlUp" title="File Upload" class="upload g_icoml"></span><span id="btn_gridPrsnSttg" title="Setting" class="setting g_icoml"></span><span id="btn_multiEvtExlTmpltDown" title="Multi. Pricing (E) Excel Template Download" class="template g_icoml"></span><span id="btn_multiEvtExlUp" title="Multi. Pricing (E) Excel Upload" class="upload g_icoml"></span></span></div>
+        </div>
+        <div class="mt5">
+            <div id="grd_priceCalObjList"></div>
+        </div>
+        <div class="gridtable fix mt10">
+            <div class="btngrid_left">
+                <span id="btn_changeNewOrigin" class="btn_cc" title="Change New/Original">Original</span>
+                <span id="btn_showLccFilter" class="btn_cc" title="Show LCC Filter">Tab Filter</span>
+            </div>
+            <div class="btngrid_right">
+                <span id="btn_multiReject" class="btn_cc" title="Dependent Denied">(D)Denied</span>
+                <span id="btn_Acpt" class="btn_cc btn_ml5" title="Dependent Accept">(D)Accept</span>
+                <span id="btn_NoPricing" class="btn_cc btn_ml5">No Pricing</span>
+                <span id="btn_save" class="btn_cc btn_ml5">Save</span>
+                <span id="btn_mulArApPriceCal" class="btn_cc btn_ml5">Pricing</span>
+                <span id="btn_sndToBms" class="btn_cc btn_ml5">Send To BMS</span>
+                <span id="btn_priceCalObjAdjst" class="btn_cc btn_ml5">Pricing Obj. Adj.</span>
+                <span id="btn_etcFunc" class="btn_cc btn_ml5">Special Function</span>
+                <!-- <span id="btn_mpgTotvs" class="btn_cc btn_ml5">Mapping TOTVS</span> -->
+                <!-- <span id="btn_mulLccDel" class="btn_cc btn_ml5">Multi. LCC Del.</span> -->
+                <!-- <span id="btn_mulApPatyAdd" class="btn_cc btn_ml5">Multi. AP Paty Add</span> -->
+                <!-- <span id="btn_mulPriceCalEvt" class="btn_cc btn_ml5">Multi. Pricing(E)</span> -->
+                <span id="btn_unsettle" class="btn_cc btn_ml5">Re-Pricing</span>
+            </div>
+        </div>
+        <div class="mt20">
+            <!-- LCC Filter -->
+            <div id="div_lccFilter" class="apply_box">
+                <div class="apply_area fix">
+                    <div class="type3_area1">
+                        <span class="tit meta tit70" metaID="HBL_NO#2">HBL No.</span>
+                        <div class="searchinput_ico"><input id="ipt_filter_hblNo" type="text" class="fL" /><input id="btn_filter_hblNo" type="button" class="btn_plus_ico" /></div>
+                    </div>
+                    <div class="type3_area1">
+                        <span class="tit meta tit90" metaID="ORDER_DOC_NO#2">Ord. Doc No.</span>
+                        <div class="searchinput_ico"><input id="ipt_filter_orderDocNo" type="text" class="fL" /><input id="btn_filter_orderDocNo" type="button" class="btn_plus_ico" /></div>
+                    </div>
+                    <div class="type3_area1">
+                        <span id="btnLccFilterApply" class="btn_cc">Apply</span>
+                        <span id="btnLccFilterReset" class="btn_cc">Reset</span>
+                    </div>
+                </div>
+            </div>
+            <!-- LCC Filter -->
+            <div id="tab_priceCalDetl" class="tabbox1">
+                <ul>
+                    <li>AR LCC</li>
+                    <li>AP LCC</li>
+                    <li>LCC Compare</li>
+                </ul>
+                <div id="div_arLcc">
+                    <div class="gridtable fix mt10" style="">
+                        <div class="table_total"><span id="total1_arPaty" class="total_color1">0</span>/<span id="total2_arPaty" class="total_color2">0</span>/<span id="total3_arPaty" class="total_color3">0</span></div>
+                        <div class="icoleftbox">
+                            <span id="btn_priceCalObjArPatyAdd" title="Add" class="add_col_icon mr10"></span>
+                            <span id="btn_priceCalObjArPatyDel" title="Delete" class="del_sel_ico mr10"></span>
+                        </div>
+                        <div class="icorightbox"><span id="btn_reAplyArPaty" title="Refresh" class="refresh"></span></div>
+                    </div>
+                    <div class="mt5">
+                        <div id="grd_arPaty"></div>
+                    </div>
+                    <div class="gridtable fix mt10">
+                        <div class="btngrid_right"><span id="btn_priceCalGenTrff" class="btn_cc btn_ml5">Pricing(G)</span><span id="btn_priceCalEvtTrff" class="btn_cc btn_ml5">Pricing(E)</span>
+                        <span id="btn_arApPriceCalGenTrff" class="btn_cc btn_ml5">AR/AP Pricing(G)</span>
+                        <span id="btn_arPriceCalGenTrffSumul" class="btn_cc btn_ml5">Pricing Sumul.</span>
+                        <span id="btn_arLccCheckTrff" class="btn_cc btn_ml5">(C) Contract</span>
+                        </div>
+                    </div>
+                    <div class="gridtable fix mt10" style="">
+                        <div class="table_total"><span id="total1_arLcc" class="total_color1">0</span>/<span id="total2_arLcc" class="total_color2">0</span>/<span id="total3_arLcc" class="total_color3">0</span></div>
+                        <div class="icoleftbox"><span id="btn_priceCalArLccDel" title="Delete" class="del_sel_ico"></span></div>
+                        <div class="icorightbox"><span id="btn_arLcc_gridPrsnSttg" title="Setting" class="setting g_icoml"></span></div>
+                    </div>
+                    <div class="mt5">
+                        <div id="grd_arLcc"></div>
+                    </div>
+                    <div class="gridtable fix mt10">
+                        <div class="btngrid_right"><span id="btn_aply" class="btn_cc">Apply</span><span id="btn_priceCalArLccSave" class="btn_cc btn_ml5">Save</span><span id="btn_priceCalBmsTrmtAr" class="btn_cc btn_ml5">Send To BMS</span><span id="btn_distAmt" class="btn_cc btn_ml5">Distribution Amt.</span></div>
+                    </div>
+                </div>
+                <div id="div_apLcc">
+                    <div class="gridtable fix mt10" style="">
+                        <div class="table_total"><span id="total1_apPaty" class="total_color1">0</span>/<span id="total2_apPaty" class="total_color2">0</span>/<span id="total3_apPaty" class="total_color3">0</span></div>
+                        <div class="icoleftbox">
+                            <span id="btn_priceCalObjApPatyAdd" title="Add" class="add_col_icon mr10"></span>
+                            <span id="btn_priceCalObjApPatyDel" title="Delete" class="del_sel_ico mr10"></span>
+                        </div>
+                        <div class="icorightbox"><span id="btn_reApplyApParty" title="Refresh" class="refresh"></span></div>
+                    </div>
+                    <div class="mt5">
+                        <div id="grd_apPaty"></div>
+                    </div>
+                    <div class="gridtable fix mt10">
+                        <div class="btngrid_right"><span id="btn_priceCalGenTrff01" class="btn_cc btn_ml5">Pricing(G)</span><span id="btn_priceCalEvtTrff01" class="btn_cc btn_ml5">Pricing(E)</span>
+                        <span id="btn_apPriceCalGenTrffSumul" class="btn_cc btn_ml5">Pricing Sumul.</span><span id="btn_apLccCheckTrff" class="btn_cc btn_ml5">(C)Contract</span>
+                        </div>
+                    </div>
+                    <div class="gridtable fix mt10" style="">
+                        <div class="table_total"><span id="total1_apLcc" class="total_color1">0</span>/<span id="total2_apLcc" class="total_color2">0</span>/<span id="total3_apLcc" class="total_color3">0</span></div>
+                        <div class="icoleftbox"><span id="btn_priceCalApLccDel" title="Delete" class="del_sel_ico"></span></div>
+                        <div class="icorightbox"><span id="btn_apLcc_gridPrsnSttg" title="Setting" class="setting g_icoml"></span></div>
+                    </div>
+                    <div class="mt5">
+                        <div id="grd_apLcc"></div>
+                    </div>
+                    <div class="gridtable fix mt10">
+                        <div class="btngrid_right"><span id="btn_aply01" class="btn_cc">Apply</span><span id="btn_priceCalApLccSave" class="btn_cc btn_ml5">Save</span><span id="btn_priceCalBmsTrmtAp" class="btn_cc btn_ml5">Send To BMS</span><span id="btn_distAmt01" class="btn_cc btn_ml5">Distribution Amt.</span><span id="btn_lccAcpt" class="btn_cc btn_ml5">LCC Accept</span><span id="btn_depntLccEmailSnd" class="btn_cc btn_ml5">Dependant LCC Email Send</span><span id="btn_ap_accept" class="btn_cc btn_ml5">Accepted</span></div>
+                    </div>
+                </div>
+                <div id="div_lccCmpr">
+                    <div class="fix mt15">
+                        <div class="fL mr20" style="width:calc(50% - 10px);">
+                            <div class="depthbox2 fix">
+                                <h2 id="subtitle05">AR</h2>
+                            </div>
+                            <div class="gridtable fix mt10" style="">
+                                <div class="table_total"><span id="total1_priceCalArLccSumry" class="total_color1">0</span>/<span id="total2_priceCalArLccSumry" class="total_color2">0</span>/<span id="total3_priceCalArLccSumry" class="total_color3">0</span></div>
+                                <div class="icoleftbox"><span id="btn_priceCalLccSumryArDelete" title="Delete" class="del_sel_ico"></span></div>
+                            </div>
+                            <div class="mt5">
+                                <div id="grd_priceCalArLccSumry"></div>
+                            </div>
+                            <div class="gridtable fix mt10">
+                                <div class="btngrid_right"><span id="btn_priceCalLccSumryArSave" class="btn_cc">Save</span></div>
+                            </div>
+                        </div>
+                        <div class="fL" style="width:calc(50% - 10px);">
+                            <div class="depthbox2 fix">
+                                <h2 id="subtitle06">AP</h2>
+                            </div>
+                            <div class="gridtable fix mt10" style="">
+                                <div class="table_total"><span id="total1_priceCalApLccSumry" class="total_color1">0</span>/<span id="total2_priceCalApLccSumry" class="total_color2">0</span>/<span id="total3_priceCalApLccSumry" class="total_color3">0</span></div>
+                                <div class="icoleftbox"><span id="btn_priceCalLccSumryApDelete" title="Delete" class="del_sel_ico"></span></div>
+                            </div>
+                            <div class="mt5">
+                                <div id="grd_priceCalApLccSumry"></div>
+                            </div>
+                            <div class="gridtable fix mt10">
+                                <div class="btngrid_right"><span id="btn_priceCalLccSumryApSave" class="btn_cc">Save</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <script type="text/javascript">
+            ENV = {
+                ID_CMB_CLR_JOB_CCD: '#cmb_clrJobCcd',
+                ID_CMB_ORDER_IOB_CCD: '#cmb_orderIobCcd',
+                ID_CMB_HUB_CONSOL_YN: '#cmb_hubConsolYn',
+                ID_CMB_AR_LCC_MPG_YN: '#cmb_arLccMpgYn',
+                ID_CMB_AP_LCC_MPG_YN: '#cmb_apLccMpgYn',
+                
+                ID_IPT_ORDER_PATY_ID: '#ipt_orderPatyId',
+                ID_BTN_ORDER_PATY_ID: '#btn_orderPatyId',
+
+                ID_CMB_SHPR_BIZ_UNIT_ID: '#cmb_shprBizUnitId',
+                ID_CMB_SVC_ID: '#cmb_svcId',
+                ID_CMB_DETL_SVC_ID: '#cmb_detlSvcId',
+                ID_IPT_ORDER_DOC_NO: '#ipt_orderDocNo',
+                ID_BTN_ORDER_DOC_NO: '#btn_orderDocNo',
+                ID_IPT_HBL_NO: '#ipt_hblNo',
+                ID_BTN_HBL_NO: '#btn_hblNo',
+                ID_IPT_CONSOL_NO: '#ipt_consolNo',
+                ID_BTN_CONSOL_NO: '#btn_consolNo',
+                ID_IPT_MBL_NO: '#ipt_mblNo',
+                ID_BTN_MBL_NO: '#btn_mblNo',
+                ID_CMB_AR_SCD: '#cmb_arScd',
+                ID_CMB_AP_SCD: '#cmb_apScd',
+                ID_CMB_AR_BMS_SCD: '#cmb_arBmsScd',
+                ID_CMB_AP_BMS_SCD: '#cmb_apBmsScd',
+                ID_CMB_DEPNT_AR_PRICE_CAL_SCD: '#cmb_depntArPriceCalScd',
+                ID_CMB_DEPNT_AP_PRICE_CAL_SCD: '#cmb_depntApPriceCalScd',
+                ID_CMB_INCO_CD: '#cmb_incoCd',
+                ID_CMB_OBJ_LSS_ID: '#cmb_objLssId',
+                ID_IPT_ITR_NO: '#ipt_itrNo',
+                ID_BTN_ITR_NO: '#btn_itrNo',
+                ID_IPT_CLR_GRP_ID: '#ipt_clrGrpId',
+                ID_BTN_CLR_GRP_ID: '#btn_clrGrpId',
+                ID_IPT_PLANT_CD_CD: '#ipt_plantCdCd',
+                ID_BTN_PLANT_CD: '#btn_plantCd',
+                ID_IPT_POL_NODE_CD_CD: '#ipt_polNodeCdCd',
+                ID_BTN_POL_NODE_CD: '#btn_polNodeCd',
+                ID_IPT_PODIS_NODE_CD_CD: '#ipt_podisNodeCdCd',
+                ID_BTN_PODIS_NODE_CD: '#btn_podisNodeCd',
+                ID_IPT_FINAL_ARRP_CD_CD: '#ipt_finalArrpCdCd',
+                ID_BTN_FINAL_ARRP_CD: '#btn_finalArrpCd',
+                ID_IPT_CNEE_ID_CD: '#ipt_cneeIdCd',
+                ID_BTN_CNEE_ID: '#btn_cneeId',
+                ID_IPT_FWDR_ID_CD: '#ipt_fwdrIdCd',
+                ID_BTN_FWDR_ID: '#btn_fwdrId',
+                ID_IPT_CARR_ID_CD: '#ipt_carrIdCd',
+                ID_BTN_CARR_ID: '#btn_carrId',
+                ID_IPT_CB_ID_CD: '#ipt_cbIdCd',
+                ID_BTN_CB_ID: '#btn_cbId',
+                ID_IPT_TRUCKER_ID_CD: '#ipt_truckerIdCd',
+                ID_BTN_TRUCKER_ID: '#btn_truckerId',
+                ID_IPT_CNTR_CONSOL_NO: '#ipt_cntrConsolNo',
+                ID_BTN_CNTR_CONSOL_NO: '#btn_cntrConsolNo',
+                ID_IPT_INV_NO: '#ipt_invNo',
+                ID_BTN_INV_NO: '#btn_invNo',
+                ID_IPT_ULD_NO: '#ipt_uldNo',
+                ID_BTN_ULD_NO: '#btn_uldNo',
+                ID_CMB_LCC_CHRG_COND_CD: '#cmb_lccChrgCondCd',
+                ID_CMB_ORDER_CCD: '#cmb_orderCcd',
+                ID_CMB_DIR_PRGS_YN: '#cmb_dirPrgsYn',
+                ID_CMB_RFWD_YN: '#cmb_rfwdYn',
+                ID_CMB_PRTY_SEL_YN : '#cmb_prtySelYn',
+                ID_IPT_STRG_LOC_CD: '#ipt_strgLocCd',
+                ID_BTN_STRG_LOC_CD: '#btn_strgLocCd',
+                ID_IPT_TRNS_OBJ_TCD: '#ipt_trnsObjTcd',
+                ID_BTN_TRNS_OBJ_TCD: '#btn_trnsObjTcd',
+                ID_DIV_APLY: '#div_aply',
+                ID_APLY: '#apply',
+                ID_CMB_AR_PRICE_CAL_NONE: '#cmb_arPriceCalNone',
+                ID_CMB_AP_PRICE_CAL_NONE: '#cmb_apPriceCalNone',
+                ID_BTN_PRICE_CAL_OBJ_EXL_DOWN: '#btn_priceCalObjExlDown',
+                ID_BTN_PRICE_CAL_LCC_EXL_DOWN: '#btn_priceCalLccExlDown',
+                ID_BTN_LCC_EXL_TMPLT_DOWN: '#btn_lccExlTmpltDown',
+                ID_BTN_LCC_EXL_UP: '#btn_lccExlUp',
+                ID_BTN_GRID_PRSN_STTG: '#btn_gridPrsnSttg',
+                ID_BTN_MULTI_EVT_EXL_TMPLT_DOWN: '#btn_multiEvtExlTmpltDown',
+                ID_BTN_MULTI_EVT_EXL_UP: '#btn_multiEvtExlUp',
+                ID_BTN_GRID_AR_LCC_PRSN_STTG: '#btn_arLcc_gridPrsnSttg',
+                ID_BTN_GRID_AP_LCC_PRSN_STTG: '#btn_apLcc_gridPrsnSttg',
+                ID_GRD_PRICE_CAL_OBJ_LIST: '#grd_priceCalObjList',
+                ID_BTN_NO_PRICING: '#btn_NoPricing',
+                ID_BTN_ACPT: '#btn_Acpt',
+                ID_BTN_MUL_REJECT: '#btn_multiReject',
+                ID_BTN_LCCACPT: '#btn_lccAcpt',
+                ID_BTN_SAVE: '#btn_save',
+                ID_BTN_MUL_AR_AP_PRICE_CAL: '#btn_mulArApPriceCal',
+                ID_BTN_SND_TO_BMS: '#btn_sndToBms',
+                ID_BTN_PRICE_CAL_OBJ_ADJST: '#btn_priceCalObjAdjst',
+                ID_BTN_ETC_FUNC : '#btn_etcFunc',
+                // ID_BTN_MPG_TOTVS: '#btn_mpgTotvs',
+                // ID_BTN_MUL_LCC_DEL: '#btn_mulLccDel',
+                // ID_BTN_MUL_AP_PATY_ADD : '#btn_mulApPatyAdd',
+                // ID_BTN_MUL_PRICE_CAL_EVT: '#btn_mulPriceCalEvt',
+                ID_TAB_PRICE_CAL_DETL: '#tab_priceCalDetl',
+                ID_DIV_AR_LCC: '#div_arLcc',
+                ID_BTN_PRICE_CAL_OBJ_AR_PATY_ADD: '#btn_priceCalObjArPatyAdd',
+                ID_BTN_PRICE_CAL_OBJ_AR_PATY_DEL: '#btn_priceCalObjArPatyDel',
+                ID_BTN_RE_APLY_AR_PATY: '#btn_reAplyArPaty',
+                ID_GRD_AR_PATY: '#grd_arPaty',
+                ID_BTN_PRICE_CAL_GEN_TRFF: '#btn_priceCalGenTrff',
+                ID_BTN_PRICE_CAL_EVT_TRFF: '#btn_priceCalEvtTrff',
+                ID_BTN_PRICE_CAL_ARAP_GEN_TRFF: '#btn_arApPriceCalGenTrff',
+                ID_BTN_PRICE_CAL_AR_LCC_DEL: '#btn_priceCalArLccDel',
+                ID_GRD_AR_LCC: '#grd_arLcc',
+                ID_BTN_APLY: '#btn_aply',
+                ID_BTN_PRICE_CAL_AR_LCC_SAVE: '#btn_priceCalArLccSave',
+                ID_BTN_PRICE_CAL_BMS_TRMT_AR: '#btn_priceCalBmsTrmtAr',
+                ID_BTN_DIST_AMT: '#btn_distAmt',
+                ID_DIV_AP_LCC: '#div_apLcc',
+                ID_BTN_PRICE_CAL_OBJ_AP_PATY_ADD: '#btn_priceCalObjApPatyAdd',
+                ID_BTN_PRICE_CAL_OBJ_AP_PATY_DEL: '#btn_priceCalObjApPatyDel',
+                ID_BTN_RE_APPLY_AP_PARTY: '#btn_reApplyApParty',
+                ID_GRD_AP_PATY: '#grd_apPaty',
+                ID_BTN_PRICE_CAL_GEN_TRFF_01: '#btn_priceCalGenTrff01',
+                ID_BTN_PRICE_CAL_EVT_TRFF_01: '#btn_priceCalEvtTrff01',
+                ID_BTN_PRICE_CAL_AP_LCC_DEL: '#btn_priceCalApLccDel',
+                ID_BTN_PRICE_CAL_AR_TRFF_SIMUL: '#btn_arPriceCalGenTrffSumul',
+                ID_BTN_PRICE_CAL_AP_TRFF_SIMUL: '#btn_apPriceCalGenTrffSumul',
+                ID_BTN_AR_LCC_CHECK_TRFF: '#btn_arLccCheckTrff',
+                ID_BTN_AP_LCC_CHECK_TRFF: '#btn_apLccCheckTrff',
+                ID_GRD_AP_LCC: '#grd_apLcc',
+                ID_BTN_APLY_01: '#btn_aply01',
+                ID_BTN_PRICE_CAL_AP_LCC_SAVE: '#btn_priceCalApLccSave',
+                ID_BTN_PRICE_CAL_BMS_TRMT_AP: '#btn_priceCalBmsTrmtAp',
+                ID_BTN_DIST_AMT_01: '#btn_distAmt01',
+                ID_BTN_DEPNT_LCC_EMAIL_SND: '#btn_depntLccEmailSnd',
+                ID_DIV_LCC_CMPR: '#div_lccCmpr',
+                ID_GRD_PRICE_CAL_AR_LCC_SUMRY: '#grd_priceCalArLccSumry',
+                ID_BTN_PRICE_CAL_LCC_SUMRY_AR_SAVE: '#btn_priceCalLccSumryArSave',
+                ID_BTN_PRICE_CAL_LCC_SUMRY_AR_DEL: '#btn_priceCalLccSumryArDelete',
+                ID_GRD_PRICE_CAL_AP_LCC_SUMRY: '#grd_priceCalApLccSumry',
+                ID_BTN_PRICE_CAL_LCC_SUMRY_AP_SAVE: '#btn_priceCalLccSumryApSave',
+                ID_BTN_PRICE_CAL_LCC_SUMRY_AP_DEL: '#btn_priceCalLccSumryApDelete',
+                ID_DAP_ORDER_DATE: '#dap_orderDate',
+                ID_DAP_ONBD_DATE: '#dap_onbdDate',
+                ID_DAP_POD_DATE: '#dap_podDate',
+                ID_DAP_ETD_DATE: '#dap_etdDate',
+                ID_DAP_ETA_DATE: '#dap_etaDate',
+                ID_DAP_GR_DATE: '#dap_grDate',
+                ID_DAP_ATA_DATE: '#dap_ataDate',
+                ID_DAP_CCE_ACPT_DTM: '#dap_cceAcptDtm',
+                ID_TOTAL1_PRICE_CAL_OBJ_LIST: '#total1_priceCalObjList',
+                ID_TOTAL2_PRICE_CAL_OBJ_LIST: '#total2_priceCalObjList',
+                ID_TOTAL3_PRICE_CAL_OBJ_LIST: '#total3_priceCalObjList',
+                ID_TOTAL1_AR_PATY: '#total1_arPaty',
+                ID_TOTAL2_AR_PATY: '#total2_arPaty',
+                ID_TOTAL3_AR_PATY: '#total3_arPaty',
+                ID_TOTAL1_AR_LCC: '#total1_arLcc',
+                ID_TOTAL2_AR_LCC: '#total2_arLcc',
+                ID_TOTAL3_AR_LCC: '#total3_arLcc',
+                ID_TOTAL1_AP_PATY: '#total1_apPaty',
+                ID_TOTAL2_AP_PATY: '#total2_apPaty',
+                ID_TOTAL3_AP_PATY: '#total3_apPaty',
+                ID_TOTAL1_AP_LCC: '#total1_apLcc',
+                ID_TOTAL2_AP_LCC: '#total2_apLcc',
+                ID_TOTAL3_AP_LCC: '#total3_apLcc',
+                ID_TOTAL1_PRICE_CAL_AR_LCC_SUMRY: '#total1_priceCalArLccSumry',
+                ID_TOTAL2_PRICE_CAL_AR_LCC_SUMRY: '#total2_priceCalArLccSumry',
+                ID_TOTAL3_PRICE_CAL_AR_LCC_SUMRY: '#total3_priceCalArLccSumry',
+                ID_TOTAL1_PRICE_CAL_AP_LCC_SUMRY: '#total1_priceCalApLccSumry',
+                ID_TOTAL2_PRICE_CAL_AP_LCC_SUMRY: '#total2_priceCalApLccSumry',
+                ID_TOTAL3_PRICE_CAL_AP_LCC_SUMRY: '#total3_priceCalApLccSumry',
+                ID_IPT_PTNR_ID_CD: '#ipt_ptnrIdCd',
+                ID_BTN_PTNR_ID: '#btn_ptnrId',
+                ID_CMB_DOOR_CHG_YN: '#cmb_doorChgYn',
+                ID_CMB_DLVRY_LANE_CD: '#cmb_dlvryLaneCd',
+                ID_CMB_TAX_PP_YN: '#cmb_taxPpYn',
+                ID_IPT_DLVRY_CONSOL_NO: '#ipt_dlvryConsolNo',
+                ID_BTN_DLVRY_CONSOL_NO: '#btn_dlvryConsolNo',
+                ID_CMB_AP_EVT_PRICE_CAL_SCD: '#cmb_lspEventPricing',
+                ID_CMB_AP_PRICE_CAL_LSP_CNFM_YN: '#cmb_apPriceCalLspCnfmYn',
+                ID_CMB_NO_PRICE_REASON: '#cmb_noPricing',
+                ID_CMB_AR_PRICE_CAL_NONE_REASON: '#cmb_arPriceCalNoneReason',
+                ID_CMB_AP_PRICE_CAL_NONE_REASON: '#cmb_apPriceCalNoneReason',
+                ID_BTN_UNSETTLE: '#btn_unsettle',
+                ID_BTN_AP_ACCEPT: '#btn_ap_accept',
+                
+                ID_BTN_CHANGE_NEW_ORIGIN: '#btn_changeNewOrigin',
+                ID_DIV_LCC_FILTER: '#div_lccFilter',
+                ID_IPT_FILTER_HBL_NO: '#ipt_filter_hblNo',
+                ID_BTN_FILTER_HBL_NO: '#btn_filter_hblNo',
+                ID_IPT_FILTER_ORDER_DOC_NO: '#ipt_filter_orderDocNo',
+                ID_BTN_FILTER_ORDER_DOC_NO: '#btn_filter_orderDocNo',
+                ID_BTN_LCC_FILTER_APPLY: '#btnLccFilterApply',
+                ID_BTN_LCC_FILTER_RESET: '#btnLccFilterReset',
+                ID_BTN_SHOW_LCC_FILTER: '#btn_showLccFilter',
+
+
+                ID_GRD_1: '#grd_1',
+            };
+        </script>
+        
+        <style>
+            .fisColorHex_b2d8b2 {background-color:#b2d8b2} /* 옅은 녹색 */
+            .fisColorHex_b7d4e6 {background-color:#b7d4e6} /* 옅은 파랑 */
+            .fisColorHex_d5d5d5 {background-color:#d5d5d5} /* 옅은 회색 */
+
+            .lcccomp_color_1 {background-color: #ffffff}
+            .lcccomp_color_2 {background-color: #aaaaaa}
+        </style>
+
+        <!-- cello 공통소스 -->
+        <script type="text/javascript" src="../../../../@@web/js/extlibs/jquery-1.11.3.min.js"></script>
+        <script type="text/javascript" src="../../../../@@web/js/aui/aui-all.min.js"></script>
+        <script type="text/javascript" src="../../../../@@fis/js/fis/FisCommon.js"></script>
+        <script type="text/javascript" src="../../../../@@web/js/common/commonComponent.js"></script>
+        <!-- <script type="text/javascript" src="../../../../@@web/js/common/cello-common-all.min.js"></script> -->
+        <!-- //cello 공통소스 -->
+
+        <script type="text/javascript" src="../../../../@@web/js/common/MdmCommonPopup.js"></script>
+        <!-- <script type="text/javascript" src="/cello/adm/js/common/AdmCommonPopup.js"></script> -->
+        <script type="text/javascript" src="../../../../@@web/js/common/commonExcel.js"></script>
+        <script type="text/javascript" src="../../../../@@web/js/common/commonRequestSplitter.js"></script>
+        <script type="text/javascript" src="../../../../@@fis/js/fis/FISCONSTANTS.js"></script>
+        <script type="text/javascript" src="../../../../@@fis/js/fis/FisCommon.js"></script>
+        <script type="text/javascript" src="../../../../@@fis/js/fis/comn/pricecal/FisPriceCal.js"></script>
+        <script type="text/javascript" src="../../../../@@fis/js/fis/comn/pricecal/FisPriceCalApprReq.js"></script> 
+    </body>
+</html>

@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+    <head>
+        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta charset="utf-8" />
+        <!-- cello 공통소스 -->
+        <script type="text/javascript" src="../../../../@@web/js/extlibs/gettheme.js"></script>
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/common.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/header.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/left.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/layout.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/btn.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/component.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/aui/aui-widgets-v3.4.x.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/aui/aui.jqxfileupload.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/ext/jqx.base.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/ext/jqx.tab1.css" />
+        <!-- //cello 공통소스 -->
+
+        <!-- naib 전용소스 -->
+        <link rel="stylesheet" type="text/css" href="../../../../css/fis/naib/naib.css" />
+        <!-- //naib 전용소스 -->
+    </head>
+    <body>
+        <div style="background-color:rgb(204, 204, 204); opacity:0.4; z-index:999; position:absolute; left:0px; top:0px; width:100%; height:100%;"></div>
+
+        <!-- ==============================
+            팝업 사이즈 : width 1200px
+        ============================== -->
+        <div class="pop_wrap" style="position:absolute; left:50px; top:30px; z-index:1000; width:1200px;">
+            <div class="pop_haeder">
+                <h1>Change Info</h1>
+            </div>
+            <div class="jqx-panel jqx-widget jqx-widget-content jqx-rc-all">
+                <div>
+                    <div class="jqx-widget-content">
+                        <div class="pop_cont">
+                            <!-- 팝업 본문 : 여기서부터 복사해 가세요 -->
+                            <div class="selected_no_wrap" view-row="2">
+                                <div class="header_box">
+                                    <span class="title">Seleted <br>ASN No.(<strong>XXXX</strong>)</span>
+                                    <button type="button" class="btn_a">Copy All</button>
+                                </div>
+                                <div class="content_box view_row_2">
+                                    <ul>
+                                        <li><button type="button">6063650044</button></li>
+                                        <li><button type="button">6063650044</button></li>
+                                        <li><button type="button">6063650044</button></li>
+                                        <li><button type="button">6063650044</button></li>
+                                        <li><button type="button">6063650044</button></li>
+                                        <li><button type="button">6063650044</button></li>
+                                        <li><button type="button">6063650044</button></li>
+                                        <li><button type="button">6063650044</button></li>
+                                        <li><button type="button">6063650044</button></li>
+                                        <li><button type="button">6063650044</button></li>
+
+                                        <li><button type="button">6063650044</button></li>
+                                        <li><button type="button">6063650044</button></li>
+                                        <li><button type="button">6063650044</button></li>
+                                        <li><button type="button">6063650044</button></li>
+                                        <li><button type="button">6063650044</button></li>
+                                        <li><button type="button">6063650044</button></li>
+                                        <li><button type="button">6063650044</button></li>
+                                        <li><button type="button">6063650044</button></li>
+                                        <li><button type="button">6063650044</button></li>
+                                        <li><button type="button">6063650044</button></li>
+                                        
+                                        <li><button type="button">6063650044</button></li>
+                                        <li><button type="button">6063650044</button></li>
+                                        <li><button type="button">6063650044</button></li>
+                                        <li><button type="button">6063650044</button></li>
+                                        <li><button type="button">6063650044</button></li>
+                                        <li><button type="button">6063650044</button></li>
+                                        <li><button type="button">6063650044</button></li>
+                                        <li><button type="button">6063650044</button></li>
+                                        <li><button type="button">6063650044</button></li>
+                                        <li><button type="button">6063650044</button></li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="fieldset_wrap scroll" style="height: 390px">
+                                <h2 class="field_title">Customer-Specific Info</h2>
+                                <dl class="fieldset_dlist col3">
+                                    <div class="row">
+                                        <div class="col">
+                                            <dt>Customer ID</dt>
+                                            <dd>
+                                                <div class="multiinput_box">
+                                                    <input type="text" id="ipt_field_pop_1">
+                                                    <input type="button" class="btn_search_ico">
+                                                </div>
+                                            </dd>
+                                        </div>
+                                        <div class="col">
+                                            <dt>Customer Biz Unit Code</dt>
+                                            <dd><div id="cmb_field_combo_6" class="dropdown_box"></div></dd><!-- 수정 20230324 : 변경 -->
+                                        </div>
+                                        <div class="col">
+                                            <dt>RDD</dt>
+                                            <dd><div id="dap_field_datePicker_1" class="datepicker single"></div></dd>
+                                        </div>
+                                        <div class="col">
+                                            <dt>Sold-to party</dt>
+                                            <dd><input type="text" id="ipt_field_1" class="ipt_box"></dd>
+                                        </div>
+                                        <div class="col">
+                                            <dt>Receiving Point</dt>
+                                            <dd><input type="text" id="ipt_field_2" class="ipt_box"></dd>
+                                        </div>
+                                        <div class="col">
+                                            <dt>Storage Location</dt>
+                                            <dd><input type="text" id="ipt_field_3" class="ipt_box"></dd>
+                                        </div>
+                                    </div>
+                                </dl>
+
+                                <h2 class="field_title">Transport Mode</h2>
+                                <dl class="fieldset_dlist col3">
+                                    <div class="row">
+                                        <div class="col">
+                                            <dt>DST</dt>
+                                            <dd><div id="cmb_field_combo_1" class="dropdown_box"></div></dd>
+                                        </div>
+                                        <div class="col">
+                                            <dt>Ship-to Type</dt>
+                                            <dd><div id="cmb_field_combo_2" class="dropdown_box"></div></dd>
+                                        </div>
+                                        <div class="col">
+                                            <dt>Service Term</dt>
+                                            <dd><div id="cmb_field_combo_3" class="dropdown_box"></div></dd>
+                                        </div>
+                                        <div class="col">
+                                            <dt>Vessel Name</dt>
+                                            <dd><input type="text" id="ipt_field_4" class="ipt_box"></dd>
+                                        </div>
+                                        <div class="col">
+                                            <dt>Voyage No.</dt>
+                                            <dd><input type="text" id="ipt_field_5" class="ipt_box"></dd>
+                                        </div>
+                                    </div>
+                                </dl>
+
+                                <h2 class="field_title">Cargo Info</h2>
+                                <dl class="fieldset_dlist col3">
+                                    <div class="row">
+                                        <div class="col">
+                                            <dt>Container Type</dt>
+                                            <dd><div id="cmb_field_combo_4" class="dropdown_box"></div></dd>
+                                        </div>
+                                        <div class="col">
+                                            <dt>Seal No</dt>
+                                            <dd><input type="text" id="ipt_field_6" class="ipt_box"></dd>
+                                        </div>
+                                        <div class="col">
+                                            <dt>GBM</dt>
+                                            <dd><input type="text" id="ipt_field_7" class="ipt_box"></dd>
+                                        </div>
+                                        <div class="col">
+                                            <dt>Plant CD</dt>
+                                            <dd><input type="text" id="ipt_field_8" class="ipt_box"></dd>
+                                        </div>
+                                    </div>
+                                </dl>
+
+                                <h2 class="field_title">LSP</h2>
+                                <dl class="fieldset_dlist col3">
+                                    <div class="row">
+                                        <div class="col">
+                                            <dt>SSL LSP ID</dt>
+                                            <dd><input type="text" id="ipt_field_9" class="ipt_box"></dd>
+                                        </div>
+                                        <div class="col">
+                                            <dt>SSL SCAC Code</dt>
+                                            <dd>
+                                                <div class="multiinput_box">
+                                                    <input type="text" id="ipt_field_pop_3">
+                                                    <input type="button" class="btn_search_ico">
+                                                </div>
+                                            </dd>
+                                        </div>
+                                        <div class="col">
+                                            <dt>Rail Company SCAC Code</dt>
+                                            <dd>
+                                                <div class="multiinput_box">
+                                                    <input type="text" id="ipt_field_pop_4">
+                                                    <input type="button" class="btn_search_ico">
+                                                </div>
+                                            </dd>
+                                        </div>
+                                    </div>
+                                </dl>
+
+                                <h2 class="field_title">Location Info - POL</h2>
+                                <dl class="fieldset_dlist col3">
+                                    <div class="row">
+                                        <div class="col">
+                                            <dt>Loading UN/LO code</dt>
+                                            <dd>
+                                                <div class="multiinput_box">
+                                                    <input type="text" id="ipt_field_pop_5">
+                                                    <input type="button" class="btn_search_ico">
+                                                </div>
+                                            </dd>
+                                        </div>
+                                        <div class="col">
+                                            <dt>Loading Port Desc</dt>
+                                            <dd><input type="text" id="ipt_field_10" class="ipt_box"></dd>
+                                        </div>
+                                    </div>
+                                </dl>
+
+                                <h2 class="field_title">Location Info - POD (Discharging Port)</h2>
+                                <dl class="fieldset_dlist col3">
+                                    <div class="row">
+                                        <div class="col">
+                                            <dt>Discharging UN/LO code</dt>
+                                            <dd>
+                                                <div class="multiinput_box">
+                                                    <input type="text" id="ipt_field_pop_6">
+                                                    <input type="button" class="btn_search_ico">
+                                                </div>
+                                            </dd>
+                                        </div>
+                                        <div class="col">
+                                            <dt>Discharging Port Desc</dt>
+                                            <dd><input type="text" id="ipt_field_11" class="ipt_box"></dd>
+                                        </div>
+                                    </div>
+                                </dl>
+
+                                <h2 class="field_title">Location Info - POD (Final Rail Ramp)</h2>
+                                <dl class="fieldset_dlist col3">
+                                    <div class="row">
+                                        <div class="col">
+                                            <dt>S/A Destination UN/LO code</dt>
+                                            <dd>
+                                                <div class="multiinput_box">
+                                                    <input type="text" id="ipt_field_pop_7">
+                                                    <input type="button" class="btn_search_ico">
+                                                </div>
+                                            </dd>
+                                        </div>
+                                        <div class="col">
+                                            <dt>S/A Destination Desc</dt>
+                                            <dd><input type="text" id="ipt_field_12" class="ipt_box"></dd>
+                                        </div>
+                                        <div class="col">
+                                            <dt>S/A Destination State Cd.</dt>
+                                            <dd>
+                                                <!-- 수정 20230328 : 변경 -->
+                                                <div class="multiinput_box">
+                                                    <input type="text" id="ipt_field_multiinput_1">
+                                                    <input type="button" id="btn_field_multiinput_1" class="btn_plus_ico">
+                                                </div>
+                                                 <!-- //수정 20230328 : 변경 -->
+                                            </dd>
+                                        </div>
+                                        <div class="col">
+                                            <dt>S/A Destination State Nm.</dt>
+                                            <dd><input type="text" id="ipt_field_13" class="ipt_box"></dd>
+                                        </div>
+                                    </div>
+                                </dl>
+
+                                <h2 class="field_title">Location Info - Pickup</h2>
+                                <dl class="fieldset_dlist col3">
+                                    <div class="row">
+                                        <div class="col">
+                                            <dt>Pickup Firms Code</dt>
+                                            <dd>
+                                                <div class="multiinput_box">
+                                                    <input type="text" id="ipt_field_pop_9">
+                                                    <input type="button" class="btn_search_ico">
+                                                </div>
+                                            </dd>
+                                        </div>
+                                        <div class="col">
+                                            <dt>Pickup No Receive Datetime</dt>
+                                            <dd><div id="dap_field_datePicker_2" class="datepicker single"></div></dd>
+                                        </div>
+                                        <div class="col">
+                                            <dt>Return Firms Code</dt>
+                                            <dd><input type="text" id="ipt_field_14" class="ipt_box"></dd>
+                                        </div>
+                                        <div class="col">
+                                            <dt>Return Firms Name</dt>
+                                            <dd><input type="text" id="ipt_field_15" class="ipt_box"></dd>
+                                        </div>
+                                        <div class="col">
+                                            <dt>Return Location Address</dt>
+                                            <dd><input type="text" id="ipt_field_16" class="ipt_box"></dd>
+                                        </div>
+                                    </div>
+                                </dl>
+
+                                <h2 class="field_title">Location Info - Final Dest.</h2>
+                                <dl class="fieldset_dlist col3">
+                                    <div class="row">
+                                        <div class="col">
+                                            <dt>Final Destination Name</dt>
+                                            <dd><input type="text" id="ipt_field_17" class="ipt_box"></dd>
+                                        </div>
+                                        <div class="col">
+                                            <dt>Final Destination Street</dt>
+                                            <dd><input type="text" id="ipt_field_18" class="ipt_box"></dd>
+                                        </div>
+                                        <div class="col">
+                                            <dt>Final Destination City</dt>
+                                            <dd><input type="text" id="ipt_field_19" class="ipt_box"></dd>
+                                        </div>
+                                        <div class="col">
+                                            <dt>Final Destination State Cd.</dt>
+                                            <dd><input type="text" id="ipt_field_20" class="ipt_box"></dd>
+                                        </div>
+                                        <div class="col">
+                                            <dt>Final Destination Postal</dt>
+                                            <dd><input type="text" id="ipt_field_21" class="ipt_box"></dd>
+                                        </div>
+                                        <div class="col">
+                                            <dt>Final Destination Nation</dt>
+                                            <dd><input type="text" id="ipt_field_22" class="ipt_box"></dd>
+                                        </div>
+                                    </div>
+                                </dl>
+
+                                <h2 class="field_title">Location Info - Ship-to</h2>
+                                <dl class="fieldset_dlist col3">
+                                    <div class="row">
+                                        <div class="col">
+                                            <dt>Ship-to Party</dt>
+                                            <dd><input type="text" id="ipt_field_23" class="ipt_box"></dd>
+                                        </div>
+                                        <div class="col">
+                                            <dt>Ship-to Name</dt>
+                                            <dd><input type="text" id="ipt_field_24" class="ipt_box"></dd>
+                                        </div>
+                                        <div class="col">
+                                            <dt>Ship-to Street</dt>
+                                            <dd><input type="text" id="ipt_field_25" class="ipt_box"></dd>
+                                        </div>
+                                        <div class="col">
+                                            <dt>Ship-to City</dt>
+                                            <dd><input type="text" id="ipt_field_26" class="ipt_box"></dd>
+                                        </div>
+                                        <div class="col">
+                                            <dt>Ship-to State Cd.</dt>
+                                            <dd><input type="text" id="ipt_field_27" class="ipt_box"></dd>
+                                        </div>
+                                        <div class="col">
+                                            <dt>Ship-to Postal</dt>
+                                            <dd><input type="text" id="ipt_field_28" class="ipt_box"></dd>
+                                        </div>
+                                        <div class="col">
+                                            <dt>Ship-to Nation</dt>
+                                            <dd><input type="text" id="ipt_field_29" class="ipt_box"></dd>
+                                        </div>
+                                        <div class="col">
+                                            <dt>WH ID</dt>
+                                            <dd>
+                                                <div class="multiinput_box">
+                                                    <input type="text" id="ipt_field_pop_10">
+                                                    <input type="button" class="btn_search_ico">
+                                                </div>
+                                            </dd>
+                                        </div>
+                                    </div>
+                                </dl>
+
+                                <h2 class="field_title">ODCY</h2>
+                                <dl class="fieldset_dlist col3">
+                                    <div class="row">
+                                        <div class="col">
+                                            <dt>ODCY Pile Code</dt>
+                                            <dd><input type="text" id="ipt_field_30" class="ipt_box"></dd>
+                                        </div>
+                                    </div>
+                                </dl>
+
+                                <h2 class="field_title">Remark</h2>
+                                <dl class="fieldset_dlist col3">
+                                    <div class="row">
+                                        <div class="col">
+                                            <dt>General Remarks</dt>
+                                            <dd><textarea></textarea></dd>
+                                        </div>
+                                    </div>
+                                </dl>
+
+                                <h2 class="field_title">Visibilities</h2>
+                                <dl class="fieldset_dlist col3">
+                                    <div class="row">
+                                        <div class="col">
+                                            <dt>Shipping Date</dt>
+                                            <dd><div id="dap_field_datePicker_3" class="datepicker single"></div></dd>
+                                        </div>
+                                        <div class="col">
+                                            <dt>Loading Port ATD</dt>
+                                            <dd><div id="dap_field_datePicker_4" class="datepicker single"></div></dd>
+                                        </div>
+                                        <div class="col">
+                                            <dt>Discharging Port ETA</dt>
+                                            <dd><div id="dap_field_datePicker_5" class="datepicker single"></div></dd>
+                                        </div>
+                                        <div class="col">
+                                            <dt>Discharging Anchor ATA (Outer port ATA)</dt>
+                                            <dd><div id="dap_field_datePicker_6" class="datepicker single"></div></dd>
+                                        </div>
+                                        <div class="col">
+                                            <dt>Discharging Port ATA</dt>
+                                            <dd><div id="dap_field_datePicker_7" class="datepicker single"></div></dd>
+                                        </div>
+                                        <div class="col">
+                                            <dt>Discharging Port ACD</dt>
+                                            <dd><div id="dap_field_datePicker_8" class="datepicker single"></div></dd>
+                                        </div>
+                                        <div class="col">
+                                            <dt>Rail ATD</dt>
+                                            <dd><div id="dap_field_datePicker_9" class="datepicker single"></div></dd>
+                                        </div>
+                                        <div class="col">
+                                            <dt>Rail ETA</dt>
+                                            <dd><div id="dap_field_datePicker_10" class="datepicker single"></div></dd>
+                                        </div>
+                                        <div class="col">
+                                            <dt>Rail ATA</dt>
+                                            <dd><div id="dap_field_datePicker_11" class="datepicker single"></div></dd>
+                                        </div>
+                                        <div class="col">
+                                            <dt>Rail ATU</dt>
+                                            <dd><div id="dap_field_datePicker_12" class="datepicker single"></div></dd>
+                                        </div>
+                                        <div class="col">
+                                            <dt>Terminal Available YN</dt>
+                                            <dd><div id="dap_field_datePicker_13" class="datepicker single"></div></dd>
+                                        </div>
+                                        <div class="col">
+                                            <dt>Terminal Appointment Date</dt>
+                                            <dd><div id="dap_field_datePicker_14" class="datepicker single"></div></dd>
+                                        </div>
+                                        <div class="col">
+                                            <dt>Terminal Planned Pickup Date</dt>
+                                            <dd><div id="dap_field_datePicker_15" class="datepicker single"></div></dd>
+                                        </div>
+                                        <div class="col">
+                                            <dt>Planned Delivery Date</dt>
+                                            <dd><div id="dap_field_datePicker_16" class="datepicker single"></div></dd>
+                                        </div>
+                                        <div class="col">
+                                            <dt>Delivery Appointment DateTime</dt>
+                                            <dd><div id="dap_field_datePicker_17" class="datepicker single"></div></dd>
+                                        </div>
+                                        <div class="col">
+                                            <dt>Terminal Gate-out</dt>
+                                            <dd><div id="dap_field_datePicker_18" class="datepicker single"></div></dd>
+                                        </div>
+                                        <div class="col">
+                                            <dt>Terminal Gate-out (From SSL)</dt>
+                                            <dd><div id="dap_field_datePicker_19" class="datepicker single"></div></dd>
+                                        </div>
+                                        <div class="col">
+                                            <dt>Terminal Gate-out (From Terminal)</dt>
+                                            <dd><div id="dap_field_datePicker_20" class="datepicker single"></div></dd>
+                                        </div>
+                                        <div class="col">
+                                            <dt>Terminal Gate-out (From Trucker)</dt>
+                                            <dd><div id="dap_field_datePicker_21" class="datepicker single"></div></dd>
+                                        </div>
+                                        <div class="col">
+                                            <dt>DET LFD</dt>
+                                            <dd><div id="dap_field_datePicker_22" class="datepicker single"></div></dd>
+                                        </div>
+                                        <div class="col">
+                                            <dt>DET LFD (From SSL)</dt>
+                                            <dd><div id="dap_field_datePicker_23" class="datepicker single"></div></dd>
+                                        </div>
+                                        <div class="col">
+                                            <dt>DET LFD (From Calculation)</dt>
+                                            <dd><div id="dap_field_datePicker_24" class="datepicker single"></div></dd>
+                                        </div>
+                                        <div class="col">
+                                            <dt>ODCY Gate-in (IOD)</dt>
+                                            <dd><div id="dap_field_datePicker_25" class="datepicker single"></div></dd>
+                                        </div>
+                                        <div class="col">
+                                            <dt>ODCY Gate-in (From ODCY)</dt>
+                                            <dd><div id="dap_field_datePicker_26" class="datepicker single"></div></dd>
+                                        </div>
+                                        <div class="col">
+                                            <dt>ODCY Gate-in (From Trucker)</dt>
+                                            <dd><div id="dap_field_datePicker_27" class="datepicker single"></div></dd>
+                                        </div>
+                                        <div class="col">
+                                            <dt>ODCY Planned Pickup Date</dt>
+                                            <dd><div id="dap_field_datePicker_28" class="datepicker single"></div></dd>
+                                        </div>
+                                        <div class="col">
+                                            <dt>ODCY Gate-out</dt>
+                                            <dd><div id="dap_field_datePicker_29" class="datepicker single"></div></dd>
+                                        </div>
+                                        <div class="col">
+                                            <dt>ODCY Gate-out (From ODCY)</dt>
+                                            <dd><div id="dap_field_datePicker_30" class="datepicker single"></div></dd>
+                                        </div>
+                                        <div class="col">
+                                            <dt>ODCY Gate-out (From Trucker)</dt>
+                                            <dd><div id="dap_field_datePicker_31" class="datepicker single"></div></dd>
+                                        </div>
+                                        <div class="col">
+                                            <dt>Pre-Pull Gate-in</dt>
+                                            <dd><div id="dap_field_datePicker_32" class="datepicker single"></div></dd>
+                                        </div>
+                                        <div class="col">
+                                            <dt>Pre-Pull Planned Pickup Date</dt>
+                                            <dd><div id="dap_field_datePicker_33" class="datepicker single"></div></dd>
+                                        </div>
+                                        <div class="col">
+                                            <dt>Pre-Pull Gate-out</dt>
+                                            <dd><div id="dap_field_datePicker_34" class="datepicker single"></div></dd>
+                                        </div>
+                                        <div class="col">
+                                            <dt>W/H Gate-in Datetime</dt>
+                                            <dd><div id="dap_field_datePicker_35" class="datepicker single"></div></dd>
+                                        </div>
+                                        <div class="col">
+                                            <dt>Actual Delivery DateTime (IOD)</dt>
+                                            <dd><div id="dap_field_datePicker_36" class="datepicker single"></div></dd>
+                                        </div>
+                                        <div class="col">
+                                            <dt>Actual Delivery DateTime (From Trucker)</dt>
+                                            <dd><div id="dap_field_datePicker_37" class="datepicker single"></div></dd>
+                                        </div>
+                                        <div class="col">
+                                            <dt>Actual Delivery DateTime (From WH)</dt>
+                                            <dd><div id="dap_field_datePicker_38" class="datepicker single"></div></dd>
+                                        </div>
+                                        <div class="col">
+                                            <dt>Drop & Hook Y/N</dt>
+                                            <dd><div id="cmb_field_combo_5" class="dropdown_box"></div></dd>
+                                        </div>
+                                        <div class="col">
+                                            <dt>Bobtail Planned Pickup Date</dt>
+                                            <dd><div id="dap_field_datePicker_39" class="datepicker single"></div></dd>
+                                        </div>
+                                        <div class="col">
+                                            <dt>Empty Return</dt>
+                                            <dd><div id="dap_field_datePicker_40" class="datepicker single"></div></dd>
+                                        </div>
+                                        <div class="col">
+                                            <dt>Empty Return User ID</dt>
+                                            <dd><div id="dap_field_datePicker_41" class="datepicker single"></div></dd>
+                                        </div>
+                                        <div class="col">
+                                            <dt>Empty Return (From SSL)</dt>
+                                            <dd><div id="dap_field_datePicker_42" class="datepicker single"></div></dd>
+                                        </div>
+                                        <div class="col">
+                                            <dt>Empty Return (From Trucker)</dt>
+                                            <dd><div id="dap_field_datePicker_43" class="datepicker single"></div></dd>
+                                        </div>
+                                        <div class="col">
+                                            <dt>Empty Return (From Terminal)</dt>
+                                            <dd><div id="dap_field_datePicker_44" class="datepicker single"></div></dd>
+                                        </div>
+                                    </div>
+                                </dl>
+                            </div>
+                            <div class="grid_footer">
+                                <div class="right_area">
+                                    <div class="button_group">
+                                        <button type="button" class="btn">Cancel</button>
+                                        <button type="button" class="btn fill">Apply</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- //팝업 본문 : 여기서부터 복사해 가세요 -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <a href="" class="close"><img src="/cello/web/images/common/pop_close.png" alt="close"></a>
+        </div>
+        
+        <script type="text/javascript">
+            ENV = {
+                ID_IPT_FIELD_1: '#ipt_field_1',
+                ID_IPT_FIELD_2: '#ipt_field_2',
+                ID_IPT_FIELD_3: '#ipt_field_3',
+                ID_IPT_FIELD_4: '#ipt_field_4',
+                ID_IPT_FIELD_5: '#ipt_field_5',
+                ID_IPT_FIELD_6: '#ipt_field_6',
+                ID_IPT_FIELD_7: '#ipt_field_7',
+                ID_IPT_FIELD_8: '#ipt_field_8',
+                ID_IPT_FIELD_9: '#ipt_field_9',
+                ID_IPT_FIELD_10: '#ipt_field_10',
+                ID_IPT_FIELD_11: '#ipt_field_11',
+                ID_IPT_FIELD_12: '#ipt_field_12',
+                ID_IPT_FIELD_13: '#ipt_field_13',
+                ID_IPT_FIELD_14: '#ipt_field_14',
+                ID_IPT_FIELD_15: '#ipt_field_15',
+                ID_IPT_FIELD_16: '#ipt_field_16',
+                ID_IPT_FIELD_17: '#ipt_field_17',
+                ID_IPT_FIELD_18: '#ipt_field_18',
+                ID_IPT_FIELD_19: '#ipt_field_19',
+                ID_IPT_FIELD_20: '#ipt_field_20',
+                ID_IPT_FIELD_21: '#ipt_field_21',
+                ID_IPT_FIELD_22: '#ipt_field_22',
+                ID_IPT_FIELD_23: '#ipt_field_23',
+                ID_IPT_FIELD_24: '#ipt_field_24',
+                ID_IPT_FIELD_25: '#ipt_field_25',
+                ID_IPT_FIELD_26: '#ipt_field_26',
+                ID_IPT_FIELD_27: '#ipt_field_27',
+                ID_IPT_FIELD_28: '#ipt_field_28',
+                ID_IPT_FIELD_29: '#ipt_field_29',
+                ID_IPT_FIELD_30: '#ipt_field_30',
+
+                ID_IPT_FIELD_POP_1: '#ipt_field_pop_1',
+                // ID_IPT_FIELD_POP_2: '#ipt_field_pop_2',
+                ID_IPT_FIELD_POP_3: '#ipt_field_pop_3',
+                ID_IPT_FIELD_POP_4: '#ipt_field_pop_4',
+                ID_IPT_FIELD_POP_5: '#ipt_field_pop_5',
+                ID_IPT_FIELD_POP_6: '#ipt_field_pop_6',
+                ID_IPT_FIELD_POP_7: '#ipt_field_pop_7',
+                // ID_IPT_FIELD_POP_8: '#ipt_field_pop_8',
+                ID_IPT_FIELD_POP_9: '#ipt_field_pop_9',
+                ID_IPT_FIELD_POP_10: '#ipt_field_pop_10',
+
+                ID_CMB_FIELD_1: '#cmb_field_combo_1',
+                ID_CMB_FIELD_2: '#cmb_field_combo_2',
+                ID_CMB_FIELD_3: '#cmb_field_combo_3',
+                ID_CMB_FIELD_4: '#cmb_field_combo_4',
+                ID_CMB_FIELD_5: '#cmb_field_combo_5',
+                ID_CMB_FIELD_6: '#cmb_field_combo_6',
+
+                ID_IPT_FIELD_MULTIINPUT_1: '#ipt_field_multiinput_1',
+                ID_BTN_FIELD_MULTIINPUT_1: '#btn_field_multiinput_1',
+
+                ID_DAP_FIELD_DATE_1: '#dap_field_datePicker_1',
+                ID_DAP_FIELD_DATE_2: '#dap_field_datePicker_2',
+                ID_DAP_FIELD_DATE_3: '#dap_field_datePicker_3',
+                ID_DAP_FIELD_DATE_4: '#dap_field_datePicker_4',
+                ID_DAP_FIELD_DATE_5: '#dap_field_datePicker_5',
+                ID_DAP_FIELD_DATE_6: '#dap_field_datePicker_6',
+                ID_DAP_FIELD_DATE_7: '#dap_field_datePicker_7',
+                ID_DAP_FIELD_DATE_8: '#dap_field_datePicker_8',
+                ID_DAP_FIELD_DATE_9: '#dap_field_datePicker_9',
+                ID_DAP_FIELD_DATE_10: '#dap_field_datePicker_10',
+                ID_DAP_FIELD_DATE_11: '#dap_field_datePicker_11',
+                ID_DAP_FIELD_DATE_12: '#dap_field_datePicker_12',
+                ID_DAP_FIELD_DATE_13: '#dap_field_datePicker_13',
+                ID_DAP_FIELD_DATE_14: '#dap_field_datePicker_14',
+                ID_DAP_FIELD_DATE_15: '#dap_field_datePicker_15',
+                ID_DAP_FIELD_DATE_16: '#dap_field_datePicker_16',
+                ID_DAP_FIELD_DATE_17: '#dap_field_datePicker_17',
+                ID_DAP_FIELD_DATE_18: '#dap_field_datePicker_18',
+                ID_DAP_FIELD_DATE_19: '#dap_field_datePicker_19',
+                ID_DAP_FIELD_DATE_20: '#dap_field_datePicker_20',
+                ID_DAP_FIELD_DATE_21: '#dap_field_datePicker_21',
+                ID_DAP_FIELD_DATE_22: '#dap_field_datePicker_22',
+                ID_DAP_FIELD_DATE_23: '#dap_field_datePicker_23',
+                ID_DAP_FIELD_DATE_24: '#dap_field_datePicker_24',
+                ID_DAP_FIELD_DATE_25: '#dap_field_datePicker_25',
+                ID_DAP_FIELD_DATE_26: '#dap_field_datePicker_26',
+                ID_DAP_FIELD_DATE_27: '#dap_field_datePicker_27',
+                ID_DAP_FIELD_DATE_28: '#dap_field_datePicker_28',
+                ID_DAP_FIELD_DATE_29: '#dap_field_datePicker_29',
+                ID_DAP_FIELD_DATE_30: '#dap_field_datePicker_30',
+                ID_DAP_FIELD_DATE_31: '#dap_field_datePicker_31',
+                ID_DAP_FIELD_DATE_32: '#dap_field_datePicker_32',
+                ID_DAP_FIELD_DATE_33: '#dap_field_datePicker_33',
+                ID_DAP_FIELD_DATE_34: '#dap_field_datePicker_34',
+                ID_DAP_FIELD_DATE_35: '#dap_field_datePicker_35',
+                ID_DAP_FIELD_DATE_36: '#dap_field_datePicker_36',
+                ID_DAP_FIELD_DATE_37: '#dap_field_datePicker_37',
+                ID_DAP_FIELD_DATE_38: '#dap_field_datePicker_38',
+                ID_DAP_FIELD_DATE_39: '#dap_field_datePicker_39',
+                ID_DAP_FIELD_DATE_40: '#dap_field_datePicker_40',
+                ID_DAP_FIELD_DATE_41: '#dap_field_datePicker_41',
+                ID_DAP_FIELD_DATE_42: '#dap_field_datePicker_42',
+                ID_DAP_FIELD_DATE_43: '#dap_field_datePicker_43',
+                ID_DAP_FIELD_DATE_44: '#dap_field_datePicker_44',
+            };
+        </script>
+
+        <!-- cello 공통소스 -->
+        <script type="text/javascript" src="../../../../@@web/js/extlibs/jquery-1.11.3.min.js"></script>
+        <script type="text/javascript" src="../../../../@@web/js/aui/aui-all.min.js"></script>
+        <script type="text/javascript" src="../../../../@@fis/js/fis/FisCommon.js"></script>
+        <script type="text/javascript" src="../../../../@@web/js/common/commonComponent.js"></script>
+        <script type="text/javascript" src="../../../../@@web/js/common/commonUtil.js"></script>
+        <!-- //cello 공통소스 -->
+
+        <script type="text/javascript" src="../../../../js/fis/naib/asncntrl/2-2-1-15-ChangeInfo-Pop.js"></script>
+
+        <!-- naib 전용소스 -->
+        <script type="text/javascript" src="../../../../js/fis/naib/ui_common.js"></script>
+        <!-- //naib 전용소스 -->
+    </body>
+</html>

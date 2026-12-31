@@ -1,0 +1,191 @@
+@charset "utf-8";
+
+* {margin: 0; padding: 0; box-sizing: border-box;}
+html {font-size: 14px;}
+body {margin: 30px;}
+ul {list-style: none;}
+
+/* 본문 header */
+.pagelist_wrap {max-width: 1260px; margin: 0 auto;}
+.pagelist_wrap .header {margin: 0 0 10px;}
+.pagelist_wrap .header .title_box {display: flex; justify-content: space-between; }
+.pagelist_wrap .header h1 {margin-bottom: 20px; font-size: 1.5rem; font-weight: bold;}
+.pagelist_wrap .header h1 span {color: #666;}
+.pagelist_wrap .header .link_box {white-space: nowrap;}
+.pagelist_wrap .header a.btn_link {padding: 5px 10px; border-radius: 4px; border: 1px solid rgb(0, 161, 211); color: rgb(0, 161, 211); text-decoration: none;}
+.pagelist_wrap .header a.btn_link:first-child {border-color: #555; color: #555;}
+.pagelist_wrap .header a.btn_link:hover {background-color: #EEE;}
+
+/* 페이지 미리보기 */
+.pagelist_wrap .preview {display: none; transform-origin: 100% 0; transform: scale(0.4); position: fixed; z-index: 10; right: 10px; top: 10px;}
+.pagelist_wrap .preview.is_active {display: block;}
+.pagelist_wrap .preview iframe {width: 1280px; height: 860px; padding: 10px; border-radius: 10px; border: 2px solid #333; box-shadow: 0 0 20px rgba(0, 0, 0, .3); background-color: #FFF;}
+
+/* count_box */
+.pagelist_wrap .count_box {display: flex; justify-content: flex-end; margin-left: auto;}
+.pagelist_wrap .count_box .button_toggle_list {opacity: 1; width: 20px; height: 20px; margin: 0 10px 0 10px; border-radius: 4px; border: 1px solid #111; font-weight: bold; color: #333; text-align: center; cursor: pointer; background-color: #FFF;}
+.pagelist_wrap .count_box .button_toggle_list::before {content: '▼';}
+.pagelist_wrap .count_box .button_toggle_list:hover {border-color: #CCC;}
+.pagelist_wrap .count_box .button_toggle_list.is_active {}
+.pagelist_wrap .count_box .button_toggle_list.is_active::before {content: '▲';}
+.pagelist_wrap .count_box ul {display: flex;}
+.pagelist_wrap .count_box ul li {display: flex; align-items: flex-end; position: relative; padding: 0 10px; white-space: nowrap;}
+.pagelist_wrap .count_box ul li::before {/*content: '';*/ position: absolute; left: 0; top: 50%; height: 8px; margin-top: -3px; border-left: 1px solid #999;}
+.pagelist_wrap .count_box ul li span {display: block; width: 60px; color: #999;}
+.pagelist_wrap .count_box ul li span::before {margin-right: 5px;}
+.pagelist_wrap .count_box span.total {min-width: 140px; font-size: 1.1rem; font-weight: bold; color: #333;}
+.pagelist_wrap .count_box span.all {}
+.pagelist_wrap .count_box span.fin {}
+.pagelist_wrap .count_box span.ing {font-weight: bold; color: #666;}
+.pagelist_wrap .count_box span.wait {font-weight: bold; color: #da5359;}
+.pagelist_wrap .count_box span.comm {}
+.pagelist_wrap .count_box span.keep {}
+.pagelist_wrap .count_box span.del {}
+/* 타이틀 */
+.pagelist_wrap .count_box span.total::before {content: '진척 :';}
+.pagelist_wrap .count_box span.all::before {content: '전체 :';}
+.pagelist_wrap .count_box span.fin::before {content: '완료 :';}
+.pagelist_wrap .count_box span.ing::before {content: '작업중 :';}
+.pagelist_wrap .count_box span.wait::before {content: '대기 :';}
+.pagelist_wrap .count_box span.comm::before {content: '공통 :';}
+.pagelist_wrap .count_box span.keep::before {content: '유지 :';}
+.pagelist_wrap .count_box span.del::before {content: '삭제 :';}
+
+/* pagelist / ul header */
+.pagelist_wrap .t_header {padding: 15px 0; border-radius: 8px; color: #DDD; background-color: #111;}
+.pagelist_wrap .t_header select {width: 100%; border: none; color: #FFF; background-color: #111;}
+.pagelist_wrap .t_header ul {text-align: center;}
+.pagelist_wrap .t_header ul li {display: flex;}
+.pagelist_wrap .t_header ul li:first-child {border-top: none;}
+.pagelist_wrap .t_header ul li span {padding: 0 5px; font-size: 1.2rem; font-weight: bold; color: inherit; word-break: break-all;}
+.pagelist_wrap .t_header ul li span + span {border-left: 1px solid #666;}
+.pagelist_wrap .t_body {}
+
+/* pagelist / li header */
+.pagelist_wrap .work_list .title_box {display: flex; justify-content: flex-start; align-items: flex-end; position: relative; margin-top: 1px; padding: 15px 40px 15px 10px; border-radius: 4px 4px 0 0; cursor: pointer; background: #EEE;}
+.pagelist_wrap .work_list .title_box .title {font-size: 1.2rem; font-weight: bold;}
+.pagelist_wrap .work_list .title_box::after {content: '▼'; opacity: 1; position: absolute; top: 50%; right: 10px; width: 20px; height: 20px; margin-top: -10px; border-radius: 4px; border: 1px solid #555; font-size: 12px; font-weight: bold; color: #333; text-align: center; background-color: #FFF;}
+.pagelist_wrap .work_list .title_box .root {margin-left: 20px; color: #666;}
+.pagelist_wrap .work_list .title_box .root::before {content: '/'}
+.pagelist_wrap .work_list .is_active .title_box:hover::after {border-color: #555; color: #555;}
+.pagelist_wrap .work_list .is_active .title_box::after {content: '▲'; border-color: #999; color: #999;}
+
+/* pagelist / 페이지 리스트 */
+.pagelist_wrap .work_list {}
+.pagelist_wrap .work_list > li {margin-top: 5px;}
+.pagelist_wrap .work_list > li.is_active .inner_list {display: block;}
+.pagelist_wrap .inner_list {display: none; border-bottom: 1px solid #CCC;}
+.pagelist_wrap .inner_list > li {display: flex; border-top: 1px solid #CCC;}
+.pagelist_wrap .inner_list > li:hover {background: #666;}
+.pagelist_wrap .inner_list > li:hover > span {color: #FFF !important;}
+.pagelist_wrap .inner_list > li:hover > span a {color: #FFF !important;}
+.pagelist_wrap .inner_list > li:first-child {border-top: none;}
+.pagelist_wrap .inner_list > li span {padding: 8px 6px; color: #555; word-break: break-all;}
+.pagelist_wrap .inner_list > li span + span {border-left: 1px solid #DDD;}
+.pagelist_wrap .inner_list > li a {color: #2d89c4}
+
+/* pagelist / 페이지 리스트 / col */
+.pagelist_wrap span.identity {flex: 0 0 60px;}
+.pagelist_wrap span.depth2 {flex: 0 0 180px;}
+.pagelist_wrap span.depth3 {flex: 0 0 240px;}
+.pagelist_wrap span.kind {flex: 0 0 60px; font-size: 0.8rem; text-align: center;}
+.pagelist_wrap span.file {flex: 0 0 250px;}
+.pagelist_wrap span.worker {flex: 0 0 75px; font-size: 0.8rem; text-align: center;}
+.pagelist_wrap span.date {flex: 0 0 80px; font-size: 0.8rem; text-align: center;}
+.pagelist_wrap span.etc {flex: 1; font-size: 0.8rem;}
+/* ellipsis */
+.pagelist_wrap span.depth2,
+.pagelist_wrap span.depth3,
+.pagelist_wrap span.file {overflow: hidden; text-overflow: ellipsis; white-space: nowrap;}
+/* 상태 */
+.pagelist_wrap .work_list .new_page0 .file {background-color: #dbc93d;}
+.pagelist_wrap .work_list .new_page1 .file {background-color: #ece086;}
+.pagelist_wrap .work_list .new_page2 .file {background-color: #f0e7ac;}
+.pagelist_wrap .work_list .new_page3 .file {background-color: #fdf9df;}
+.pagelist_wrap .work_list .new_modify0 .etc {background-color: #01abda;}
+.pagelist_wrap .work_list .new_modify1 .etc {background-color: #4ed7fd;}
+.pagelist_wrap .work_list .new_modify2 .etc {background-color: #a8e9fb;}
+.pagelist_wrap .work_list .new_modify3 .etc {background-color: #e2f7fc;}
+
+.pagelist_wrap .work_list .fin  .file a {}
+.pagelist_wrap .work_list .fin  .date {color: #333;}
+
+.pagelist_wrap .work_list .ing  .file a {color: #CCC; text-decoration: none;}
+.pagelist_wrap .work_list .ing  .worker {color: #CCC;}
+.pagelist_wrap .work_list .ing  .date {color: #CCC;}
+
+.pagelist_wrap .work_list .wait .file a {color: #da5359; text-decoration: none; cursor: default;}
+.pagelist_wrap .work_list .wait .etc {color: #da5359;}
+
+.pagelist_wrap .work_list .del  .file a,
+.pagelist_wrap .work_list .del  .worker,
+.pagelist_wrap .work_list .del  .date {color: #CCC; text-decoration: line-through;}
+
+.pagelist_wrap .work_list .comm .file a {color: #666;}
+.pagelist_wrap .work_list .comm .file a::before {content: '공통 -'; margin-right: 8px;}
+.pagelist_wrap .work_list .comm .date {}
+
+.pagelist_wrap .work_list .keep .file a {color: #999; text-decoration: none; pointer-events: none;}
+.pagelist_wrap .work_list .keep .file a::before {content: '기존 유지';}
+
+/* 유형 - page, kind */
+.pagelist_wrap .work_list .page .kind {color: #333;}
+.pagelist_wrap .work_list .popup .kind {color: #999;}
+
+@media (max-width: 1100px) {
+    body {margin: 20px;}
+    .pagelist_wrap {}
+    .pagelist_wrap .header .title_box {flex-direction: column;}
+    .pagelist_wrap .header .link_box {align-self: flex-end; margin-right: 10px;}
+    .pagelist_wrap .header .count_box {margin-top: 20px;}
+
+    .pagelist_wrap .work_list .title_box {flex-wrap: wrap; align-items: center; padding-top: 10px; padding-bottom: 10px; border: 1px solid #CCC;}
+
+    .pagelist_wrap .count_box ul li {display: none; padding: 0;}
+    .pagelist_wrap .count_box ul li:last-child {display: block;}
+    .pagelist_wrap .t_header {display: none;}
+
+    .pagelist_wrap .work_list > li {margin-top: 20px;}
+
+    .pagelist_wrap .t_body .inner_list {border-right: 1px solid #CCC; border-left: 1px solid #CCC;}
+    .pagelist_wrap .t_body .inner_list > li {flex-wrap: wrap;}
+    .pagelist_wrap .t_body .inner_list > li span {min-height: 36px; border: 0 solid #EEE;}
+
+    /* pagelist / col */
+    .pagelist_wrap .t_body .inner_list > li span.identity   {flex-basis: 10%; border-width: 0 1px 1px 0; background-color: #999; color: #EEE;}
+    .pagelist_wrap .t_body .inner_list > li span.depth2     {flex-basis: 20%; border-width: 0 1px 1px 0;}
+    .pagelist_wrap .t_body .inner_list > li span.depth3     {flex-basis: 70%; border-width: 0 0 1px 0;}
+    .pagelist_wrap .t_body .inner_list > li span.kind       {flex-basis: 10%; border-width: 0 1px 1px 0;}
+    .pagelist_wrap .t_body .inner_list > li span.file       {flex-basis: 60%; border-width: 0 1px 1px 0;}
+    .pagelist_wrap .t_body .inner_list > li span.worker     {flex-basis: 15%; margin-left: auto; border-width: 0 1px 1px 0;}
+    .pagelist_wrap .t_body .inner_list > li span.date       {flex-basis: 15%; border-width: 0 0 1px 0;}
+    .pagelist_wrap .t_body .inner_list > li span.etc        {flex-basis: 100%; padding-left: 10%;}
+}
+
+@media (max-width: 520px) {
+    .pagelist_wrap .header h1 {font-size: 1rem;}
+
+    /* pagelist / col */
+    .pagelist_wrap .t_body .inner_list > li span.identity   {flex-basis: 20%;}
+    .pagelist_wrap .t_body .inner_list > li span.depth2     {flex-basis: 40%;}
+    .pagelist_wrap .t_body .inner_list > li span.depth3     {flex-basis: 40%;}
+    .pagelist_wrap .t_body .inner_list > li span.kind       {flex-basis: 20%;}
+    .pagelist_wrap .t_body .inner_list > li span.file       {flex-basis: 40%;}
+    .pagelist_wrap .t_body .inner_list > li span.worker     {flex-basis: 20%;}
+    .pagelist_wrap .t_body .inner_list > li span.date       {flex-basis: 20%;}
+    .pagelist_wrap .t_body .inner_list > li span.etc        {flex-basis: 100%; padding-left: 20%;}
+}
+
+/* @@viewer */
+.viewer {margin: -20px;}
+.viewer .preview,
+.viewer .root,
+.viewer .count_box {display: none !important;}
+.viewer .pagelist_wrap .t_body .inner_list > li .identity,
+.viewer .pagelist_wrap .t_body .inner_list > li .depth2,
+.viewer .pagelist_wrap .t_body .inner_list > li .depth3,
+.viewer .pagelist_wrap .t_body .inner_list > li .kind,
+.viewer .pagelist_wrap .t_body .inner_list > li .worker,
+.viewer .pagelist_wrap .t_body .inner_list > li .date,
+.viewer .pagelist_wrap .t_body .inner_list > li .etc {display: none;}
+.viewer .pagelist_wrap .t_body .inner_list > li .file {flex-basis: 100%; border: none; overflow: visible; text-overflow: initial; white-space: normal;}

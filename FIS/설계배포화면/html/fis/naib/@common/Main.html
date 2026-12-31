@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+    <head>
+        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta charset="utf-8" />
+        <!-- cello 공통소스 -->
+        <script type="text/javascript" src="../../../../@@web/js/extlibs/gettheme.js"></script>
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/common.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/header.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/left.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/layout.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/btn.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/component.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/aui/aui-widgets-v3.4.x.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/aui/aui.jqxfileupload.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/ext/jqx.base.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/ext/jqx.tab1.css" />
+        <!-- //cello 공통소스 -->
+
+        <!-- naib 전용소스 -->
+        <link rel="stylesheet" type="text/css" href="../../../../css/fis/naib/naib.css" />
+        <!-- //naib 전용소스 -->
+    </head>
+    <body>
+        <div class="naib">
+            <div class="task_info_wrap">
+                <!-- 수정 20230322 : 추가 -->
+                <div class="util_box">
+                    <span class="item"><button class="btn_icon btn_b alarm is_active">Alarm</button></span>
+                    <!-- ==============================
+                        #상태
+                            -새로운 알람이 있는 경우
+                                <span class="item"><button class="btn_icon btn_b alarm is_active">Alarm</button></span>.
+                            -새로운 알람이 없는 경우
+                                <span class="item"><button class="btn_icon btn_b alarm">Alarm</button></span>
+                    ============================== -->
+                    <span class="item"><button class="btn_icon btn_b setting">Setting</button></span>
+                    <span class="item"><span class="text_group">Rail Hub, Rail Hub, Rail, Rail Rail Hub, Rail Hub, Rail, Rail</span></span>
+                </div>
+                <!-- //수정 20230322 : 추가 -->
+                <div class="summary_box">
+                    <span class="date"><strong>Nov. 30 2022</strong></span>
+                    <span class="text">You Have <strong class="count">23</strong> Tasks</span>
+                </div>
+            </div>
+            <div class="progress_btn_wrap">
+                <div class="inner_box">
+                    <!-- ==============================
+                        버튼 활성 상태 : button + .is_active
+                    ============================== -->
+                    <ul>
+                        <li><button><span class="title">Create W/O</span><span class="count">45</span></button></li>
+                        <li><button class="is_active"><span class="title">Send 1st W/O</span><span class="count">25</span></button></li>
+                        <li><button><span class="title">Receive Acceptance (1st W/O)</span><span class="count">15</span></button></li>
+                        <li><button><span class="title">Update Firms Code</span><span class="count">5</span></button></li>
+                        <li><button><span class="title">Send 2st W/O</span><span class="count">45</span></button></li>
+                        <li><button><span class="title">Receive Acceptance (2nd W/O)</span><span class="count">35</span></button></li>
+                        <li><button><span class="title">Receive Anchor Date</span><span class="count">25</span></button></li>
+                        <li><button><span class="title">Receive ATA</span><span class="count">15</span></button></li>
+                        <li><button><span class="title">Update ACD</span><span class="count">5</span></button></li>
+
+                        <li><button><span class="title">Create W/O</span><span class="count">45</span></button></li>
+                        <li><button><span class="title">Send 1st W/O</span><span class="count">25</span></button></li>
+                        <li><button><span class="title">Receive Acceptance (1st W/O)</span><span class="count">15</span></button></li>
+                        <li><button><span class="title">Update Firms Code</span><span class="count">5</span></button></li>
+                        <li><button><span class="title">Send 2st W/O</span><span class="count">45</span></button></li>
+                        <li><button><span class="title">Receive Acceptance (2nd W/O)</span><span class="count">35</span></button></li>
+                        <li><button><span class="title">Receive Anchor Date</span><span class="count">25</span></button></li>
+                        <li><button><span class="title">Receive ATA</span><span class="count">15</span></button></li>
+                        <li><button><span class="title">Update ACD</span><span class="count">5</span></button></li>
+                    </ul>
+                </div>
+                <div class="btn_box">
+                    <button><span class="count"></span></button>
+                </div>
+            </div>
+            <div class="overview_grid_wrap"><!-- 수정 20230503 : 태그 추가 -->
+                <div class="grid_wrap">
+                    <div class="grid_header">
+                        <div class="left_area">
+                            <div class="count_wrap">
+                                <span class="text color1">1</span>
+                                <span class="text color2">20</span>
+                                <span class="text color3">400</span>
+                            </div>
+                            <div class="radio_group">
+                                <label><input type="radio" name="contractAvailable" checked><span class="text black">All <strong>1</strong></span></label>
+                                <label><input type="radio" name="contractAvailable"><span class="text red">Pending <strong>20</strong></span></label>
+                                <label><input type="radio" name="contractAvailable"><span class="text blue">Planned Today <strong>400</strong></span></label>
+                            </div>
+                            <div class="btn_wrap">
+                                <button type="button">Create W/O</button>
+                            </div>
+                        </div>
+                        <div class="right_area">
+                            <div class="util_wrap">
+                                <div class="icon_dropdown iconDropdown">
+                                    <button type="button" class="icon exceldown" title="When clicked, excel download.">excel download</button>
+                                    <div class="list">
+                                        <ul>
+                                            <li><button type="button">Excel Download</button></li>
+                                            <li><button type="button">Excel Download All</button></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- grid -->
+                    <div id="grd_1"></div>
+                    <!-- //grid -->
+                </div>
+            </div>
+            <div class="overview_wrap">
+                <div class="article inbound">
+                    <div class="title_box">
+                        <h2 class="title">Inbound Overview</h2>
+                        <span class="count">398</span>
+                    </div>
+                    <div class="inbound_wrap">
+                        <ul>
+                            <li>
+                                <a href="#none" class="item_1">
+                                    <span class="title">On Vessel</span><!-- 수정 20230503 : 텍스트 변경 -->
+                                    <span class="count">2140</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#none" class="item_2">
+                                    <span class="title">At Terminal</span>
+                                    <span class="count">1850</span>
+                                    <span class="side"><em>DEM <span class="side_count">1024</span></em></span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#none" class="item_3">
+                                    <span class="title">At ODCY/Pre-Pull</span>
+                                    <span class="count">21</span>
+                                    <span class="side"><em>DET <span class="side_count">10</span></em></span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#none" class="item_4">
+                                    <span class="title">In-Transit</span>
+                                    <span class="count">230</span>
+                                    <span class="side"><em>DET <span class="side_count">20</span></em></span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#none" class="item_5">
+                                    <span class="title"><span>At WH</span> Loaded</span>
+                                    <span class="count">3120</span>
+                                    <span class="side"><em>DET <span class="side_count">30</span></em></span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#none" class="item_6">
+                                    <span class="title"><span>At WH</span> Empty</span>
+                                    <span class="count">2</span>
+                                    <span class="side"><em>DET <span class="side_count">2</span></em></span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="article demurrage">
+                    <div class="title_box">
+                        <h2 class="title">Demurrage Overview</h2>
+                    </div>
+                    <div class="demurrage_wrap">
+                        <div class="total_box">
+                            <dl>
+                                <div class="current">
+                                    <dt>Current</dt>
+                                    <dd>$2,564,610.00</dd>
+                                </div>
+                                <div class="expected">
+                                    <dt>- 1Day expected</dt>
+                                    <dd><span class="icon_bound down">$91,652.00</span></dd>
+                                </div>
+                            </dl>
+                        </div>
+                        <div class="dayly_box">
+                            <dl>
+                                <div>
+                                    <dt><span class="icon_bound up">+1D</span></dt>
+                                    <dd>$ 297,000.00</dd>
+                                </div>
+                                <div>
+                                    <dt><span class="icon_bound up">+2D</span></dt>
+                                    <dd>$ 81,000.00</dd>
+                                </div>
+                                <div>
+                                    <dt><span class="icon_bound up">+3D</span></dt>
+                                    <dd>$ 3,000.00</dd>
+                                </div>
+                                <div>
+                                    <dt><span class="icon_bound up">+4D<i class="icon_above"></i></span></dt>
+                                    <dd>$ 932,000.00</dd>
+                                </div>
+                            </dl>
+                        </div>
+                    </div>
+                </div>
+                <div class="article demurrage">
+                    <div class="title_box">
+                        <h2 class="title">Detention Overview</h2>
+                    </div>
+                    <div class="demurrage_wrap">
+                        <div class="total_box">
+                            <dl>
+                                <div class="current">
+                                    <dt>Current</dt>
+                                    <dd>$2,564,610.00</dd>
+                                </div>
+                                <div class="expected">
+                                    <dt>- 1Day expected</dt>
+                                    <dd><span class="icon_bound down">$91,652.00</span></dd>
+                                </div>
+                            </dl>
+                        </div>
+                        <div class="dayly_box">
+                            <dl>
+                                <div>
+                                    <dt><span class="icon_bound up">+1D</span></dt>
+                                    <dd>$ 297,000.00</dd>
+                                </div>
+                                <div>
+                                    <dt><span class="icon_bound up">+2D</span></dt>
+                                    <dd>$ 81,000.00</dd>
+                                </div>
+                                <div>
+                                    <dt><span class="icon_bound up">+3D</span></dt>
+                                    <dd>$ 3,000.00</dd>
+                                </div>
+                                <div>
+                                    <dt><span class="icon_bound up">+4D<i class="icon_above"></i></span></dt>
+                                    <dd>$ 932,000.00</dd>
+                                </div>
+                            </dl>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <script type="text/javascript">
+            ENV = {
+                ID_GRD_1: '#grd_1',
+            };
+        </script>
+        
+        <!-- cello 공통소스 -->
+        <script type="text/javascript" src="../../../../@@web/js/extlibs/jquery-1.11.3.min.js"></script>
+        <script type="text/javascript" src="../../../../@@web/js/aui/aui-all.min.js"></script>
+        <script type="text/javascript" src="../../../../@@fis/js/fis/FisCommon.js"></script>
+        <script type="text/javascript" src="../../../../@@web/js/common/commonComponent.js"></script>
+        <script type="text/javascript" src="../../../../@@web/js/common/commonUtil.js"></script>
+        <!-- //cello 공통소스 -->
+        
+        <script type="text/javascript" src="../../../../js/fis/naib/@common/main.js"></script>
+        
+        <!-- naib 전용소스 -->
+        <script type="text/javascript" src="../../../../js/fis/naib/ui_common.js"></script>
+        <!-- //naib 전용소스 -->
+    </body>
+</html>

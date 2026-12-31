@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+    <head>
+        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta charset="utf-8" />
+        <!-- cello 공통소스 -->
+        <script type="text/javascript" src="../../../../@@web/js/extlibs/gettheme.js"></script>
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/common.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/header.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/left.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/layout.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/btn.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/component.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/aui/aui-widgets-v3.4.x.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/aui/aui.jqxfileupload.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/ext/jqx.base.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/ext/jqx.tab1.css" />
+        <!-- //cello 공통소스 -->
+
+        <!-- naib 전용소스 -->
+        <link rel="stylesheet" type="text/css" href="../../../../css/fis/naib/naib.css" />
+        <!-- //naib 전용소스 -->
+    </head>
+    <body>
+        <div class="naib temp_sample_wrap">
+            <h1>JQX Plugin / Form</h1>
+            <div class="temp_o_article">
+                <div class="temp_o_title">
+                    <h2>입력창</h2>
+                </div>
+                <div class="temp_o_body">
+                    <strong class="temp_o_title">Form</strong>
+                    <div class="inner">
+                        <div class="item_box">
+                            <input type="text" id="ipt_temp_single_1" class="ipt_box">
+                        </div>
+                        <div class="item_box">
+                            <div id="cmb_temp_1" class="dropdown_box"></div>
+                        </div>
+                        <div class="item_box">
+                            <div class="multiinput_box">
+                                <input type="text" id="ipt_temp_multiinput_1">
+                                <input type="button" id="btn_temp_multiinput_1" class="btn_plus_ico">
+                            </div>
+                        </div>
+                        <div class="item_box">
+                            <div class="multiinput_box">
+                                <input type="text" id="ipt_temp_pop_1">
+                                <input type="button" class="btn_search_ico">
+                            </div>
+                        </div>
+                        <div class="item_box">
+                            <div class="multiinput_box">
+                                <input type="text" id="ipt_temp_multiinput_2">
+                                <input type="button" id="btn_temp_multiinput_2" class="btn_plus_ico">
+                                <i class="bar"></i>
+                                <input type="button" class="btn_search_ico">
+                            </div>
+                        </div>
+                        <div class="item_box">
+                            <div id='num_temp_1' class="ipt_num"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="temp_o_body">
+                    <strong class="temp_o_title">Datepicker</strong>
+                    <div class="inner">
+                        <div class="item_box">
+                            <div id="dap_temp_date_1" class="datepicker single"></div>
+                        </div>
+                        <div class="item_box">
+                            <div id="dap_temp_period_1" class="datepicker double"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="temp_o_body">
+                    <strong class="temp_o_title">File Upload</strong>
+                    <div class="inner">
+                        <div class="item_box">
+                            <div class="file_box">
+                                <div id="file_temp_1"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <script type="text/javascript">
+            ENV = {
+                ID_IPT_TEMP_SINGLE_1: '#ipt_temp_single_1',
+
+                ID_CMB_TEMP_1: '#cmb_temp_1',
+
+                ID_IPT_TEMP_POP_1:          '#ipt_temp_pop_1',
+
+                ID_IPT_TEMP_MULTIINPUT_1: '#ipt_temp_multiinput_1',
+                ID_BTN_TEMP_MULTIINPUT_1: '#btn_temp_multiinput_1',
+                ID_IPT_TEMP_MULTIINPUT_2: '#ipt_temp_multiinput_2',
+                ID_BTN_TEMP_MULTIINPUT_2: '#btn_temp_multiinput_2',
+
+                ID_DAP_TEMP_DATE_1:         '#dap_temp_date_1',
+
+                ID_DAP_TEMP_PERIOD_1:       '#dap_temp_period_1',
+
+                ID_NUM_TEMP_1:              '#num_temp_1',
+
+                ID_FILE_TEMP_1:             '#file_temp_1',
+            };
+        </script>
+
+        <!-- cello 공통소스 -->
+        <script type="text/javascript" src="../../../../@@web/js/extlibs/jquery-1.11.3.min.js"></script>
+        <script type="text/javascript" src="../../../../@@web/js/aui/aui-all.min.js"></script>
+        <script type="text/javascript" src="../../../../@@fis/js/fis/FisCommon.js"></script>
+        <script type="text/javascript" src="../../../../@@web/js/common/commonComponent.js"></script>
+        <script type="text/javascript" src="../../../../@@web/js/common/commonUtil.js"></script>
+        <!-- //cello 공통소스 -->
+
+        <script type="text/javascript" src="../../../../js/fis/naib/@sample/jqx_form.js"></script>
+
+        <!-- naib 전용소스 -->
+        <script type="text/javascript" src="../../../../js/fis/naib/ui_common.js"></script>
+        <!-- //naib 전용소스 -->
+    </body>
+</html>

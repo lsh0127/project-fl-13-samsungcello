@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+    <head>
+        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta charset="utf-8" />
+        <!-- cello 공통소스 -->
+        <script type="text/javascript" src="../../../../@@web/js/extlibs/gettheme.js"></script>
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/common.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/header.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/left.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/layout.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/btn.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/component.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/aui/aui-widgets-v3.4.x.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/aui/aui.jqxfileupload.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/ext/jqx.base.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/ext/jqx.tab1.css" />
+        <!-- //cello 공통소스 -->
+
+        <!-- naib 전용소스 -->
+        <link rel="stylesheet" type="text/css" href="../../../../css/fis/naib/naib.css" />
+        <!-- //naib 전용소스 -->
+    </head>
+    <body>
+        <div style="background-color: rgb(204, 204, 204); opacity: 0.4; z-index: 999; position: absolute; left: 0px; top: 0px; width: 100%; height: 100%;"></div>
+
+        <div class="pop_wrap" style="background-color: rgb(255, 255, 255); position: absolute; left: 560px; top: 30px; z-index: 1000; width: 800px; height: 600px;">
+            <div class="pop_haeder" style="user-select: none; cursor: default;">
+                <h1>Party Search</h1>
+            </div>
+            <div class="jqx-panel jqx-widget jqx-widget-content jqx-rc-all" style="border-width: 0px; width: 800px; height: 566px;">
+                <div style="overflow: hidden; width: 100%; height: 100%; background-color: transparent; -webkit-appearance: none; outline: none; align:left; border: 0px; padding: 0px; margin: 0px; left: 0px; top: 0px; valign:top; position: relative;">
+                    <div style="appearance: none; box-sizing: border-box; width: 100%; height: 100%; outline: none; border: none; padding: 0px; position: absolute; margin: 0px; left: 0px; top: 0px; max-width: 1e+07px; overflow: visible;" class="jqx-widget-content">
+                        <div class="pop_cont" style="position: relative;">
+                            <div class="search_box_pop">
+                                <div class="search_area fix">
+                                    <div class="type4_area2 clear">
+                                        <span class="tit meta tit110" metaid="ID#2" title="ID">ID</span><input id="ipt_id_mdmPopPatyIdSrchP01" type="text" class="fL jqx-widget-content jqx-input jqx-widget jqx-rc-all" role="textbox" maxlength="30" placeholder="" style="width: 150px; height: 17px;" data-value="" data-label="">
+                                    </div>
+                                    <div class="type4_area2">
+                                        <span class="tit meta tit110" metaid="ENG_NM#2" title="Name (Eng)">Name (Eng)</span><input id="ipt_nm_mdmPopPatyIdSrchP01" type="text" class="fL jqx-widget-content jqx-input jqx-widget jqx-rc-all" role="textbox" maxlength="50" placeholder="" style="width: 150px; height: 17px;">
+                                    </div>
+                                    <div class="type4_area2 clear">
+                                        <span class="tit meta tit110" metaid="PATY_IDTFY_NO#2" title="Identify No.">Identify No.</span><input id="ipt_patyIdtfyNo_mdmPopPatyIdSrchP01" type="text" class="fL jqx-widget-content jqx-input jqx-widget jqx-rc-all" role="textbox" maxlength="150" placeholder="" style="width: 150px; height: 17px;">
+                                    </div>
+                                    <p class="btnarea"><span id="btn_search_mdmPopPatyIdSrchP01" class="btn_sh">Search</span></p>
+                                </div>
+                            </div>
+                            <div class="mt20">
+                                <div id="grd_patyId_mdmPopPatyIdSrchP01" role="grid" class="jqx-grid jqx-reset jqx-rc-all jqx-widget jqx-widget-content jqx-disableselect" style="width: 100%; height: 390px;">
+                                    grid
+                                </div>
+                            </div>
+                            <div class="btngrid fix mt10 pt10_divider">
+                                <div class="btngrid_right">
+                                    <span id="btn_confirm_mdmPopPatyIdSrchP01" class="btn_pc" style="display: none;">Confirm</span><span id="btn_returnTop_mdmPopPatyIdSrchP01" class="btn_pc btn_ml5" style="display: none;">Return TOP</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <a href="" class="close"><img src="/cello/web/images/common/pop_close.png" alt="close"></a>
+        </div>
+
+        <script type="text/javascript">
+            ENV = {
+
+            };
+        </script>
+
+        <!-- cello 공통소스 -->
+        <script type="text/javascript" src="../../../../@@web/js/extlibs/jquery-1.11.3.min.js"></script>
+        <script type="text/javascript" src="../../../../@@web/js/aui/aui-all.min.js"></script>
+        <script type="text/javascript" src="../../../../@@fis/js/fis/FisCommon.js"></script>
+        <script type="text/javascript" src="../../../../@@web/js/common/commonComponent.js"></script>
+        <script type="text/javascript" src="../../../../@@web/js/common/commonUtil.js"></script>
+        <!-- //cello 공통소스 -->
+
+        <script type="text/javascript" src="js/asis.js"></script>
+
+        <!-- naib 전용소스 -->
+        <script type="text/javascript" src="../../../../js/fis/naib/ui_common.js"></script>
+        <!-- //naib 전용소스 -->
+    </body>
+</html>

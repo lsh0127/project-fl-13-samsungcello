@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+    <head>
+        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta charset="utf-8" />
+        <!-- cello 공통소스 -->
+        <script type="text/javascript" src="../../../../@@web/js/extlibs/gettheme.js"></script>
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/common.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/header.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/left.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/layout.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/btn.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/component.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/aui/aui-widgets-v3.4.x.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/aui/aui.jqxfileupload.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/ext/jqx.base.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/ext/jqx.tab1.css" />
+        <!-- //cello 공통소스 -->
+
+        <!-- naib 전용소스 -->
+        <link rel="stylesheet" type="text/css" href="../../../../css/fis/naib/naib.css" />
+        <!-- //naib 전용소스 -->
+    </head>
+    <body>
+        <div>
+            <div class="depthbox2 fix mt20">
+                <h2 id="subtitle01">Master</h2>
+            </div>
+            <div class="gridtable fix mt10">
+                <div class="table_total">
+                    <span id="total1_arPaty" class="total_color1">0</span>/<span id="total2_arPaty" class="total_color2">0</span>/<span id="total3_arPaty" class="total_color3">0</span>
+                </div>
+                <div class="icoleftbox">
+                    <span id="btn_priceCalObjArPatyAdd" title="Add" class="add_col_icon mr10"></span>
+                    <span id="btn_priceCalObjArPatyDel" title="Delete" class="del_sel_ico mr10"></span>
+                </div>
+                <div class="icorightbox">
+                    <span id="btn_priceCalObjExlDown" title="Excel Download" class="exceldown"></span>
+                    <span id="btn_priceCalLccExlDown" title="Excel Download" class="exceldown g_icoml"></span>
+                    <span id="btn_lccExlTmpltDown" title="Excel Template Download" class="template g_icoml"></span>
+                    <span id="btn_lccExlUp" title="File Upload" class="upload g_icoml"></span>
+                    <span id="btn_gridPrsnSttg" title="Setting" class="setting g_icoml"></span>
+                    <span id="btn_multiEvtExlTmpltDown" title="Multi. Pricing (E) Excel Template Download" class="template g_icoml"></span>
+                    <span id="btn_multiEvtExlUp" title="Multi. Pricing (E) Excel Upload" class="upload g_icoml"></span></span>
+                    <span id="btn_reAplyArPaty" title="Refresh" class="refresh"></span>
+                </div>
+            </div>
+            <div class="">
+                <div id="grd_1"></div>
+            </div>
+            <div class="gridtable fix mt10">
+                <div class="btngrid_left">
+                    <span id="btn_changeNewOrigin" class="btn_cc" title="Change New/Original">Original</span>
+                    <span id="btn_showLccFilter" class="btn_cc" title="Show LCC Filter">Tab Filter</span>
+                </div>
+                <div class="btngrid_right">
+                    <span id="btn_multiReject" class="btn_cc" title="Dependent Denied">(D)Denied</span>
+                    <span id="btn_Acpt" class="btn_cc btn_ml5" title="Dependent Accept">(D)Accept</span>
+                    <span id="btn_NoPricing" class="btn_cc btn_ml5">No Pricing</span>
+                    <span id="btn_save" class="btn_cc btn_ml5">Save</span>
+                    <span id="btn_unsettle" class="btn_cc btn_ml5">Re-Pricing</span>
+                </div>
+            </div>
+        </div>
+
+        <script type="text/javascript">
+            ENV = {
+                ID_IPT_1: '#ipt_1',
+                ID_IPT_2: '#ipt_2',
+                ID_IPT_3: '#ipt_3',
+                ID_IPT_4: '#ipt_4',
+
+                ID_CMB_1: '#cmb_1',
+
+                ID_DAP_DATE_1: '#dap_datePicker_1',
+                ID_DAP_PERIOD_1: '#dap_period_1',
+
+                ID_BTN_MULTIINPUT_1: '#btn_multiinput_1',
+                ID_BTN_MULTIINPUT_2: '#btn_multiinput_2',
+
+                ID_GRD_1: '#grd_1',
+            };
+        </script>
+
+        <!-- cello 공통소스 -->
+        <script type="text/javascript" src="../../../../@@web/js/extlibs/jquery-1.11.3.min.js"></script>
+        <script type="text/javascript" src="../../../../@@web/js/aui/aui-all.min.js"></script>
+        <script type="text/javascript" src="../../../../@@fis/js/fis/FisCommon.js"></script>
+        <script type="text/javascript" src="../../../../@@web/js/common/commonComponent.js"></script>
+        <script type="text/javascript" src="../../../../@@web/js/common/commonUtil.js"></script>
+        <!-- //cello 공통소스 -->
+
+        <script type="text/javascript" src="js/asis.js"></script>
+
+        <!-- naib 전용소스 -->
+        <script type="text/javascript" src="../../../../js/fis/naib/ui_common.js"></script>
+        <!-- //naib 전용소스 -->
+    </body>
+</html>

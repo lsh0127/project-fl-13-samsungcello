@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+    <head>
+        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta charset="utf-8" />
+        <!-- cello 공통소스 -->
+        <script type="text/javascript" src="../../../../@@web/js/extlibs/gettheme.js"></script>
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/common.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/header.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/left.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/layout.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/btn.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/component.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/aui/aui-widgets-v3.4.x.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/aui/aui.jqxfileupload.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/ext/jqx.base.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/ext/jqx.tab1.css" />
+        <!-- //cello 공통소스 -->
+
+        <!-- naib 전용소스 -->
+        <link rel="stylesheet" type="text/css" href="../../../../css/fis/naib/naib.css" />
+        <!-- //naib 전용소스 -->
+    </head>
+    <body>
+        <div class="naib">
+            <div class="main_wrap">
+                <div class="depthbox1 fix">
+                    <h1 id="title01">Main</h1>
+                    <div class="dir_align">
+                        <div class="btnbox">
+                            <span title="Help" class="tophelp"></span>
+                        </div>
+                        <dl class="fix" id="locationinfo">
+                            <dt>Portal</dt>
+                            <dt>Trucker Portal</dt>
+                            <dt><strong>Main</strong></dt>
+                        </dl>
+                    </div>
+                </div>
+                <div class="main_searh_wrap">
+                    <div class="items">
+                        <span class="label">Data</span>
+                        <div class="form">
+                            <input type="text" id="ipt_1" class="ipt_box">
+                        </div>
+                    </div>
+                    <div class="items">
+                        <span class="label">Shipper</span>
+                        <div class="form">
+                            <div id="cmb_1" class="dropdown_box"></div>
+                        </div>
+                    </div>
+                    <div class="items">
+                        <span class="label">W/H Name</span>
+                        <div class="form">
+                            <div id="cmb_2" class="dropdown_box"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <h2 class="title02">Summary</h2>
+                <div class="inbound_wrap box">
+                    <ul>
+                        <li>
+                            <a href="#none" class="item_0">
+                                <span class="title">Total CNTR</span>
+                                <span class="count">109</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#none" class="item_1">
+                                <span class="title">On Vessel</span>
+                                <span class="count">43</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#none" class="item_2">
+                                <span class="title">At Terminal</span>
+                                <span class="count">1850</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#none" class="item_3">
+                                <span class="title">At Off-side CY</span>
+                                <span class="count">21</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#none" class="item_4">
+                                <span class="title">In-Transit</span>
+                                <span class="count">230</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#none" class="item_5">
+                                <span class="title"><span>At WH</span> Loaded</span>
+                                <span class="count">3120</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#none" class="item_6">
+                                <span class="title"><span>At WH</span> Empty</span>
+                                <span class="count">2</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <section class="graph_wrap">
+                    <div class="dv_graph">
+                        <h2 class="title02">Number of Container by Terminal ETA</h2>
+                        <div class="graph_area">
+                            <div>그래프영역</div>
+                        </div>
+                    </div>
+                    <div class="dv_graph">
+                        <h2 class="title02">Delivery Planned CNTR by Trucker</h2>
+                        <div class="graph_area">
+                            <div>그래프영역</div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="graph_wrap two">
+                    <div class="dv_graph">
+                        <h2 class="title02">CNTR Status at W/H</h2>
+                        <div class="graph_area">
+                            <div>그래프영역</div>
+                        </div>
+                    </div>
+                    <div class="dv_area">
+                        <h2 class="title02">Detention Aging of LFD (At WH)</h2>
+                        <div class="grid_wrap theme1">
+                            <div id="grd_1"></div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="graph_wrap">
+                    <div class="dv_graph">
+                        <h2 class="title02">Detention Aging of LFD (At WH)</h2>
+                        <div class="graph_area">
+                            <div>그래프영역</div>
+                        </div>
+                    </div>
+                </section>
+
+            </div>
+        </div>
+        
+        <script type="text/javascript">
+            ENV = {
+                ID_IPT_1: '#ipt_1',
+
+                ID_CMB_1: '#cmb_1',
+                ID_CMB_2: '#cmb_2',
+                
+                ID_GRD_1: '#grd_1',
+
+            };
+        </script>
+        
+        <!-- cello 공통소스 -->
+        <script type="text/javascript" src="../../../../@@web/js/extlibs/jquery-1.11.3.min.js"></script>
+        <script type="text/javascript" src="../../../../@@web/js/aui/aui-all.min.js"></script>
+        <script type="text/javascript" src="../../../../@@fis/js/fis/FisCommon.js"></script>
+        <script type="text/javascript" src="../../../../@@web/js/common/commonComponent.js"></script>
+        <script type="text/javascript" src="../../../../@@web/js/common/commonUtil.js"></script>
+        <!-- //cello 공통소스 -->
+        
+        <script type="text/javascript" src="../../../../js/fis/naib/portal/7-13-1-WHPortalMain.js"></script>
+        
+        <!-- naib 전용소스 -->
+        <script type="text/javascript" src="../../../../js/fis/naib/ui_common.js"></script>
+        <!-- //naib 전용소스 -->
+    </body>
+</html>

@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+    <head>
+        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta charset="utf-8" />
+        <!-- cello 공통소스 -->
+        <script type="text/javascript" src="../../../../@@web/js/extlibs/gettheme.js"></script>
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/common.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/header.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/left.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/layout.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/btn.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/common/component.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/aui/aui-widgets-v3.4.x.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/aui/aui.jqxfileupload.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/ext/jqx.base.css" />
+        <link rel="stylesheet" type="text/css" href="../../../../@@web/css/ext/jqx.tab1.css" />
+        <!-- //cello 공통소스 -->
+
+        <!-- naib 전용소스 -->
+        <link rel="stylesheet" type="text/css" href="../../../../css/fis/naib/naib.css" />
+        <!-- //naib 전용소스 -->
+    </head>
+    <body>
+        <div class="naib">
+            <div class="depthbox1 fix">
+                <h1 id="title01">SN Detail</h1>
+                <div class="dir_align">
+                    <div class="btnbox">
+                        <span title="Help" class="tophelp"></span>
+                        <span title="Hide/Show Search Box" class="tophide"></span>
+                    </div>
+                    <dl class="fix" id="locationinfo">
+                        <dt>NA IBOS</dt>
+                        <dt>Master</dt>
+                        <dt><strong>Chassis Master</strong></dt>
+                    </dl>
+                </div>
+            </div>
+            <!-- 수정 230317 : 디자인 변경 -->
+            <div class="detail_header_wrap">
+                <div class="search_wrap">
+                    <div class="multiinput_box">
+                        <input type="text" id="ipt_search_multiinput_1">
+                        <input type="button" id="btn_search_multiinput_1" class="btn_plus_ico">
+                    </div>
+                    <div class="button_group">
+                        <button type="button" class="btn fill">Search</button>
+                    </div>
+                </div>
+                <div class="condition_wrap">
+                    <div class="condition_box">
+                        <div class="dl_wrap">
+                            <dl>
+                                <dt>SN No.</dt>
+                                <dd><input type="text" id="ipt_condition_input_1" class="ipt_box" readonly></dd>
+                            </dl>
+                        </div>
+                    </div>
+                    <div class="condition_footer button_group">
+                        <button type="button" class="btn line">Cancel</button>
+                     <button type="button" class="btn fill">Save</button>
+                    </div>
+                </div>
+            </div>
+            <!-- //수정 230317 : 디자인 변경 -->
+            <div class="fieldset_wrap">
+                <h2 class="field_title">Order Info</h2>
+                <dl class="fieldset_dlist flexable"><!-- 수정 20230228 : 클래스 변경 -->
+                    <!-- 수정 20230228
+                        #페이지 전체 공통 적용
+                            div.row : dl 안에서 한번만 사용
+                            div.col : dt, dd 한쌍을 감싸주는 태그 추가
+                    -->
+                    <!-- 수정 20230228 : 컬럼 수정 -->
+                    <div class="row"><!-- 수정 20230228 : div.row - 하나만 남기고 나머지 삭제 -->
+                        <div class="col"><!-- 수정 20230228 : div.col - 태그 추가 -->
+                            <dt>Customer ID</dt>
+                            <dd>C330</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Shpr Biz Unit Cd.</dt>
+                            <dd>330A_C330</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Shpr Biz Unit Nm.</dt>
+                            <dd>[SECA] Sales</dd>
+                        </div>
+                        <div class="col">
+                            <dt>SN No.</dt>
+                            <dd>6063650044</dd>
+                        </div>
+                        <div class="col modify">
+                            <dt>MBL No.</dt>
+                            <dd><input type="text" id="ipt_field1_input_1" class="ipt_box"></dd>
+                        </div>
+                        <div class="col">
+                            <dt>W/O No.</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>W/O Process Status Cd</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>W/O Process Status Nm</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col modify">
+                            <dt>Container No.</dt>
+                            <dd><input type="text" id="ipt_field1_input_2" class="ipt_box"></dd>
+                        </div>
+                        <div class="col modify">
+                            <dt>HBL No.</dt>
+                            <dd><input type="text" id="ipt_field1_input_3" class="ipt_box"></dd>
+                        </div>
+                        <div class="col">
+                            <dt>SN Status</dt>
+                            <dd>Create</dd>
+                        </div>
+                        <div class="col modify">
+                            <dt>W/O Perfrom YN</dt>
+                            <dd><div id="cmb_field1_combo_1" class="dropdown_box"></div></dd>
+                        </div>
+                        <div class="col modify">
+                            <dt>PO No.</dt>
+                            <dd><input type="text" id="ipt_field1_input_4" class="ipt_box"></dd>
+                        </div>
+                        <div class="col">
+                            <dt>RDD</dt>
+                            <dd>09/21/2022 12:00:00</dd>
+                        </div>
+                    </div>
+                    <!-- //수정 20230228 : 컬럼 수정 -->
+                </dl>
+
+                <h2 class="field_title">Transport Mode</h2>
+                <dl class="fieldset_dlist flexable">
+                    <div class="row">
+                        <div class="col modify">
+                            <dt>Transport Mode(D.S.T)</dt>
+                            <dd><div id="cmb_field2_combo_1" class="dropdown_box"></div></dd>
+                        </div>
+                        <div class="col modify">
+                            <dt>Ship-to Type</dt>
+                            <dd><div id="cmb_field2_combo_2" class="dropdown_box"></div></dd>
+                        </div>
+                        <div class="col modify">
+                            <dt>Service Term</dt>
+                            <dd><div id="cmb_field2_combo_3" class="dropdown_box"></div></dd>
+                        </div>
+                        <div class="col">
+                            <dt>Trans Loading Y/N</dt>
+                            <dd>N</dd>
+                        </div>
+                        <div class="col">
+                            <dt>DirShip Y/N</dt>
+                            <dd>N</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Door Term Y/N</dt>
+                            <dd>N</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Re-route YN</dt>
+                            <dd>N</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Diversion YN</dt>
+                            <dd>N</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Diversion From</dt>
+                            <dd>6063650044</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Diversion To</dt>
+                            <dd>6063650044</dd>
+                        </div>
+                    </div>
+                </dl>
+
+                <h2 class="field_title">SSL Info</h2>
+                <dl class="fieldset_dlist flexable">
+                    <div class="row">
+                        <div class="col modify">
+                            <dt>SSL(SCAC)</dt>
+                            <dd>
+                                <div class="multiinput_box">
+                                    <input type="text" id="ipt_field3_pop_1">
+                                    <input type="button" class="btn_search_ico">
+                                </div>
+                            </dd>
+                        </div>
+                        <div class="col modify">
+                            <dt>Vessel Name</dt>
+                            <dd><input type="text" id="ipt_field3_input_1" class="ipt_box"></dd>
+                        </div>
+                        <div class="col modify">
+                            <dt>Voyage No.</dt>
+                            <dd><input type="text" id="ipt_field3_input_2" class="ipt_box"></dd>
+                        </div>
+                        <div class="col modify">
+                            <dt>Shipping Date</dt>
+                            <dd><div id="dap_field3_datePicker_1" class="datepicker single"></div></dd>
+                        </div>
+                    </div>
+                </dl>
+
+                <h2 class="field_title">Container</h2>
+                <dl class="fieldset_dlist flexable">
+                    <div class="row">
+                        <div class="col modify">
+                            <dt>Container Type</dt>
+                            <dd><div id="cmb_field4_combo_1" class="dropdown_box"></div></dd>
+                        </div>
+                        <div class="col modify">
+                            <dt>Seal No.</dt>
+                            <dd><input type="text" id="ipt_field4_input_1" class="ipt_box"></dd>
+                        </div>
+                    </div>
+                </dl>
+
+                <h2 class="field_title">Location Info</h2>
+                <dl class="fieldset_dlist flexable">
+                    <div class="row">
+                        <div class="col">
+                            <dt>Loading Port</dt>
+                            <dd>PUS</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Loading Port Desc.(Text)</dt>
+                            <dd>Pusan</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Loading Country</dt>
+                            <dd>KR</dd>
+                        </div>
+                        <div class="col modify">
+                            <dt>Discharging Port</dt>
+                            <dd>
+                                <div class="multiinput_box">
+                                    <input type="text" id="ipt_field5_pop_1">
+                                    <input type="button" class="btn_search_ico">
+                                </div>
+                            </dd>
+                        </div>
+                        <div class="col modify">
+                            <dt>Discharging Port Desc.(Text)</dt>
+                            <dd><input type="text" id="ipt_field5_input_1" class="ipt_box"></dd>
+                        </div>
+                        <div class="col modify">
+                            <dt>Discharging Country</dt>
+                            <dd>
+                                <div class="multiinput_box">
+                                    <input type="text" id="ipt_field5_pop_2">
+                                    <input type="button" class="btn_search_ico">
+                                </div>
+                            </dd>
+                        </div>
+                        <div class="col modify">
+                            <dt>Final Destination</dt>
+                            <dd><input type="text" id="ipt_field5_input_2" class="ipt_box"></dd>
+                        </div>
+                        <div class="col modify">
+                            <dt>Final Destination Desc.(Text)</dt>
+                            <dd><input type="text" id="ipt_field5_input_3" class="ipt_box"></dd>
+                        </div>
+                        <div class="col modify">
+                            <dt>Final Destination State</dt>
+                            <dd><input type="text" id="ipt_field5_input_4" class="ipt_box"></dd>
+                        </div>
+                        <div class="col modify">
+                            <dt>Final Destination Country</dt>
+                            <dd>
+                                <div class="multiinput_box">
+                                    <input type="text" id="ipt_field5_pop_3">
+                                    <input type="button" class="btn_search_ico">
+                                </div>
+                            </dd>
+                        </div>
+                    </div>
+                </dl>
+
+                <h2 class="field_title">Sold-to Info</h2>
+                <dl class="fieldset_dlist flexable">
+                    <div class="row">
+                        <div class="col modify">
+                            <dt>Sold-to party</dt>
+                            <dd><input type="text" id="ipt_field6_input_1" class="ipt_box"></dd>
+                        </div>
+                        <div class="col modify">
+                            <dt>Receiving Point</dt><!-- 수정 20230322 : 텍스트 수정-->
+                            <dd><input type="text" id="ipt_field6_input_2" class="ipt_box"></dd>
+                        </div>
+                        <div class="col modify">
+                            <dt>Storage Location</dt>
+                            <dd><input type="text" id="ipt_field6_input_3" class="ipt_box"></dd>
+                        </div>
+                    </div>
+                </dl>
+
+                <h2 class="field_title">Ship-to Info</h2>
+                <dl class="fieldset_dlist flexable">
+                    <div class="row">
+                        <div class="col modify">
+                            <dt>Ship-to Party</dt>
+                            <dd><input type="text" id="ipt_field7_input_1" class="ipt_box"></dd>
+                        </div>
+                        <div class="col modify">
+                            <dt>Ship-to Name</dt>
+                            <dd><input type="text" id="ipt_field7_input_2" class="ipt_box"></dd>
+                        </div>
+                        <div class="col modify">
+                            <dt>Ship-to Street</dt>
+                            <dd><input type="text" id="ipt_field7_input_3" class="ipt_box"></dd>
+                        </div>
+                        <div class="col modify">
+                            <dt>Ship-to City</dt>
+                            <dd><input type="text" id="ipt_field7_input_4" class="ipt_box"></dd>
+                        </div>
+                        <div class="col modify">
+                            <dt>Ship-to State</dt>
+                            <dd><input type="text" id="ipt_field7_input_5" class="ipt_box"></dd>
+                        </div>
+                        <div class="col modify">
+                            <dt>Ship-to Postal</dt>
+                            <dd><input type="text" id="ipt_field7_input_6" class="ipt_box"></dd>
+                        </div>
+                        <div class="col modify">
+                            <dt>Ship-to Country</dt>
+                            <dd>
+                                <div class="multiinput_box">
+                                    <input type="text" id="ipt_field7_pop_1">
+                                    <input type="button" class="btn_search_ico">
+                                </div>
+                            </dd>
+                        </div>
+                    </div>
+                </dl>
+
+                <h2 class="field_title">Cargo Info</h2>
+                <dl class="fieldset_dlist flexable">
+                    <div class="row">
+                        <div class="col">
+                            <dt>GBM</dt>
+                            <dd>HA</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Division</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Plant CD</dt>
+                            <dd>S367</dd>
+                        </div>
+                        <div class="col">
+                            <dt>PC CNT</dt>
+                            <dd>84</dd>
+                        </div>
+                        <div class="col">
+                            <dt>PC Unit</dt>
+                            <dd>EA</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Net Weight</dt>
+                            <dd>6659.9</dd>
+                        </div>
+                        <div class="col">
+                            <dt>Net Unit</dt>
+                            <dd>KG</dd>
+                        </div>
+                    </div>
+                </dl>
+
+                <h2 class="field_title">SN Creation Info</h2>
+                <dl class="fieldset_dlist flexable">
+                    <div class="row">
+                        <div class="col">
+                            <dt>SN Create Datetime</dt>
+                            <dd>-</dd>
+                        </div>
+                        <div class="col">
+                            <dt>SN Create User ID</dt>
+                            <dd>-</dd>
+                        </div>
+                    </div>
+                </dl>
+            </div>
+
+            <div class="grid_wrap border"><!-- 수정 20230228 : 클래스 변경 -->
+                <div class="grid_header">
+                    <div class="left_area">
+                        <div class="title_wrap">
+                            <h2 class="title">SN Detail Info</h2>
+                        </div>
+                    </div>
+                    <div class="right_area">
+                        <div class="util_wrap">
+                            <div class="icon_dropdown iconDropdown">
+                                <button type="button" class="icon exceldown" title="When clicked, excel download.">excel download</button>
+                                <div class="list">
+                                    <ul>
+                                        <li><button type="button">Excel Download</button></li>
+                                        <li><button type="button">Excel Download All</button></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- grid -->
+                <div id="grd_1"></div>
+                <!-- //grid -->
+            </div>
+
+            <!-- 수정 20230228 : 그리드(Diversion/Re-route/TL Detail Info) 삭제 -->
+
+            <div class="grid_footer border"><!-- 수정 20230228 : 영역 위치 이동, 클래스 변경 -->
+                <div class="right_area">
+                    <div class="button_group">
+                        <button type="button" class="btn">Cancel</button>
+                        <button type="button" class="btn fill">Save</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <script type="text/javascript">
+            ENV = {
+                ID_GRD_1: '#grd_1',
+
+                ID_IPT_SEARCH_MULTIINPUT_1: '#ipt_search_multiinput_1',
+                ID_BTN_SEARCH_MULTIINPUT_1: '#btn_search_multiinput_1',
+
+                ID_IPT_CONDITION_INPUT_1: '#ipt_condition_input_1',
+
+                ID_IPT_FIELD1_INPUT_1:       '#ipt_field1_input_1',
+                ID_IPT_FIELD1_INPUT_2:       '#ipt_field1_input_2',
+                ID_IPT_FIELD1_INPUT_3:       '#ipt_field1_input_3',
+                ID_IPT_FIELD1_INPUT_4:       '#ipt_field1_input_4',
+                ID_CMB_FIELD1_COMBO_1:       '#cmb_field1_combo_1',
+
+                ID_CMB_FIELD2_COMBO_1:       '#cmb_field2_combo_1',
+                ID_CMB_FIELD2_COMBO_2:       '#cmb_field2_combo_2',
+                ID_CMB_FIELD2_COMBO_3:       '#cmb_field2_combo_3',
+
+                ID_IPT_FIELD3_INPUT_1:       '#ipt_field3_input_1',
+                ID_IPT_FIELD3_INPUT_2:       '#ipt_field3_input_2',
+                ID_IPT_FIELD3_POP_1:         '#ipt_field3_pop_1',
+                ID_DAP_FIELD3_DATEPICKER_1:  '#dap_field3_datePicker_1',
+
+                ID_IPT_FIELD4_INPUT_1:       '#ipt_field4_input_1',
+                ID_CMB_FIELD4_COMBO_1:       '#cmb_field4_combo_1',
+
+                ID_IPT_FIELD5_INPUT_1:       '#ipt_field5_input_1',
+                ID_IPT_FIELD5_INPUT_2:       '#ipt_field5_input_2',
+                ID_IPT_FIELD5_INPUT_3:       '#ipt_field5_input_3',
+                ID_IPT_FIELD5_INPUT_4:       '#ipt_field5_input_4',
+                ID_IPT_FIELD5_POP_1:         '#ipt_field5_pop_1',
+                ID_IPT_FIELD5_POP_2:         '#ipt_field5_pop_2',
+                ID_IPT_FIELD5_POP_3:         '#ipt_field5_pop_3',
+
+                ID_IPT_FIELD6_INPUT_1:       '#ipt_field6_input_1',
+                ID_IPT_FIELD6_INPUT_2:       '#ipt_field6_input_2',
+                ID_IPT_FIELD6_INPUT_3:       '#ipt_field6_input_3',
+
+                ID_IPT_FIELD7_INPUT_1:       '#ipt_field7_input_1',
+                ID_IPT_FIELD7_INPUT_2:       '#ipt_field7_input_2',
+                ID_IPT_FIELD7_INPUT_3:       '#ipt_field7_input_3',
+                ID_IPT_FIELD7_INPUT_4:       '#ipt_field7_input_4',
+                ID_IPT_FIELD7_INPUT_5:       '#ipt_field7_input_5',
+                ID_IPT_FIELD7_INPUT_6:       '#ipt_field7_input_6',
+                ID_IPT_FIELD7_POP_1:         '#ipt_field7_pop_1',
+            };
+        </script>
+        
+        <!-- cello 공통소스 -->
+        <script type="text/javascript" src="../../../../@@web/js/extlibs/jquery-1.11.3.min.js"></script>
+        <script type="text/javascript" src="../../../../@@web/js/aui/aui-all.min.js"></script>
+        <script type="text/javascript" src="../../../../@@fis/js/fis/FisCommon.js"></script>
+        <script type="text/javascript" src="../../../../@@web/js/common/commonComponent.js"></script>
+        <script type="text/javascript" src="../../../../@@web/js/common/commonUtil.js"></script>
+        <!-- //cello 공통소스 -->
+        
+        <script type="text/javascript" src="../../../../js/fis/naib/asncntrl/2-1-2-DetailEdit.js"></script>
+        
+        <!-- naib 전용소스 -->
+        <script type="text/javascript" src="../../../../js/fis/naib/ui_common.js"></script>
+        <!-- //naib 전용소스 -->
+    </body>
+</html>
